@@ -1,0 +1,2102 @@
+[
+  {
+    "answer": 1,
+    "category": "geografia",
+    "explanation": "Canberra fue elegida capital en 1908 para resolver la rivalidad entre Sídney y Melbourne.",
+    "id": "GEO-1-001",
+    "level": 1,
+    "options": [
+      "Sídney",
+      "Canberra",
+      "Melbourne",
+      "Perth"
+    ],
+    "question": "¿Cuál es la capital de Australia?"
+  },
+  {
+    "answer": 2,
+    "category": "geografia",
+    "explanation": "El Everest mide 8.849 metros sobre el nivel del mar.",
+    "id": "GEO-1-002",
+    "level": 1,
+    "options": [
+      "Kilimanjaro",
+      "Mont Blanc",
+      "Everest",
+      "Aconcagua"
+    ],
+    "question": "¿Cuál es la montaña más alta del mundo?"
+  },
+  {
+    "answer": 0,
+    "category": "geografia",
+    "explanation": "La costa occidental de la península ibérica está bañada por el océano Atlántico.",
+    "id": "GEO-1-003",
+    "level": 1,
+    "options": [
+      "Atlántico",
+      "Pacífico",
+      "Índico",
+      "Ártico"
+    ],
+    "question": "¿Qué océano baña la costa oeste de España y Portugal?"
+  },
+  {
+    "answer": 2,
+    "category": "geografia",
+    "explanation": "Tokio es la capital de Japón desde 1868.",
+    "id": "GEO-1-004",
+    "level": 1,
+    "options": [
+      "Pekín",
+      "Seúl",
+      "Tokio",
+      "Bangkok"
+    ],
+    "question": "¿Cuál es la capital de Japón?"
+  },
+  {
+    "answer": 1,
+    "category": "geografia",
+    "explanation": "El Sahara cubre unos 9 millones de km² en el norte de África.",
+    "id": "GEO-1-005",
+    "level": 1,
+    "options": [
+      "Gobi",
+      "Sahara",
+      "Kalahari",
+      "Atacama"
+    ],
+    "question": "¿Cuál es el desierto cálido más grande del mundo?"
+  },
+  {
+    "id": "GEO-1-006",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital de Francia?",
+    "options": [
+      "Madrid",
+      "París",
+      "Lyon",
+      "Marsella"
+    ],
+    "answer": 1,
+    "explanation": "París es la capital de Francia desde hace siglos y su ciudad más poblada."
+  },
+  {
+    "id": "GEO-1-007",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital de Italia?",
+    "options": [
+      "Venecia",
+      "Nápoles",
+      "Roma",
+      "Milán"
+    ],
+    "answer": 2,
+    "explanation": "Roma es la capital de Italia y fue la capital del Imperio romano."
+  },
+  {
+    "id": "GEO-1-008",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital de España?",
+    "options": [
+      "Madrid",
+      "Barcelona",
+      "Sevilla",
+      "Valencia"
+    ],
+    "answer": 0,
+    "explanation": "Madrid es la capital de España y su ciudad más poblada."
+  },
+  {
+    "id": "GEO-1-009",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital de Alemania?",
+    "options": [
+      "Múnich",
+      "Hamburgo",
+      "Fráncfort",
+      "Berlín"
+    ],
+    "answer": 3,
+    "explanation": "Berlín es la capital de Alemania desde la reunificación de 1990."
+  },
+  {
+    "id": "GEO-1-010",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital del Reino Unido?",
+    "options": [
+      "Edimburgo",
+      "Dublín",
+      "Londres",
+      "Manchester"
+    ],
+    "answer": 2,
+    "explanation": "Londres es la capital del Reino Unido y de Inglaterra."
+  },
+  {
+    "id": "GEO-1-011",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital de Estados Unidos?",
+    "options": [
+      "Washington D. C.",
+      "Nueva York",
+      "Los Ángeles",
+      "Chicago"
+    ],
+    "answer": 0,
+    "explanation": "Washington D. C. es la capital federal de Estados Unidos desde 1800."
+  },
+  {
+    "id": "GEO-1-012",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital de Canadá?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Montreal",
+      "Ottawa"
+    ],
+    "answer": 3,
+    "explanation": "Ottawa es la capital de Canadá; Toronto es solo su ciudad más poblada."
+  },
+  {
+    "id": "GEO-1-013",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital de Brasil?",
+    "options": [
+      "Río de Janeiro",
+      "Brasilia",
+      "São Paulo",
+      "Salvador"
+    ],
+    "answer": 1,
+    "explanation": "Brasilia, construida en el interior del país, es la capital de Brasil desde 1960."
+  },
+  {
+    "id": "GEO-1-014",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital de Argentina?",
+    "options": [
+      "Santiago",
+      "Montevideo",
+      "Buenos Aires",
+      "Lima"
+    ],
+    "answer": 2,
+    "explanation": "Buenos Aires es la capital de Argentina y su ciudad más poblada."
+  },
+  {
+    "id": "GEO-1-015",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital de México?",
+    "options": [
+      "Ciudad de México",
+      "Guadalajara",
+      "Monterrey",
+      "Puebla"
+    ],
+    "answer": 0,
+    "explanation": "Ciudad de México es la capital de México y una de las mayores ciudades del mundo."
+  },
+  {
+    "id": "GEO-1-016",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital de Egipto?",
+    "options": [
+      "Alejandría",
+      "Luxor",
+      "Asuán",
+      "El Cairo"
+    ],
+    "answer": 3,
+    "explanation": "El Cairo, a orillas del Nilo, es la capital de Egipto y la mayor ciudad árabe."
+  },
+  {
+    "id": "GEO-1-017",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital de la India?",
+    "options": [
+      "Bombay",
+      "Nueva Delhi",
+      "Calcuta",
+      "Bangalore"
+    ],
+    "answer": 1,
+    "explanation": "Nueva Delhi es la capital de la India; Bombay se llama oficialmente Mumbai."
+  },
+  {
+    "id": "GEO-1-018",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital de China?",
+    "options": [
+      "Shanghái",
+      "Hong Kong",
+      "Pekín",
+      "Cantón"
+    ],
+    "answer": 2,
+    "explanation": "Pekín es la capital de China; Shanghái es su ciudad más poblada."
+  },
+  {
+    "id": "GEO-1-019",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es el océano más grande del mundo?",
+    "options": [
+      "Pacífico",
+      "Atlántico",
+      "Índico",
+      "Ártico"
+    ],
+    "answer": 0,
+    "explanation": "El océano Pacífico cubre unos 165 millones de km², más que toda la superficie terrestre junta en extensión comparable."
+  },
+  {
+    "id": "GEO-1-020",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es el río más largo del mundo?",
+    "options": [
+      "Amazonas",
+      "Yangtsé",
+      "Misisipi",
+      "Nilo"
+    ],
+    "answer": 3,
+    "explanation": "El Nilo, con unos 6.650 km, se considera tradicionalmente el río más largo del mundo."
+  },
+  {
+    "id": "GEO-1-021",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la isla más grande del mundo?",
+    "options": [
+      "Madagascar",
+      "Groenlandia",
+      "Sumatra",
+      "Borneo"
+    ],
+    "answer": 1,
+    "explanation": "Groenlandia, con unos 2,16 millones de km², es la isla más grande del mundo."
+  },
+  {
+    "id": "GEO-1-022",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es el continente más grande del mundo?",
+    "options": [
+      "África",
+      "Europa",
+      "Asia",
+      "América del Norte"
+    ],
+    "answer": 2,
+    "explanation": "Asia, con unos 44,6 millones de km², es el continente más grande del planeta."
+  },
+  {
+    "id": "GEO-1-023",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Qué río pasa por Londres?",
+    "options": [
+      "Támesis",
+      "Sena",
+      "Danubio",
+      "Rin"
+    ],
+    "answer": 0,
+    "explanation": "El río Támesis atraviesa Londres antes de desembocar en el mar del Norte."
+  },
+  {
+    "id": "GEO-1-024",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la montaña más alta de África?",
+    "options": [
+      "Monte Kenia",
+      "Atlas",
+      "Drakensberg",
+      "Kilimanjaro"
+    ],
+    "answer": 3,
+    "explanation": "El Kilimanjaro, en Tanzania, mide 5.895 m y es la montaña más alta de África."
+  },
+  {
+    "id": "GEO-1-025",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿En qué país se encuentra el desierto de Atacama?",
+    "options": [
+      "Perú",
+      "Chile",
+      "Argentina",
+      "Bolivia"
+    ],
+    "answer": 1,
+    "explanation": "El desierto de Atacama, uno de los más áridos del mundo, está en el norte de Chile."
+  },
+  {
+    "id": "GEO-1-026",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Qué mar separa Europa de África?",
+    "options": [
+      "Mar Rojo",
+      "Mar Negro",
+      "Mar Mediterráneo",
+      "Mar del Norte"
+    ],
+    "answer": 2,
+    "explanation": "El mar Mediterráneo separa el sur de Europa del norte de África."
+  },
+  {
+    "id": "GEO-1-027",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital de Portugal?",
+    "options": [
+      "Lisboa",
+      "Oporto",
+      "Faro",
+      "Coímbra"
+    ],
+    "answer": 0,
+    "explanation": "Lisboa es la capital de Portugal y su ciudad más poblada."
+  },
+  {
+    "id": "GEO-1-028",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital de Grecia?",
+    "options": [
+      "Tesalónica",
+      "Esparta",
+      "Corinto",
+      "Atenas"
+    ],
+    "answer": 3,
+    "explanation": "Atenas es la capital de Grecia y una de las ciudades habitadas más antiguas del mundo."
+  },
+  {
+    "id": "GEO-1-029",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital de Polonia?",
+    "options": [
+      "Cracovia",
+      "Varsovia",
+      "Gdansk",
+      "Poznan"
+    ],
+    "answer": 1,
+    "explanation": "Varsovia es la capital de Polonia desde 1596."
+  },
+  {
+    "id": "GEO-1-030",
+    "category": "geografia",
+    "level": 1,
+    "question": "¿Cuál es la capital de los Países Bajos?",
+    "options": [
+      "Róterdam",
+      "La Haya",
+      "Ámsterdam",
+      "Utrecht"
+    ],
+    "answer": 2,
+    "explanation": "Ámsterdam es la capital constitucional de los Países Bajos, aunque el gobierno está en La Haya."
+  },
+  {
+    "answer": 0,
+    "category": "geografia",
+    "explanation": "El Volga recorre unos 3.530 km por Rusia hasta desembocar en el mar Caspio.",
+    "id": "GEO-2-001",
+    "level": 2,
+    "options": [
+      "Volga",
+      "Danubio",
+      "Rin",
+      "Loira"
+    ],
+    "question": "¿Cuál es el río más largo de Europa?"
+  },
+  {
+    "answer": 2,
+    "category": "geografia",
+    "explanation": "Argelia tiene unos 2,38 millones de km²; Sudán fue el mayor hasta la independencia de Sudán del Sur en 2011.",
+    "id": "GEO-2-002",
+    "level": 2,
+    "options": [
+      "Sudán",
+      "Egipto",
+      "Argelia",
+      "Libia"
+    ],
+    "question": "¿Qué país es el más grande de África por superficie?"
+  },
+  {
+    "answer": 0,
+    "category": "geografia",
+    "explanation": "Ankara es la capital de Turquía desde 1923; Estambul es la ciudad más poblada, pero no la capital.",
+    "id": "GEO-2-003",
+    "level": 2,
+    "options": [
+      "Ankara",
+      "Estambul",
+      "Esmirna",
+      "Antalya"
+    ],
+    "question": "¿Cuál es la capital de Turquía?"
+  },
+  {
+    "answer": 3,
+    "category": "geografia",
+    "explanation": "El Baikal, en Siberia, alcanza 1.642 m de profundidad.",
+    "id": "GEO-2-004",
+    "level": 2,
+    "options": [
+      "Mongolia",
+      "Kazajistán",
+      "China",
+      "Rusia"
+    ],
+    "question": "¿En qué país se encuentra el lago Baikal, el más profundo del mundo?"
+  },
+  {
+    "answer": 2,
+    "category": "geografia",
+    "explanation": "Los montes Urales, en Rusia, marcan la división tradicional entre ambos continentes.",
+    "id": "GEO-2-005",
+    "level": 2,
+    "options": [
+      "Cáucaso",
+      "Alpes",
+      "Urales",
+      "Pirineos"
+    ],
+    "question": "¿Qué cordillera se considera la frontera tradicional entre Europa y Asia?"
+  },
+  {
+    "id": "GEO-2-006",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la capital de Corea del Sur?",
+    "options": [
+      "Seúl",
+      "Busán",
+      "Pekín",
+      "Taipéi"
+    ],
+    "answer": 0,
+    "explanation": "Seúl es la capital de Corea del Sur y su ciudad más poblada."
+  },
+  {
+    "id": "GEO-2-007",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la capital de Suecia?",
+    "options": [
+      "Oslo",
+      "Helsinki",
+      "Estocolmo",
+      "Copenhague"
+    ],
+    "answer": 2,
+    "explanation": "Estocolmo es la capital de Suecia, construida sobre 14 islas."
+  },
+  {
+    "id": "GEO-2-008",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la capital de Noruega?",
+    "options": [
+      "Bergen",
+      "Oslo",
+      "Trondheim",
+      "Stavanger"
+    ],
+    "answer": 1,
+    "explanation": "Oslo es la capital de Noruega, en el extremo del fiordo de Oslo."
+  },
+  {
+    "id": "GEO-2-009",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la capital de Dinamarca?",
+    "options": [
+      "Aarhus",
+      "Odense",
+      "Aalborg",
+      "Copenhague"
+    ],
+    "answer": 3,
+    "explanation": "Copenhague es la capital de Dinamarca, en la isla de Selandia."
+  },
+  {
+    "id": "GEO-2-010",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la capital de Finlandia?",
+    "options": [
+      "Helsinki",
+      "Turku",
+      "Tampere",
+      "Oulu"
+    ],
+    "answer": 0,
+    "explanation": "Helsinki es la capital de Finlandia, en la costa sur del país."
+  },
+  {
+    "id": "GEO-2-011",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la capital de Irlanda?",
+    "options": [
+      "Belfast",
+      "Cork",
+      "Dublín",
+      "Galway"
+    ],
+    "answer": 2,
+    "explanation": "Dublín es la capital de Irlanda, en la desembocadura del río Liffey."
+  },
+  {
+    "id": "GEO-2-012",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la capital de Bélgica?",
+    "options": [
+      "Amberes",
+      "Bruselas",
+      "Gante",
+      "Brujas"
+    ],
+    "answer": 1,
+    "explanation": "Bruselas es la capital de Bélgica y sede de las principales instituciones de la UE."
+  },
+  {
+    "id": "GEO-2-013",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la capital de Suiza?",
+    "options": [
+      "Zúrich",
+      "Ginebra",
+      "Basilea",
+      "Berna"
+    ],
+    "answer": 3,
+    "explanation": "Berna es la sede del gobierno federal suizo y su capital de facto."
+  },
+  {
+    "id": "GEO-2-014",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la capital de Austria?",
+    "options": [
+      "Viena",
+      "Salzburgo",
+      "Graz",
+      "Innsbruck"
+    ],
+    "answer": 0,
+    "explanation": "Viena es la capital de Austria, a orillas del Danubio."
+  },
+  {
+    "id": "GEO-2-015",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la capital de Hungría?",
+    "options": [
+      "Praga",
+      "Bucarest",
+      "Budapest",
+      "Sofía"
+    ],
+    "answer": 2,
+    "explanation": "Budapest, formada por Buda y Pest, es la capital de Hungría."
+  },
+  {
+    "id": "GEO-2-016",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la capital de Chequia?",
+    "options": [
+      "Brno",
+      "Praga",
+      "Bratislava",
+      "Varsovia"
+    ],
+    "answer": 1,
+    "explanation": "Praga es la capital de Chequia, a orillas del río Moldava."
+  },
+  {
+    "id": "GEO-2-017",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la capital de Rumanía?",
+    "options": [
+      "Sofía",
+      "Belgrado",
+      "Chisináu",
+      "Bucarest"
+    ],
+    "answer": 3,
+    "explanation": "Bucarest es la capital de Rumanía y su ciudad más poblada."
+  },
+  {
+    "id": "GEO-2-018",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es el país más grande de Sudamérica por superficie?",
+    "options": [
+      "Brasil",
+      "Argentina",
+      "Perú",
+      "Colombia"
+    ],
+    "answer": 0,
+    "explanation": "Brasil, con unos 8,5 millones de km², es el país más grande de Sudamérica."
+  },
+  {
+    "id": "GEO-2-019",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Qué cordillera separa España de Francia?",
+    "options": [
+      "Alpes",
+      "Apeninos",
+      "Pirineos",
+      "Atlas"
+    ],
+    "answer": 2,
+    "explanation": "Los Pirineos forman la frontera natural entre España y Francia."
+  },
+  {
+    "id": "GEO-2-020",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Qué río pasa por París?",
+    "options": [
+      "Loira",
+      "Sena",
+      "Garona",
+      "Ródano"
+    ],
+    "answer": 1,
+    "explanation": "El río Sena atraviesa París antes de desembocar en el canal de la Mancha."
+  },
+  {
+    "id": "GEO-2-021",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es el océano más pequeño del mundo?",
+    "options": [
+      "Índico",
+      "Atlántico",
+      "Pacífico",
+      "Ártico"
+    ],
+    "answer": 3,
+    "explanation": "El océano Ártico, con unos 14 millones de km², es el más pequeño de los cinco océanos."
+  },
+  {
+    "id": "GEO-2-022",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es el lago de agua dulce más grande del mundo por superficie?",
+    "options": [
+      "Lago Superior",
+      "Lago Victoria",
+      "Lago Baikal",
+      "Lago Tanganica"
+    ],
+    "answer": 0,
+    "explanation": "El lago Superior, entre Canadá y EE. UU., tiene unos 82.100 km² de superficie."
+  },
+  {
+    "id": "GEO-2-023",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la capital de Perú?",
+    "options": [
+      "Quito",
+      "Bogotá",
+      "Lima",
+      "La Paz"
+    ],
+    "answer": 2,
+    "explanation": "Lima, fundada en 1535, es la capital de Perú."
+  },
+  {
+    "id": "GEO-2-024",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la capital de Chile?",
+    "options": [
+      "Valparaíso",
+      "Santiago",
+      "Concepción",
+      "Antofagasta"
+    ],
+    "answer": 1,
+    "explanation": "Santiago es la capital de Chile, en el valle central del país."
+  },
+  {
+    "id": "GEO-2-025",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la capital de Colombia?",
+    "options": [
+      "Medellín",
+      "Cali",
+      "Cartagena",
+      "Bogotá"
+    ],
+    "answer": 3,
+    "explanation": "Bogotá, a unos 2.640 m de altitud, es la capital de Colombia."
+  },
+  {
+    "id": "GEO-2-026",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la capital de Marruecos?",
+    "options": [
+      "Rabat",
+      "Casablanca",
+      "Marrakech",
+      "Fez"
+    ],
+    "answer": 0,
+    "explanation": "Rabat es la capital de Marruecos; Casablanca es su ciudad más poblada."
+  },
+  {
+    "id": "GEO-2-027",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿En qué mar desemboca el río Danubio?",
+    "options": [
+      "Mar Mediterráneo",
+      "Mar Báltico",
+      "Mar Negro",
+      "Mar del Norte"
+    ],
+    "answer": 2,
+    "explanation": "El Danubio desemboca en el mar Negro formando un gran delta en Rumanía y Ucrania."
+  },
+  {
+    "id": "GEO-2-028",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿En qué continente se encuentra Egipto?",
+    "options": [
+      "Asia",
+      "África",
+      "Europa",
+      "Oceanía"
+    ],
+    "answer": 1,
+    "explanation": "Egipto está en el noreste de África, aunque la península del Sinaí está en Asia."
+  },
+  {
+    "id": "GEO-2-029",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es el río más largo de Asia?",
+    "options": [
+      "Ganges",
+      "Mekong",
+      "Río Amarillo",
+      "Yangtsé"
+    ],
+    "answer": 3,
+    "explanation": "El Yangtsé, con unos 6.300 km, es el río más largo de Asia y de China."
+  },
+  {
+    "id": "GEO-2-030",
+    "category": "geografia",
+    "level": 2,
+    "question": "¿Cuál es la montaña más alta de los Alpes?",
+    "options": [
+      "Mont Blanc",
+      "Cervino",
+      "Monte Rosa",
+      "Jungfrau"
+    ],
+    "answer": 0,
+    "explanation": "El Mont Blanc, con 4.808 m, es la montaña más alta de los Alpes."
+  },
+  {
+    "answer": 2,
+    "category": "geografia",
+    "explanation": "La Ciudad del Vaticano tiene solo unos 0,44 km².",
+    "id": "GEO-3-001",
+    "level": 3,
+    "options": [
+      "Mónaco",
+      "San Marino",
+      "Vaticano",
+      "Liechtenstein"
+    ],
+    "question": "¿Cuál es el país más pequeño del mundo por superficie?"
+  },
+  {
+    "answer": 0,
+    "category": "geografia",
+    "explanation": "El Río Bravo (Rio Grande en inglés) separa Texas de México en buena parte de su curso.",
+    "id": "GEO-3-002",
+    "level": 3,
+    "options": [
+      "Río Bravo",
+      "Colorado",
+      "Misisipi",
+      "Yukón"
+    ],
+    "question": "¿Qué río marca gran parte de la frontera entre Estados Unidos y México?"
+  },
+  {
+    "answer": 2,
+    "category": "geografia",
+    "explanation": "Wellington es la capital desde 1865, aunque Auckland es la ciudad más poblada del país.",
+    "id": "GEO-3-003",
+    "level": 3,
+    "options": [
+      "Auckland",
+      "Christchurch",
+      "Wellington",
+      "Queenstown"
+    ],
+    "question": "¿Cuál es la capital de Nueva Zelanda?"
+  },
+  {
+    "answer": 3,
+    "category": "geografia",
+    "explanation": "Canadá tiene más de 200.000 km de costa, la más larga del planeta.",
+    "id": "GEO-3-004",
+    "level": 3,
+    "options": [
+      "Rusia",
+      "Australia",
+      "Indonesia",
+      "Canadá"
+    ],
+    "question": "¿Qué país tiene la línea de costa más larga del mundo?"
+  },
+  {
+    "answer": 0,
+    "category": "geografia",
+    "explanation": "La bandera de Nepal está formada por dos triángulos superpuestos.",
+    "id": "GEO-3-005",
+    "level": 3,
+    "options": [
+      "Nepal",
+      "Bután",
+      "Sri Lanka",
+      "Tailandia"
+    ],
+    "question": "¿Qué país tiene la única bandera nacional que no es rectangular?"
+  },
+  {
+    "id": "GEO-3-006",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Cuál es la capital de Islandia?",
+    "options": [
+      "Reikiavik",
+      "Akureyri",
+      "Oslo",
+      "Bergen"
+    ],
+    "answer": 0,
+    "explanation": "Reikiavik es la capital de Islandia y la capital más septentrional del mundo."
+  },
+  {
+    "id": "GEO-3-007",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Cuál es la capital de Estonia?",
+    "options": [
+      "Riga",
+      "Vilna",
+      "Tallin",
+      "Tartu"
+    ],
+    "answer": 2,
+    "explanation": "Tallin es la capital de Estonia, en la costa del golfo de Finlandia."
+  },
+  {
+    "id": "GEO-3-008",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Cuál es la capital de Letonia?",
+    "options": [
+      "Kaunas",
+      "Riga",
+      "Tallin",
+      "Vilna"
+    ],
+    "answer": 1,
+    "explanation": "Riga es la capital de Letonia, en la desembocadura del río Daugava."
+  },
+  {
+    "id": "GEO-3-009",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Cuál es la capital de Lituania?",
+    "options": [
+      "Riga",
+      "Minsk",
+      "Kiev",
+      "Vilnius"
+    ],
+    "answer": 3,
+    "explanation": "Vilnius es la capital de Lituania, en el sureste del país."
+  },
+  {
+    "id": "GEO-3-010",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Cuál es la capital de Eslovenia?",
+    "options": [
+      "Liubliana",
+      "Zagreb",
+      "Belgrado",
+      "Sarajevo"
+    ],
+    "answer": 0,
+    "explanation": "Liubliana es la capital de Eslovenia, a orillas del río Ljubljanica."
+  },
+  {
+    "id": "GEO-3-011",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Cuál es la capital de Eslovaquia?",
+    "options": [
+      "Brno",
+      "Praga",
+      "Bratislava",
+      "Budapest"
+    ],
+    "answer": 2,
+    "explanation": "Bratislava es la capital de Eslovaquia, en la frontera con Austria y Hungría."
+  },
+  {
+    "id": "GEO-3-012",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Cuál es la capital de Serbia?",
+    "options": [
+      "Skopie",
+      "Belgrado",
+      "Tirana",
+      "Podgorica"
+    ],
+    "answer": 1,
+    "explanation": "Belgrado es la capital de Serbia, en la confluencia del Sava y el Danubio."
+  },
+  {
+    "id": "GEO-3-013",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Cuál es la capital de Albania?",
+    "options": [
+      "Pristina",
+      "Skopie",
+      "Atenas",
+      "Tirana"
+    ],
+    "answer": 3,
+    "explanation": "Tirana es la capital de Albania desde 1920."
+  },
+  {
+    "id": "GEO-3-014",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Cuál es la capital de Uruguay?",
+    "options": [
+      "Montevideo",
+      "Asunción",
+      "La Plata",
+      "Porto Alegre"
+    ],
+    "answer": 0,
+    "explanation": "Montevideo es la capital de Uruguay, en la desembocadura del Río de la Plata."
+  },
+  {
+    "id": "GEO-3-015",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Cuál es la capital de Paraguay?",
+    "options": [
+      "Montevideo",
+      "Santa Cruz",
+      "Asunción",
+      "Sucre"
+    ],
+    "answer": 2,
+    "explanation": "Asunción es la capital de Paraguay, a orillas del río Paraguay."
+  },
+  {
+    "id": "GEO-3-016",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Cuál es la montaña más alta de América?",
+    "options": [
+      "Ojos del Salado",
+      "Aconcagua",
+      "Huascarán",
+      "Chimborazo"
+    ],
+    "answer": 1,
+    "explanation": "El Aconcagua, en Argentina, mide 6.961 m y es la montaña más alta de América."
+  },
+  {
+    "id": "GEO-3-017",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Qué lago es el más alto navegable del mundo?",
+    "options": [
+      "Lago Baikal",
+      "Lago Tanganica",
+      "Lago Maracaibo",
+      "Lago Titicaca"
+    ],
+    "answer": 3,
+    "explanation": "El lago Titicaca, entre Perú y Bolivia, está a 3.812 m sobre el nivel del mar."
+  },
+  {
+    "id": "GEO-3-018",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Qué país está completamente rodeado por Sudáfrica?",
+    "options": [
+      "Lesoto",
+      "Esuatini",
+      "Botsuana",
+      "Namibia"
+    ],
+    "answer": 0,
+    "explanation": "Lesoto es un enclave: todo su territorio está rodeado por Sudáfrica."
+  },
+  {
+    "id": "GEO-3-019",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Qué estrecho separa España de Marruecos?",
+    "options": [
+      "Estrecho de Messina",
+      "Estrecho del Bósforo",
+      "Estrecho de Gibraltar",
+      "Estrecho de Ormuz"
+    ],
+    "answer": 2,
+    "explanation": "El estrecho de Gibraltar, de unos 13 km en su punto más estrecho, separa España de Marruecos."
+  },
+  {
+    "id": "GEO-3-020",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Cuál es el lago más grande del mundo por superficie?",
+    "options": [
+      "Lago Superior",
+      "Mar Caspio",
+      "Lago Victoria",
+      "Lago Baikal"
+    ],
+    "answer": 1,
+    "explanation": "El mar Caspio, con unos 371.000 km², es el mayor lago del mundo por superficie."
+  },
+  {
+    "id": "GEO-3-021",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Qué país tiene más husos horarios, contando sus territorios de ultramar?",
+    "options": [
+      "Rusia",
+      "Estados Unidos",
+      "Reino Unido",
+      "Francia"
+    ],
+    "answer": 3,
+    "explanation": "Francia suma 12 husos horarios gracias a sus territorios de ultramar repartidos por el mundo."
+  },
+  {
+    "id": "GEO-3-022",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Qué país tiene más islas del mundo?",
+    "options": [
+      "Suecia",
+      "Noruega",
+      "Finlandia",
+      "Canadá"
+    ],
+    "answer": 0,
+    "explanation": "Suecia tiene más de 221.800 islas, más que ningún otro país."
+  },
+  {
+    "id": "GEO-3-023",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Qué río pasa por más países del mundo?",
+    "options": [
+      "Volga",
+      "Rin",
+      "Danubio",
+      "Elba"
+    ],
+    "answer": 2,
+    "explanation": "El Danubio pasa por diez países, más que ningún otro río del mundo."
+  },
+  {
+    "id": "GEO-3-024",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Qué dos países comparten el récord de más países vecinos, con 14 cada uno?",
+    "options": [
+      "Brasil y Argentina",
+      "China y Rusia",
+      "India y Pakistán",
+      "Alemania y Francia"
+    ],
+    "answer": 1,
+    "explanation": "China y Rusia comparten frontera con 14 países cada uno, más que ningún otro país."
+  },
+  {
+    "id": "GEO-3-025",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Cuál es el río más largo de Sudamérica?",
+    "options": [
+      "Paraná",
+      "Orinoco",
+      "São Francisco",
+      "Amazonas"
+    ],
+    "answer": 3,
+    "explanation": "El Amazonas, con unos 6.400 km, es el río más largo de Sudamérica."
+  },
+  {
+    "id": "GEO-3-026",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Cuál es el desierto más grande del mundo, contando los desiertos fríos?",
+    "options": [
+      "Desierto antártico",
+      "Desierto del Sahara",
+      "Desierto de Gobi",
+      "Desierto de Arabia"
+    ],
+    "answer": 0,
+    "explanation": "El desierto antártico, con unos 14 millones de km², es el desierto más grande del planeta."
+  },
+  {
+    "id": "GEO-3-027",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Qué canal une el mar Mediterráneo con el mar Rojo?",
+    "options": [
+      "Canal de Panamá",
+      "Canal de Corinto",
+      "Canal de Suez",
+      "Canal de Kiel"
+    ],
+    "answer": 2,
+    "explanation": "El canal de Suez, inaugurado en 1869, une el Mediterráneo con el mar Rojo a través de Egipto."
+  },
+  {
+    "id": "GEO-3-028",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Qué canal une el océano Atlántico con el océano Pacífico?",
+    "options": [
+      "Canal de Suez",
+      "Canal de Panamá",
+      "Canal de Nicaragua",
+      "Estrecho de Magallanes"
+    ],
+    "answer": 1,
+    "explanation": "El canal de Panamá, inaugurado en 1914, une el Atlántico con el Pacífico a través de Panamá."
+  },
+  {
+    "id": "GEO-3-029",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Cuál es la península más grande del mundo?",
+    "options": [
+      "Península ibérica",
+      "Península de Indochina",
+      "Península escandinava",
+      "Península arábiga"
+    ],
+    "answer": 3,
+    "explanation": "La península arábiga, con unos 3,2 millones de km², es la más grande del mundo."
+  },
+  {
+    "id": "GEO-3-030",
+    "category": "geografia",
+    "level": 3,
+    "question": "¿Cuál es el segundo país más pequeño del mundo por superficie, después del Vaticano?",
+    "options": [
+      "Mónaco",
+      "San Marino",
+      "Liechtenstein",
+      "Andorra"
+    ],
+    "answer": 0,
+    "explanation": "Mónaco tiene solo unos 2 km², por lo que es el segundo país más pequeño del mundo."
+  },
+  {
+    "answer": 1,
+    "category": "geografia",
+    "explanation": "Timbu (Thimphu) es la capital de Bután, en el Himalaya.",
+    "id": "GEO-4-001",
+    "level": 4,
+    "options": [
+      "Katmandú",
+      "Timbu",
+      "Colombo",
+      "Daca"
+    ],
+    "question": "¿Cuál es la capital de Bután?"
+  },
+  {
+    "answer": 2,
+    "category": "geografia",
+    "explanation": "Yamusukro es la capital oficial desde 1983, aunque Abiyán sigue siendo la ciudad más grande y la sede del gobierno.",
+    "id": "GEO-4-002",
+    "level": 4,
+    "options": [
+      "Abiyán",
+      "Acra",
+      "Yamusukro",
+      "Lomé"
+    ],
+    "question": "¿Cuál es la capital oficial de Costa de Marfil?"
+  },
+  {
+    "answer": 1,
+    "category": "geografia",
+    "explanation": "La orilla del mar Muerto está a unos 430 m por debajo del nivel del mar.",
+    "id": "GEO-4-003",
+    "level": 4,
+    "options": [
+      "Valle de la Muerte",
+      "Mar Muerto",
+      "Lago Assal",
+      "Mar Caspio"
+    ],
+    "question": "¿Cuál es el punto más bajo de la superficie terrestre en tierra firme?"
+  },
+  {
+    "answer": 3,
+    "category": "geografia",
+    "explanation": "La única frontera terrestre del Reino Unido es con Irlanda, en la isla de Irlanda.",
+    "id": "GEO-4-004",
+    "level": 4,
+    "options": [
+      "Francia",
+      "Países Bajos",
+      "Bélgica",
+      "Irlanda"
+    ],
+    "question": "¿Con qué único país comparte el Reino Unido una frontera terrestre?"
+  },
+  {
+    "answer": 0,
+    "category": "geografia",
+    "explanation": "Sicilia tiene unos 25.700 km², por delante de Cerdeña.",
+    "id": "GEO-4-005",
+    "level": 4,
+    "options": [
+      "Sicilia",
+      "Cerdeña",
+      "Chipre",
+      "Mallorca"
+    ],
+    "question": "¿Cuál es la isla más grande del mar Mediterráneo?"
+  },
+  {
+    "id": "GEO-4-006",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la capital de Comoras?",
+    "options": [
+      "Moroni",
+      "Victoria",
+      "Antananarivo",
+      "Port Louis"
+    ],
+    "answer": 0,
+    "explanation": "Moroni, en la isla de Gran Comora, es la capital de Comoras."
+  },
+  {
+    "id": "GEO-4-007",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la capital de Seychelles?",
+    "options": [
+      "Malé",
+      "Port Louis",
+      "Victoria",
+      "Saint-Denis"
+    ],
+    "answer": 2,
+    "explanation": "Victoria, en la isla de Mahé, es la capital de Seychelles."
+  },
+  {
+    "id": "GEO-4-008",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la capital de Mauricio?",
+    "options": [
+      "Victoria",
+      "Port Louis",
+      "Moroni",
+      "Antananarivo"
+    ],
+    "answer": 1,
+    "explanation": "Port Louis es la capital de Mauricio, en la costa noroeste de la isla."
+  },
+  {
+    "id": "GEO-4-009",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la capital de Madagascar?",
+    "options": [
+      "Maputo",
+      "Lusaka",
+      "Harare",
+      "Antananarivo"
+    ],
+    "answer": 3,
+    "explanation": "Antananarivo es la capital de Madagascar, en el altiplano central de la isla."
+  },
+  {
+    "id": "GEO-4-010",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la capital de Mozambique?",
+    "options": [
+      "Maputo",
+      "Luanda",
+      "Harare",
+      "Lusaka"
+    ],
+    "answer": 0,
+    "explanation": "Maputo es la capital de Mozambique, en la costa del océano Índico."
+  },
+  {
+    "id": "GEO-4-011",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la capital de Zambia?",
+    "options": [
+      "Harare",
+      "Gaborone",
+      "Lusaka",
+      "Windhoek"
+    ],
+    "answer": 2,
+    "explanation": "Lusaka es la capital de Zambia desde su independencia en 1964."
+  },
+  {
+    "id": "GEO-4-012",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la capital de Zimbabue?",
+    "options": [
+      "Lusaka",
+      "Harare",
+      "Pretoria",
+      "Gaborone"
+    ],
+    "answer": 1,
+    "explanation": "Harare es la capital de Zimbabue; antes se llamaba Salisbury."
+  },
+  {
+    "id": "GEO-4-013",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la capital de Botsuana?",
+    "options": [
+      "Windhoek",
+      "Maseru",
+      "Mbabane",
+      "Gaborone"
+    ],
+    "answer": 3,
+    "explanation": "Gaborone es la capital de Botsuana desde su independencia en 1966."
+  },
+  {
+    "id": "GEO-4-014",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la capital de Namibia?",
+    "options": [
+      "Windhoek",
+      "Walvis Bay",
+      "Gaborone",
+      "Luanda"
+    ],
+    "answer": 0,
+    "explanation": "Windhoek es la capital de Namibia, en el altiplano central del país."
+  },
+  {
+    "id": "GEO-4-015",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la capital de Angola?",
+    "options": [
+      "Kinshasa",
+      "Brazzaville",
+      "Luanda",
+      "Libreville"
+    ],
+    "answer": 2,
+    "explanation": "Luanda, en la costa atlántica, es la capital de Angola."
+  },
+  {
+    "id": "GEO-4-016",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la capital de Malí?",
+    "options": [
+      "Dakar",
+      "Bamako",
+      "Conakri",
+      "Niamey"
+    ],
+    "answer": 1,
+    "explanation": "Bamako, a orillas del río Níger, es la capital de Malí."
+  },
+  {
+    "id": "GEO-4-017",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la capital de Guinea?",
+    "options": [
+      "Dakar",
+      "Freetown",
+      "Monrovia",
+      "Conakri"
+    ],
+    "answer": 3,
+    "explanation": "Conakri es la capital de Guinea, en la costa atlántica de África occidental."
+  },
+  {
+    "id": "GEO-4-018",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la capital de Liberia?",
+    "options": [
+      "Monrovia",
+      "Freetown",
+      "Abiyán",
+      "Acra"
+    ],
+    "answer": 0,
+    "explanation": "Monrovia, llamada así en honor al presidente James Monroe, es la capital de Liberia."
+  },
+  {
+    "id": "GEO-4-019",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la capital de Gambia?",
+    "options": [
+      "Dakar",
+      "Bisáu",
+      "Banjul",
+      "Conakri"
+    ],
+    "answer": 2,
+    "explanation": "Banjul es la capital de Gambia, en la desembocadura del río Gambia."
+  },
+  {
+    "id": "GEO-4-020",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Qué país es doblemente sin salida al mar junto con Uzbekistán?",
+    "options": [
+      "Andorra",
+      "Liechtenstein",
+      "Nepal",
+      "Moldavia"
+    ],
+    "answer": 1,
+    "explanation": "Liechtenstein y Uzbekistán son los dos únicos países doblemente sin salida al mar del mundo."
+  },
+  {
+    "id": "GEO-4-021",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la capital administrativa más alta del mundo?",
+    "options": [
+      "Quito",
+      "Bogotá",
+      "Sucre",
+      "La Paz"
+    ],
+    "answer": 3,
+    "explanation": "La Paz, sede del gobierno de Bolivia, está a unos 3.640 m sobre el nivel del mar."
+  },
+  {
+    "id": "GEO-4-022",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Qué dos países comparten la frontera terrestre continua más larga del mundo?",
+    "options": [
+      "Rusia y Kazajistán",
+      "Canadá y Estados Unidos",
+      "Argentina y Chile",
+      "Mongolia y China"
+    ],
+    "answer": 0,
+    "explanation": "La frontera entre Rusia y Kazajistán, de unos 7.644 km, es la frontera terrestre continua más larga del mundo."
+  },
+  {
+    "id": "GEO-4-023",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la montaña más alta de Europa?",
+    "options": [
+      "Mont Blanc",
+      "Dykh-Tau",
+      "Elbrús",
+      "Cervino"
+    ],
+    "answer": 2,
+    "explanation": "El Elbrús, en el Cáucaso, mide 5.642 m y se considera generalmente la montaña más alta de Europa."
+  },
+  {
+    "id": "GEO-4-024",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es el lago más grande de África por superficie?",
+    "options": [
+      "Lago Tanganica",
+      "Lago Victoria",
+      "Lago Malawi",
+      "Lago Chad"
+    ],
+    "answer": 1,
+    "explanation": "El lago Victoria, con unos 68.870 km², es el lago más grande de África."
+  },
+  {
+    "id": "GEO-4-025",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Qué estrecho separa Asia de Norteamérica?",
+    "options": [
+      "Estrecho de Gibraltar",
+      "Estrecho de Magallanes",
+      "Estrecho de Ormuz",
+      "Estrecho de Bering"
+    ],
+    "answer": 3,
+    "explanation": "El estrecho de Bering, de unos 82 km de ancho, separa Siberia de Alaska."
+  },
+  {
+    "id": "GEO-4-026",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la montaña más alta de Norteamérica?",
+    "options": [
+      "Denali",
+      "Monte Whitney",
+      "Monte Logan",
+      "Pico de Orizaba"
+    ],
+    "answer": 0,
+    "explanation": "El Denali, en Alaska, mide 6.190 m y es la montaña más alta de Norteamérica."
+  },
+  {
+    "id": "GEO-4-027",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Qué río es el más largo de Norteamérica?",
+    "options": [
+      "Río Bravo",
+      "Yukón",
+      "Misisipi",
+      "Colorado"
+    ],
+    "answer": 2,
+    "explanation": "El Misisipi, con unos 6.275 km contando el Misuri, es el río más largo de Norteamérica."
+  },
+  {
+    "id": "GEO-4-028",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la isla más grande del archipiélago de las islas Británicas?",
+    "options": [
+      "Irlanda",
+      "Gran Bretaña",
+      "Isla de Man",
+      "Isla de Wight"
+    ],
+    "answer": 1,
+    "explanation": "Gran Bretaña, con unos 209.000 km², es la isla más grande de las islas Británicas."
+  },
+  {
+    "id": "GEO-4-029",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿En qué país se encuentra el monte Kilimanjaro?",
+    "options": [
+      "Kenia",
+      "Uganda",
+      "Etiopía",
+      "Tanzania"
+    ],
+    "answer": 3,
+    "explanation": "El Kilimanjaro está en el noreste de Tanzania, cerca de la frontera con Kenia."
+  },
+  {
+    "id": "GEO-4-030",
+    "category": "geografia",
+    "level": 4,
+    "question": "¿Cuál es la segunda montaña más alta de Sudamérica, después del Aconcagua?",
+    "options": [
+      "Ojos del Salado",
+      "Huascarán",
+      "Chimborazo",
+      "Cotopaxi"
+    ],
+    "answer": 0,
+    "explanation": "El Ojos del Salado, en la frontera entre Chile y Argentina, mide 6.893 m."
+  },
+  {
+    "answer": 0,
+    "category": "geografia",
+    "explanation": "Tarawa del Sur es la capital de Kiribati; Majuro lo es de las Islas Marshall y Funafuti de Tuvalu.",
+    "id": "GEO-5-001",
+    "level": 5,
+    "options": [
+      "Tarawa",
+      "Majuro",
+      "Funafuti",
+      "Apia"
+    ],
+    "question": "¿Cuál es la capital de Kiribati?"
+  },
+  {
+    "answer": 3,
+    "category": "geografia",
+    "explanation": "Uagadugú es la capital de Burkina Faso; Bamako lo es de Malí y Niamey de Níger.",
+    "id": "GEO-5-002",
+    "level": 5,
+    "options": [
+      "Bamako",
+      "Niamey",
+      "Lomé",
+      "Uagadugú"
+    ],
+    "question": "¿Cuál es la capital de Burkina Faso?"
+  },
+  {
+    "answer": 2,
+    "category": "geografia",
+    "explanation": "La cumbre del Everest está en Nepal, en la frontera con China.",
+    "id": "GEO-5-003",
+    "level": 5,
+    "options": [
+      "China",
+      "India",
+      "Nepal",
+      "Bután"
+    ],
+    "question": "¿En qué país se encuentra la cumbre del monte Everest?"
+  },
+  {
+    "answer": 3,
+    "category": "geografia",
+    "explanation": "Ngerulmud es la capital de Palaos desde octubre de 2006, cuando sustituyó a Koror.",
+    "id": "GEO-5-004",
+    "level": 5,
+    "options": [
+      "Koror",
+      "Melekeok",
+      "Peleliu",
+      "Ngerulmud"
+    ],
+    "question": "¿Cuál es la capital de Palaos?"
+  },
+  {
+    "answer": 1,
+    "category": "geografia",
+    "explanation": "El monte Roraima marca el punto donde confluyen Venezuela, Brasil y Guyana.",
+    "id": "GEO-5-005",
+    "level": 5,
+    "options": [
+      "Venezuela, Colombia y Brasil",
+      "Venezuela, Brasil y Guyana",
+      "Guyana, Surinam y Brasil",
+      "Brasil, Perú y Colombia"
+    ],
+    "question": "¿Qué tres países comparten la cima del monte Roraima?"
+  },
+  {
+    "id": "GEO-5-006",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Tuvalu?",
+    "options": [
+      "Funafuti",
+      "Tarawa",
+      "Majuro",
+      "Apia"
+    ],
+    "answer": 0,
+    "explanation": "Funafuti, un atolón, es la capital de Tuvalu, en el Pacífico."
+  },
+  {
+    "id": "GEO-5-007",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de las Islas Marshall?",
+    "options": [
+      "Tarawa",
+      "Funafuti",
+      "Majuro",
+      "Yaren"
+    ],
+    "answer": 2,
+    "explanation": "Majuro es la capital de las Islas Marshall, en el Pacífico."
+  },
+  {
+    "id": "GEO-5-008",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de facto de Nauru?",
+    "options": [
+      "Alofi",
+      "Yaren",
+      "Majuro",
+      "Funafuti"
+    ],
+    "answer": 1,
+    "explanation": "Nauru no tiene capital oficial; Yaren, su distrito principal, actúa como capital de facto."
+  },
+  {
+    "id": "GEO-5-009",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Tonga?",
+    "options": [
+      "Apia",
+      "Suva",
+      "Port Vila",
+      "Nukualofa"
+    ],
+    "answer": 3,
+    "explanation": "Nukualofa es la capital de Tonga, en la isla de Tongatapu."
+  },
+  {
+    "id": "GEO-5-010",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Samoa?",
+    "options": [
+      "Apia",
+      "Nukualofa",
+      "Suva",
+      "Pago Pago"
+    ],
+    "answer": 0,
+    "explanation": "Apia es la capital de Samoa, en la isla de Upolu."
+  },
+  {
+    "id": "GEO-5-011",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Fiyi?",
+    "options": [
+      "Nadi",
+      "Apia",
+      "Suva",
+      "Lautoka"
+    ],
+    "answer": 2,
+    "explanation": "Suva es la capital de Fiyi, en la costa sureste de la isla de Viti Levu."
+  },
+  {
+    "id": "GEO-5-012",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Vanuatu?",
+    "options": [
+      "Honiara",
+      "Port Vila",
+      "Suva",
+      "Nouméa"
+    ],
+    "answer": 1,
+    "explanation": "Port Vila, en la isla de Éfaté, es la capital de Vanuatu."
+  },
+  {
+    "id": "GEO-5-013",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de las Islas Salomón?",
+    "options": [
+      "Port Vila",
+      "Port Moresby",
+      "Apia",
+      "Honiara"
+    ],
+    "answer": 3,
+    "explanation": "Honiara, en la isla de Guadalcanal, es la capital de las Islas Salomón."
+  },
+  {
+    "id": "GEO-5-014",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Papúa Nueva Guinea?",
+    "options": [
+      "Port Moresby",
+      "Honiara",
+      "Jayapura",
+      "Suva"
+    ],
+    "answer": 0,
+    "explanation": "Port Moresby es la capital de Papúa Nueva Guinea, en la costa sur de la isla de Nueva Guinea."
+  },
+  {
+    "id": "GEO-5-015",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Micronesia?",
+    "options": [
+      "Majuro",
+      "Koror",
+      "Palikir",
+      "Yaren"
+    ],
+    "answer": 2,
+    "explanation": "Palikir, en la isla de Pohnpei, es la capital de los Estados Federados de Micronesia."
+  },
+  {
+    "id": "GEO-5-016",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Eritrea?",
+    "options": [
+      "Adís Abeba",
+      "Asmara",
+      "Jartum",
+      "Yibuti"
+    ],
+    "answer": 1,
+    "explanation": "Asmara es la capital de Eritrea, en el Cuerno de África."
+  },
+  {
+    "id": "GEO-5-017",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Somalia?",
+    "options": [
+      "Adís Abeba",
+      "Nairobi",
+      "Jartum",
+      "Mogadiscio"
+    ],
+    "answer": 3,
+    "explanation": "Mogadiscio es la capital de Somalia, en la costa del océano Índico."
+  },
+  {
+    "id": "GEO-5-018",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Sudán del Sur?",
+    "options": [
+      "Yuba",
+      "Jartum",
+      "Kampala",
+      "Adís Abeba"
+    ],
+    "answer": 0,
+    "explanation": "Yuba es la capital de Sudán del Sur desde su independencia en 2011."
+  },
+  {
+    "id": "GEO-5-019",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de la República Centroafricana?",
+    "options": [
+      "Yaundé",
+      "Brazzaville",
+      "Bangui",
+      "Kinshasa"
+    ],
+    "answer": 2,
+    "explanation": "Bangui, a orillas del río Ubangui, es la capital de la República Centroafricana."
+  },
+  {
+    "id": "GEO-5-020",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Guinea Ecuatorial?",
+    "options": [
+      "Bata",
+      "Malabo",
+      "Libreville",
+      "Yaundé"
+    ],
+    "answer": 1,
+    "explanation": "Malabo, en la isla de Bioko, es la capital de Guinea Ecuatorial."
+  },
+  {
+    "id": "GEO-5-021",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Cabo Verde?",
+    "options": [
+      "Dakar",
+      "Bisáu",
+      "Mindelo",
+      "Praia"
+    ],
+    "answer": 3,
+    "explanation": "Praia, en la isla de Santiago, es la capital de Cabo Verde."
+  },
+  {
+    "id": "GEO-5-022",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Guinea-Bisáu?",
+    "options": [
+      "Bisáu",
+      "Praia",
+      "Conakri",
+      "Banjul"
+    ],
+    "answer": 0,
+    "explanation": "Bisáu es la capital de Guinea-Bisáu, en la costa de África occidental."
+  },
+  {
+    "id": "GEO-5-023",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es el país insular más pequeño del mundo por superficie?",
+    "options": [
+      "Tuvalu",
+      "Maldivas",
+      "Nauru",
+      "Barbados"
+    ],
+    "answer": 2,
+    "explanation": "Nauru, con unos 21 km², es el país insular más pequeño del mundo."
+  },
+  {
+    "id": "GEO-5-024",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la montaña más alta de Oceanía?",
+    "options": [
+      "Monte Cook",
+      "Puncak Jaya",
+      "Kilimanjaro",
+      "Kosciuszko"
+    ],
+    "answer": 1,
+    "explanation": "El Puncak Jaya, en Nueva Guinea, mide 4.884 m y es la montaña más alta de Oceanía."
+  },
+  {
+    "id": "GEO-5-025",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Qué desierto se considera el más antiguo del mundo?",
+    "options": [
+      "Atacama",
+      "Kalahari",
+      "Sahara",
+      "Namib"
+    ],
+    "answer": 3,
+    "explanation": "El desierto de Namib, en el suroeste de África, se estima que tiene unos 55 millones de años."
+  },
+  {
+    "id": "GEO-5-026",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Santo Tomé y Príncipe?",
+    "options": [
+      "Santo Tomé",
+      "Luanda",
+      "Libreville",
+      "Praia"
+    ],
+    "answer": 0,
+    "explanation": "Santo Tomé, en la isla del mismo nombre, es la capital de Santo Tomé y Príncipe."
+  },
+  {
+    "id": "GEO-5-027",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Belice?",
+    "options": [
+      "Ciudad de Belice",
+      "Guatemala",
+      "Belmopán",
+      "Managua"
+    ],
+    "answer": 2,
+    "explanation": "Belmopán es la capital de Belice desde 1970; Ciudad de Belice era la capital anterior."
+  },
+  {
+    "id": "GEO-5-028",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Surinam?",
+    "options": [
+      "Georgetown",
+      "Paramaribo",
+      "Cayena",
+      "Puerto España"
+    ],
+    "answer": 1,
+    "explanation": "Paramaribo es la capital de Surinam, a orillas del río Surinam."
+  },
+  {
+    "id": "GEO-5-029",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Guyana?",
+    "options": [
+      "Paramaribo",
+      "Cayena",
+      "Bridgetown",
+      "Georgetown"
+    ],
+    "answer": 3,
+    "explanation": "Georgetown es la capital de Guyana, en la costa atlántica de Sudamérica."
+  },
+  {
+    "id": "GEO-5-030",
+    "category": "geografia",
+    "level": 5,
+    "question": "¿Cuál es la capital de Liechtenstein?",
+    "options": [
+      "Vaduz",
+      "Berna",
+      "Innsbruck",
+      "San Marino"
+    ],
+    "answer": 0,
+    "explanation": "Vaduz es la capital de Liechtenstein, a orillas del río Rin."
+  }
+]

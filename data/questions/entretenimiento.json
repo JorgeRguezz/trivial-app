@@ -1,0 +1,2102 @@
+[
+  {
+    "answer": 0,
+    "category": "entretenimiento",
+    "explanation": "James Cameron dirigió «Titanic», una de las películas más taquilleras de la historia.",
+    "id": "ENT-1-001",
+    "level": 1,
+    "options": [
+      "James Cameron",
+      "Steven Spielberg",
+      "Christopher Nolan",
+      "Ridley Scott"
+    ],
+    "question": "¿Quién dirigió la película «Titanic» (1997)?"
+  },
+  {
+    "answer": 3,
+    "category": "entretenimiento",
+    "explanation": "Madonna lleva el título de Reina del Pop desde los años 80.",
+    "id": "ENT-1-002",
+    "level": 1,
+    "options": [
+      "Beyoncé",
+      "Lady Gaga",
+      "Britney Spears",
+      "Madonna"
+    ],
+    "question": "¿Qué cantante es conocida como la «Reina del Pop»?"
+  },
+  {
+    "answer": 2,
+    "category": "entretenimiento",
+    "explanation": "Walter White, interpretado por Bryan Cranston, es el protagonista de «Breaking Bad».",
+    "id": "ENT-1-003",
+    "level": 1,
+    "options": [
+      "Dexter",
+      "The Wire",
+      "Breaking Bad",
+      "Better Call Saul"
+    ],
+    "question": "¿En qué serie aparece el profesor de química Walter White?"
+  },
+  {
+    "answer": 3,
+    "category": "entretenimiento",
+    "explanation": "«WALL-E» (2008) sigue al robot que limpia la Tierra deshabitada.",
+    "id": "ENT-1-004",
+    "level": 1,
+    "options": [
+      "Up",
+      "Ratatouille",
+      "Toy Story",
+      "WALL-E"
+    ],
+    "question": "¿Qué película de Pixar tiene como protagonista a un robot que recoge basura en una Tierra abandonada?"
+  },
+  {
+    "answer": 1,
+    "category": "entretenimiento",
+    "explanation": "«Bohemian Rhapsody» es de Queen, escrita por Freddie Mercury en 1975.",
+    "id": "ENT-1-005",
+    "level": 1,
+    "options": [
+      "The Beatles",
+      "Queen",
+      "The Rolling Stones",
+      "Pink Floyd"
+    ],
+    "question": "¿Qué grupo británico es autor de «Bohemian Rhapsody»?"
+  },
+  {
+    "id": "ENT-1-006",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué actor interpretó al capitán Jack Sparrow en «Piratas del Caribe»?",
+    "options": [
+      "Brad Pitt",
+      "Tom Cruise",
+      "Johnny Depp",
+      "Orlando Bloom"
+    ],
+    "answer": 2,
+    "explanation": "Johnny Depp dio vida a Jack Sparrow en las cinco películas de la saga."
+  },
+  {
+    "id": "ENT-1-007",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué película de Disney tiene como protagonista a la sirena Ariel?",
+    "options": [
+      "La bella y la bestia",
+      "La sirenita",
+      "Aladdín",
+      "Pocahontas"
+    ],
+    "answer": 1,
+    "explanation": "Ariel es la protagonista de «La sirenita» (1989)."
+  },
+  {
+    "id": "ENT-1-008",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué grupo español interpreta «La Macarena»?",
+    "options": [
+      "Mecano",
+      "Hombres G",
+      "Estopa",
+      "Los del Río"
+    ],
+    "answer": 3,
+    "explanation": "«La Macarena» es el éxito mundial del dúo sevillano Los del Río."
+  },
+  {
+    "id": "ENT-1-009",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Cómo se llama el fontanero protagonista de los videojuegos de Nintendo?",
+    "options": [
+      "Luigi",
+      "Mario",
+      "Sonic",
+      "Donkey Kong"
+    ],
+    "answer": 1,
+    "explanation": "Mario, creado por Shigeru Miyamoto, debutó en «Donkey Kong» (1981)."
+  },
+  {
+    "id": "ENT-1-010",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué superhéroe es en realidad Bruce Wayne?",
+    "options": [
+      "Batman",
+      "Superman",
+      "Iron Man",
+      "Spiderman"
+    ],
+    "answer": 0,
+    "explanation": "Bruce Wayne es la identidad secreta de Batman."
+  },
+  {
+    "id": "ENT-1-011",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Quién interpretó a Forrest Gump en la película de 1994?",
+    "options": [
+      "Robert De Niro",
+      "Harrison Ford",
+      "Tom Hanks",
+      "Mel Gibson"
+    ],
+    "answer": 2,
+    "explanation": "Tom Hanks ganó el Óscar a mejor actor por «Forrest Gump»."
+  },
+  {
+    "id": "ENT-1-012",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Cómo se llama el león protagonista de «El rey león»?",
+    "options": [
+      "Mufasa",
+      "Scar",
+      "Timón",
+      "Simba"
+    ],
+    "answer": 3,
+    "explanation": "Simba es el cachorro protagonista de «El rey león» (1994)."
+  },
+  {
+    "id": "ENT-1-013",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué serie sigue a un grupo de amigos que se reúne en el café Central Perk?",
+    "options": [
+      "How I Met Your Mother",
+      "Friends",
+      "The Big Bang Theory",
+      "Seinfeld"
+    ],
+    "answer": 1,
+    "explanation": "El Central Perk es el café de «Friends», emitida entre 1994 y 2004."
+  },
+  {
+    "id": "ENT-1-014",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Quién escribió las novelas de «Harry Potter»?",
+    "options": [
+      "J.K. Rowling",
+      "J.R.R. Tolkien",
+      "Roald Dahl",
+      "C.S. Lewis"
+    ],
+    "answer": 0,
+    "explanation": "J.K. Rowling publicó el primer libro de la saga en 1997."
+  },
+  {
+    "id": "ENT-1-015",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿En qué videojuego aparece el personaje de Pikachu?",
+    "options": [
+      "Digimon",
+      "Yu-Gi-Oh!",
+      "Pokémon",
+      "Zelda"
+    ],
+    "answer": 2,
+    "explanation": "Pikachu es la mascota de la saga «Pokémon», creada en 1996."
+  },
+  {
+    "id": "ENT-1-016",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué cantante colombiana interpreta «Waka Waka», himno del Mundial de 2010?",
+    "options": [
+      "Shakira",
+      "Karol G",
+      "Jennifer Lopez",
+      "Rosalía"
+    ],
+    "answer": 0,
+    "explanation": "Shakira interpretó «Waka Waka (This Time for Africa)» en Sudáfrica 2010."
+  },
+  {
+    "id": "ENT-1-017",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué actriz interpretó a la princesa Leia en la trilogía original de «Star Wars»?",
+    "options": [
+      "Natalie Portman",
+      "Daisy Ridley",
+      "Sigourney Weaver",
+      "Carrie Fisher"
+    ],
+    "answer": 3,
+    "explanation": "Carrie Fisher interpretó a Leia Organa desde 1977."
+  },
+  {
+    "id": "ENT-1-018",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué cantante es conocido como el «Rey del Pop»?",
+    "options": [
+      "Elvis Presley",
+      "Freddie Mercury",
+      "Michael Jackson",
+      "Prince"
+    ],
+    "answer": 2,
+    "explanation": "Michael Jackson, autor de «Thriller», es el Rey del Pop."
+  },
+  {
+    "id": "ENT-1-019",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿En qué ciudad ficticia viven «Los Simpson»?",
+    "options": [
+      "Shelbyville",
+      "Springfield",
+      "Quahog",
+      "South Park"
+    ],
+    "answer": 1,
+    "explanation": "La familia Simpson vive en Springfield."
+  },
+  {
+    "id": "ENT-1-020",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué actor interpretó a Iron Man en el Universo Cinematográfico de Marvel?",
+    "options": [
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Mark Ruffalo",
+      "Robert Downey Jr."
+    ],
+    "answer": 3,
+    "explanation": "Robert Downey Jr. fue Tony Stark/Iron Man desde 2008 hasta 2019."
+  },
+  {
+    "id": "ENT-1-021",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Quién dirigió «Jurassic Park» (1993)?",
+    "options": [
+      "James Cameron",
+      "Steven Spielberg",
+      "George Lucas",
+      "Peter Jackson"
+    ],
+    "answer": 1,
+    "explanation": "Steven Spielberg dirigió «Jurassic Park», basada en la novela de Michael Crichton."
+  },
+  {
+    "id": "ENT-1-022",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué personaje amarillo come puntos en un laberinto en el videojuego clásico de 1980?",
+    "options": [
+      "Sonic",
+      "Donkey Kong",
+      "Pac-Man",
+      "Mario"
+    ],
+    "answer": 2,
+    "explanation": "Pac-Man, creado por Namco, debutó en los recreativos en 1980."
+  },
+  {
+    "id": "ENT-1-023",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué grupo español es autor de «La flaca»?",
+    "options": [
+      "Jarabe de Palo",
+      "La Oreja de Van Gogh",
+      "El Canto del Loco",
+      "Amaral"
+    ],
+    "answer": 0,
+    "explanation": "«La flaca» (1996) es el tema más famoso de Jarabe de Palo, liderado por Pau Donés."
+  },
+  {
+    "id": "ENT-1-024",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué cantante interpreta «Bailando» junto a Gente de Zona y Descemer Bueno?",
+    "options": [
+      "Ricky Martin",
+      "Alejandro Sanz",
+      "Marc Anthony",
+      "Enrique Iglesias"
+    ],
+    "answer": 3,
+    "explanation": "«Bailando» (2014) es uno de los mayores éxitos de Enrique Iglesias."
+  },
+  {
+    "id": "ENT-1-025",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿En qué año se estrenó «Coco», de Pixar?",
+    "options": [
+      "2015",
+      "2016",
+      "2017",
+      "2018"
+    ],
+    "answer": 2,
+    "explanation": "«Coco» se estrenó en 2017 y ganó el Óscar a la mejor película de animación."
+  },
+  {
+    "id": "ENT-1-026",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué juguete es Woody en «Toy Story»?",
+    "options": [
+      "Un astronauta",
+      "Un vaquero",
+      "Un dinosaurio",
+      "Un perro"
+    ],
+    "answer": 1,
+    "explanation": "Woody es un muñeco vaquero, el juguete favorito de Andy."
+  },
+  {
+    "id": "ENT-1-027",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué grupo británico canta «Yellow Submarine»?",
+    "options": [
+      "The Beatles",
+      "The Rolling Stones",
+      "Queen",
+      "Pink Floyd"
+    ],
+    "answer": 0,
+    "explanation": "«Yellow Submarine» es una canción de The Beatles de 1966."
+  },
+  {
+    "id": "ENT-1-028",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué mago ayuda a Frodo en «El Señor de los Anillos»?",
+    "options": [
+      "Saruman",
+      "Radagast",
+      "Dumbledore",
+      "Gandalf"
+    ],
+    "answer": 3,
+    "explanation": "Gandalf el Gris acompaña a la Comunidad del Anillo."
+  },
+  {
+    "id": "ENT-1-029",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué cantante puertorriqueño interpreta «Despacito» junto a Daddy Yankee?",
+    "options": [
+      "Maluma",
+      "Luis Fonsi",
+      "Bad Bunny",
+      "Ricky Martin"
+    ],
+    "answer": 1,
+    "explanation": "«Despacito» (2017) es el éxito mundial de Luis Fonsi con Daddy Yankee."
+  },
+  {
+    "id": "ENT-1-030",
+    "category": "entretenimiento",
+    "level": 1,
+    "question": "¿Qué película de 1975 tiene como protagonista a un tiburón blanco?",
+    "options": [
+      "Tiburón",
+      "Moby Dick",
+      "Orca",
+      "Piraña"
+    ],
+    "answer": 0,
+    "explanation": "«Tiburón», de Steven Spielberg, se estrenó en 1975."
+  },
+  {
+    "answer": 3,
+    "category": "entretenimiento",
+    "explanation": "Joaquin Phoenix ganó el Óscar por su papel de Arthur Fleck en «Joker».",
+    "id": "ENT-2-001",
+    "level": 2,
+    "options": [
+      "Leonardo DiCaprio",
+      "Adam Driver",
+      "Christian Bale",
+      "Joaquin Phoenix"
+    ],
+    "question": "¿Quién ganó el Óscar al mejor actor por su papel en «Joker» (2019)?"
+  },
+  {
+    "answer": 1,
+    "category": "entretenimiento",
+    "explanation": "La primera parte de la trilogía de Peter Jackson se estrenó en 2001.",
+    "id": "ENT-2-002",
+    "level": 2,
+    "options": [
+      "1999",
+      "2001",
+      "2003",
+      "2005"
+    ],
+    "question": "¿En qué año se estrenó «El Señor de los Anillos: La Comunidad del Anillo»?"
+  },
+  {
+    "answer": 2,
+    "category": "entretenimiento",
+    "explanation": "Emma Watson interpretó a Hermione en las ocho películas de Harry Potter.",
+    "id": "ENT-2-003",
+    "level": 2,
+    "options": [
+      "Keira Knightley",
+      "Natalie Portman",
+      "Emma Watson",
+      "Saoirse Ronan"
+    ],
+    "question": "¿Qué actriz interpretó a Hermione Granger en la saga de Harry Potter?"
+  },
+  {
+    "answer": 0,
+    "category": "entretenimiento",
+    "explanation": "«Imagine» es la canción más famosa de John Lennon en solitario.",
+    "id": "ENT-2-004",
+    "level": 2,
+    "options": [
+      "John Lennon",
+      "Paul McCartney",
+      "Bob Dylan",
+      "Elton John"
+    ],
+    "question": "¿Quién compuso e interpretó «Imagine» (1971)?"
+  },
+  {
+    "answer": 3,
+    "category": "entretenimiento",
+    "explanation": "«Juego de Tronos» adapta la saga «Canción de hielo y fuego» de George R. R. Martin.",
+    "id": "ENT-2-005",
+    "level": 2,
+    "options": [
+      "The Witcher",
+      "Vikingos",
+      "El Señor de los Anillos: Los Anillos de Poder",
+      "Juego de Tronos"
+    ],
+    "question": "¿Qué serie de HBO está basada en las novelas de George R. R. Martin?"
+  },
+  {
+    "id": "ENT-2-006",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿En qué año se estrenó «Pulp Fiction», de Quentin Tarantino?",
+    "options": [
+      "1992",
+      "1994",
+      "1996",
+      "1998"
+    ],
+    "answer": 1,
+    "explanation": "«Pulp Fiction» se estrenó en 1994 y ganó la Palma de Oro en Cannes."
+  },
+  {
+    "id": "ENT-2-007",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Qué banda británica es autora de «Stairway to Heaven»?",
+    "options": [
+      "Pink Floyd",
+      "The Rolling Stones",
+      "Led Zeppelin",
+      "Deep Purple"
+    ],
+    "answer": 2,
+    "explanation": "«Stairway to Heaven» (1971) es el tema más famoso de Led Zeppelin."
+  },
+  {
+    "id": "ENT-2-008",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Quién dirigió «La lista de Schindler» (1993)?",
+    "options": [
+      "Martin Scorsese",
+      "Francis Ford Coppola",
+      "Oliver Stone",
+      "Steven Spielberg"
+    ],
+    "answer": 3,
+    "explanation": "Spielberg ganó el Óscar a mejor director por «La lista de Schindler»."
+  },
+  {
+    "id": "ENT-2-009",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Qué actor interpretó a Neo en «Matrix» (1999)?",
+    "options": [
+      "Brad Pitt",
+      "Keanu Reeves",
+      "Tom Cruise",
+      "Will Smith"
+    ],
+    "answer": 1,
+    "explanation": "Keanu Reeves es Neo, el elegido, en la saga «Matrix»."
+  },
+  {
+    "id": "ENT-2-010",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Qué serie de HBO sigue a la familia mafiosa Soprano?",
+    "options": [
+      "Los Soprano",
+      "The Wire",
+      "Breaking Bad",
+      "Boardwalk Empire"
+    ],
+    "answer": 0,
+    "explanation": "«Los Soprano», creada por David Chase, se emitió entre 1999 y 2007."
+  },
+  {
+    "id": "ENT-2-011",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Cómo se llama el anciano protagonista de «Up» (2009)?",
+    "options": [
+      "Russell",
+      "Dug",
+      "Carl Fredricksen",
+      "Charles Muntz"
+    ],
+    "answer": 2,
+    "explanation": "Carl Fredricksen es el viudo que hace volar su casa con globos en «Up»."
+  },
+  {
+    "id": "ENT-2-012",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Quién compuso la banda sonora de «Star Wars» (1977)?",
+    "options": [
+      "Hans Zimmer",
+      "John Williams",
+      "James Horner",
+      "Ennio Morricone"
+    ],
+    "answer": 1,
+    "explanation": "John Williams compuso la mítica banda sonora de «Star Wars»."
+  },
+  {
+    "id": "ENT-2-013",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Qué cantante español es autor de «Mediterráneo»?",
+    "options": [
+      "Joaquín Sabina",
+      "Luis Eduardo Aute",
+      "Pablo Milanés",
+      "Joan Manuel Serrat"
+    ],
+    "answer": 3,
+    "explanation": "«Mediterráneo» (1971) es la canción más emblemática de Joan Manuel Serrat."
+  },
+  {
+    "id": "ENT-2-014",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿En qué año se estrenó la primera película de «Harry Potter»?",
+    "options": [
+      "1999",
+      "2000",
+      "2001",
+      "2002"
+    ],
+    "answer": 2,
+    "explanation": "«Harry Potter y la piedra filosofal» se estrenó en 2001."
+  },
+  {
+    "id": "ENT-2-015",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿En qué videojuego de Nintendo el protagonista es Link?",
+    "options": [
+      "The Legend of Zelda",
+      "Super Mario Bros.",
+      "Metroid",
+      "Donkey Kong"
+    ],
+    "answer": 0,
+    "explanation": "Link es el héroe de la saga «The Legend of Zelda», creada en 1986."
+  },
+  {
+    "id": "ENT-2-016",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Qué actriz ganó el Óscar a mejor actriz por «La La Land» (2016)?",
+    "options": [
+      "Jennifer Lawrence",
+      "Natalie Portman",
+      "Emma Stone",
+      "Brie Larson"
+    ],
+    "answer": 2,
+    "explanation": "Emma Stone ganó el Óscar por su papel de Mia en «La La Land»."
+  },
+  {
+    "id": "ENT-2-017",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Quién dirigió la trilogía de «El caballero oscuro»?",
+    "options": [
+      "Zack Snyder",
+      "Tim Burton",
+      "Sam Raimi",
+      "Christopher Nolan"
+    ],
+    "answer": 3,
+    "explanation": "Christopher Nolan dirigió la trilogía de Batman entre 2005 y 2012."
+  },
+  {
+    "id": "ENT-2-018",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Qué grupo interpreta «Smells Like Teen Spirit»?",
+    "options": [
+      "Pearl Jam",
+      "Soundgarden",
+      "Alice in Chains",
+      "Nirvana"
+    ],
+    "answer": 3,
+    "explanation": "«Smells Like Teen Spirit» (1991) es el himno de Nirvana."
+  },
+  {
+    "id": "ENT-2-019",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Qué serie de Netflix sigue a un profesor que planea atracar la Fábrica Nacional de Moneda y Timbre?",
+    "options": [
+      "Élite",
+      "La casa de papel",
+      "Vis a vis",
+      "Las chicas del cable"
+    ],
+    "answer": 1,
+    "explanation": "«La casa de papel» (2017) sigue al atraco liderado por el Profesor."
+  },
+  {
+    "id": "ENT-2-020",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Qué actor interpretó al Joker en «El caballero oscuro» (2008)?",
+    "options": [
+      "Heath Ledger",
+      "Joaquin Phoenix",
+      "Jack Nicholson",
+      "Jared Leto"
+    ],
+    "answer": 0,
+    "explanation": "Heath Ledger ganó el Óscar póstumo por su Joker en «El caballero oscuro»."
+  },
+  {
+    "id": "ENT-2-021",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Qué estudio de animación creó «Shrek» (2001)?",
+    "options": [
+      "Pixar",
+      "Illumination",
+      "DreamWorks",
+      "Blue Sky"
+    ],
+    "answer": 2,
+    "explanation": "«Shrek» es la primera película de DreamWorks Animation."
+  },
+  {
+    "id": "ENT-2-022",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Qué cantante británica interpreta «Someone Like You»?",
+    "options": [
+      "Adele",
+      "Dua Lipa",
+      "Amy Winehouse",
+      "Ellie Goulding"
+    ],
+    "answer": 0,
+    "explanation": "«Someone Like You» (2011) es uno de los grandes éxitos de Adele."
+  },
+  {
+    "id": "ENT-2-023",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Quién escribió «El Hobbit»?",
+    "options": [
+      "C.S. Lewis",
+      "George R.R. Martin",
+      "Terry Pratchett",
+      "J.R.R. Tolkien"
+    ],
+    "answer": 3,
+    "explanation": "J.R.R. Tolkien publicó «El Hobbit» en 1937."
+  },
+  {
+    "id": "ENT-2-024",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Cómo se llama la hermana de Elsa en «Frozen»?",
+    "options": [
+      "Anna",
+      "Rapunzel",
+      "Mérida",
+      "Moana"
+    ],
+    "answer": 0,
+    "explanation": "Anna es la hermana menor de Elsa en «Frozen» (2013)."
+  },
+  {
+    "id": "ENT-2-025",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Qué director español dirigió «Volver» (2006)?",
+    "options": [
+      "Alejandro Amenábar",
+      "Guillermo del Toro",
+      "Pedro Almodóvar",
+      "Álex de la Iglesia"
+    ],
+    "answer": 2,
+    "explanation": "Pedro Almodóvar dirigió «Volver», con Penélope Cruz como protagonista."
+  },
+  {
+    "id": "ENT-2-026",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿En qué ciudad ficticia transcurre «Grand Theft Auto V»?",
+    "options": [
+      "Liberty City",
+      "Los Santos",
+      "Vice City",
+      "San Fierro"
+    ],
+    "answer": 1,
+    "explanation": "«GTA V» (2013) transcurre en Los Santos, inspirada en Los Ángeles."
+  },
+  {
+    "id": "ENT-2-027",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Qué actriz interpretó a Katniss Everdeen en «Los juegos del hambre»?",
+    "options": [
+      "Jennifer Lawrence",
+      "Shailene Woodley",
+      "Emma Watson",
+      "Kristen Stewart"
+    ],
+    "answer": 0,
+    "explanation": "Jennifer Lawrence encarnó a Katniss en las cuatro películas de la saga."
+  },
+  {
+    "id": "ENT-2-028",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Qué actor interpretó a Sherlock Holmes en la serie de la BBC «Sherlock»?",
+    "options": [
+      "Martin Freeman",
+      "Robert Downey Jr.",
+      "Jonny Lee Miller",
+      "Benedict Cumberbatch"
+    ],
+    "answer": 3,
+    "explanation": "Benedict Cumberbatch fue Sherlock en la serie de la BBC (2010-2017)."
+  },
+  {
+    "id": "ENT-2-029",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿De qué país es originario el grupo BTS?",
+    "options": [
+      "Japón",
+      "China",
+      "Corea del Sur",
+      "Tailandia"
+    ],
+    "answer": 2,
+    "explanation": "BTS es un grupo surcoreano formado en Seúl en 2013."
+  },
+  {
+    "id": "ENT-2-030",
+    "category": "entretenimiento",
+    "level": 2,
+    "question": "¿Qué actriz interpretó a Rose en «Titanic» (1997)?",
+    "options": [
+      "Nicole Kidman",
+      "Kate Winslet",
+      "Cate Blanchett",
+      "Gwyneth Paltrow"
+    ],
+    "answer": 1,
+    "explanation": "Kate Winslet interpretó a Rose DeWitt Bukater en «Titanic»."
+  },
+  {
+    "answer": 0,
+    "category": "entretenimiento",
+    "explanation": "Bong Joon-ho dirigió «Parásitos», la primera película no anglófona en ganar el Óscar a mejor película.",
+    "id": "ENT-3-001",
+    "level": 3,
+    "options": [
+      "Bong Joon-ho",
+      "Park Chan-wook",
+      "Kim Jee-woon",
+      "Hirokazu Kore-eda"
+    ],
+    "question": "¿Quién dirigió «Parásitos» (2019), ganadora del Óscar a la mejor película?"
+  },
+  {
+    "answer": 3,
+    "category": "entretenimiento",
+    "explanation": "«El viaje de Chihiro» (2001) es de Studio Ghibli, el estudio cofundado por Hayao Miyazaki.",
+    "id": "ENT-3-002",
+    "level": 3,
+    "options": [
+      "Toei Animation",
+      "Madhouse",
+      "Production I.G",
+      "Studio Ghibli"
+    ],
+    "question": "¿Qué estudio de animación japonés creó «El viaje de Chihiro»?"
+  },
+  {
+    "answer": 0,
+    "category": "entretenimiento",
+    "explanation": "Hans Zimmer compuso la banda sonora de «Interstellar», famosa por su órgano.",
+    "id": "ENT-3-003",
+    "level": 3,
+    "options": [
+      "Hans Zimmer",
+      "John Williams",
+      "James Horner",
+      "Alexandre Desplat"
+    ],
+    "question": "¿Quién compuso la banda sonora de «Interstellar» (2014)?"
+  },
+  {
+    "answer": 2,
+    "category": "entretenimiento",
+    "explanation": "Guillermo del Toro dirigió «El laberinto del fauno», ambientada en la posguerra española.",
+    "id": "ENT-3-004",
+    "level": 3,
+    "options": [
+      "Alejandro G. Iñárritu",
+      "Alfonso Cuarón",
+      "Guillermo del Toro",
+      "Pedro Almodóvar"
+    ],
+    "question": "¿Quién dirigió «El laberinto del fauno» (2006)?"
+  },
+  {
+    "answer": 1,
+    "category": "entretenimiento",
+    "explanation": "El Dovahkiin es el protagonista de «The Elder Scrolls V: Skyrim» (2011).",
+    "id": "ENT-3-005",
+    "level": 3,
+    "options": [
+      "The Witcher 3",
+      "The Elder Scrolls V: Skyrim",
+      "Dragon Age: Inquisition",
+      "Dark Souls"
+    ],
+    "question": "¿En qué videojuego encarnas al «Sangre de Dragón» (Dovahkiin)?"
+  },
+  {
+    "id": "ENT-3-006",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Quién dirigió «Ciudadano Kane» (1941)?",
+    "options": [
+      "John Ford",
+      "Orson Welles",
+      "Alfred Hitchcock",
+      "Billy Wilder"
+    ],
+    "answer": 1,
+    "explanation": "Orson Welles dirigió y protagonizó «Ciudadano Kane» con solo 25 años."
+  },
+  {
+    "id": "ENT-3-007",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Qué película de Akira Kurosawa, de 1954, sigue a un grupo de guerreros contratados para proteger un pueblo?",
+    "options": [
+      "Rashomon",
+      "Los siete samuráis",
+      "Ran",
+      "Dersu Uzala"
+    ],
+    "answer": 1,
+    "explanation": "«Los siete samuráis» (1954) es una de las obras maestras de Kurosawa."
+  },
+  {
+    "id": "ENT-3-008",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Quién compuso la banda sonora de la trilogía de «El Señor de los Anillos»?",
+    "options": [
+      "Howard Shore",
+      "John Williams",
+      "Hans Zimmer",
+      "James Horner"
+    ],
+    "answer": 0,
+    "explanation": "Howard Shore ganó tres Óscar por la música de la trilogía de Peter Jackson."
+  },
+  {
+    "id": "ENT-3-009",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Qué actriz ha ganado más premios Óscar en la historia?",
+    "options": [
+      "Meryl Streep",
+      "Ingrid Bergman",
+      "Bette Davis",
+      "Katharine Hepburn"
+    ],
+    "answer": 3,
+    "explanation": "Katharine Hepburn ganó cuatro Óscar a mejor actriz, récord absoluto."
+  },
+  {
+    "id": "ENT-3-010",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿En qué año ocurrió el desastre nuclear que recrea la serie «Chernobyl»?",
+    "options": [
+      "1979",
+      "1986",
+      "1989",
+      "1991"
+    ],
+    "answer": 1,
+    "explanation": "El accidente de Chernóbil ocurrió el 26 de abril de 1986."
+  },
+  {
+    "id": "ENT-3-011",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Qué estudio desarrolló el videojuego «The Last of Us» (2013)?",
+    "options": [
+      "Rockstar Games",
+      "Bethesda",
+      "Naughty Dog",
+      "Ubisoft"
+    ],
+    "answer": 2,
+    "explanation": "Naughty Dog, creadores de «Uncharted», desarrolló «The Last of Us»."
+  },
+  {
+    "id": "ENT-3-012",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Qué película ganó la Palma de Oro en el Festival de Cannes de 2024?",
+    "options": [
+      "Anora",
+      "Emilia Pérez",
+      "La sustancia",
+      "Kinds of Kindness"
+    ],
+    "answer": 0,
+    "explanation": "«Anora», de Sean Baker, ganó la Palma de Oro en Cannes 2024."
+  },
+  {
+    "id": "ENT-3-013",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Quién es la artista con más premios Grammy de la historia?",
+    "options": [
+      "Taylor Swift",
+      "Adele",
+      "Lady Gaga",
+      "Beyoncé"
+    ],
+    "answer": 3,
+    "explanation": "Beyoncé suma 35 premios Grammy, más que ningún otro artista."
+  },
+  {
+    "id": "ENT-3-014",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Qué película de Guillermo del Toro ganó el Óscar a la mejor película de animación en 2023?",
+    "options": [
+      "Pinocho",
+      "El laberinto del fauno",
+      "La forma del agua",
+      "El espinazo del diablo"
+    ],
+    "answer": 0,
+    "explanation": "«Pinocho» (2022), de Guillermo del Toro, ganó el Óscar a la mejor película de animación."
+  },
+  {
+    "id": "ENT-3-015",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Qué actor interpretó a Vito Corleone en «El Padrino» (1972)?",
+    "options": [
+      "Al Pacino",
+      "Robert De Niro",
+      "Marlon Brando",
+      "James Caan"
+    ],
+    "answer": 2,
+    "explanation": "Marlon Brando ganó el Óscar por su Vito Corleone."
+  },
+  {
+    "id": "ENT-3-016",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Quiénes crearon la serie de animación «Rick y Morty»?",
+    "options": [
+      "Matt Groening y David X. Cohen",
+      "Dan Harmon y Justin Roiland",
+      "Trey Parker y Matt Stone",
+      "Seth MacFarlane"
+    ],
+    "answer": 1,
+    "explanation": "Dan Harmon y Justin Roiland crearon «Rick y Morty» en 2013."
+  },
+  {
+    "id": "ENT-3-017",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿De qué país es el estudio CD Projekt Red, creador de «The Witcher 3»?",
+    "options": [
+      "Polonia",
+      "Suecia",
+      "Finlandia",
+      "República Checa"
+    ],
+    "answer": 0,
+    "explanation": "CD Projekt Red es un estudio polaco fundado en Varsovia."
+  },
+  {
+    "id": "ENT-3-018",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Qué director español ganó el Óscar a la mejor película extranjera por «Mar adentro» (2004)?",
+    "options": [
+      "Pedro Almodóvar",
+      "Juan Antonio Bayona",
+      "Icíar Bollaín",
+      "Alejandro Amenábar"
+    ],
+    "answer": 3,
+    "explanation": "Alejandro Amenábar ganó el Óscar con «Mar adentro» en 2005."
+  },
+  {
+    "id": "ENT-3-019",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Qué película de Quentin Tarantino está ambientada en la Francia ocupada de la Segunda Guerra Mundial?",
+    "options": [
+      "Django desencadenado",
+      "Reservoir Dogs",
+      "Malditos bastardos",
+      "Jackie Brown"
+    ],
+    "answer": 2,
+    "explanation": "«Malditos bastardos» (2009) recrea una misión ficticia contra los nazis."
+  },
+  {
+    "id": "ENT-3-020",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Qué grupo británico lanzó el álbum «The Dark Side of the Moon» (1973)?",
+    "options": [
+      "The Who",
+      "Pink Floyd",
+      "Led Zeppelin",
+      "The Rolling Stones"
+    ],
+    "answer": 1,
+    "explanation": "«The Dark Side of the Moon» es el disco más famoso de Pink Floyd."
+  },
+  {
+    "id": "ENT-3-021",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Qué actriz interpretó a Clarice Starling en «El silencio de los corderos» (1991)?",
+    "options": [
+      "Jodie Foster",
+      "Sigourney Weaver",
+      "Glenn Close",
+      "Julianne Moore"
+    ],
+    "answer": 0,
+    "explanation": "Jodie Foster ganó el Óscar por su agente del FBI Clarice Starling."
+  },
+  {
+    "id": "ENT-3-022",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Qué película ganó el primer Óscar a la mejor película de animación?",
+    "options": [
+      "Toy Story",
+      "Buscando a Nemo",
+      "Shrek",
+      "Monstruos S.A."
+    ],
+    "answer": 2,
+    "explanation": "«Shrek» ganó el primer Óscar de animación, creado en 2002."
+  },
+  {
+    "id": "ENT-3-023",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Qué apellido tiene la familia protagonista de la serie «Succession»?",
+    "options": [
+      "Murdoch",
+      "Roy",
+      "Redstone",
+      "Hearst"
+    ],
+    "answer": 1,
+    "explanation": "La serie «Succession» sigue a la familia Roy, dueña de un imperio mediático."
+  },
+  {
+    "id": "ENT-3-024",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿En qué videojuego de 2017 exploras el reino de Hyrule en mundo abierto?",
+    "options": [
+      "The Legend of Zelda: Ocarina of Time",
+      "Super Mario Odyssey",
+      "Horizon Zero Dawn",
+      "The Legend of Zelda: Breath of the Wild"
+    ],
+    "answer": 3,
+    "explanation": "«Breath of the Wild» (2017) reinventó la saga Zelda con un mundo abierto."
+  },
+  {
+    "id": "ENT-3-025",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Quién dirigió «Mad Max: Furia en la carretera» (2015)?",
+    "options": [
+      "George Miller",
+      "Denis Villeneuve",
+      "Ridley Scott",
+      "James Cameron"
+    ],
+    "answer": 0,
+    "explanation": "George Miller, creador de la saga, dirigió «Furia en la carretera» a los 70 años."
+  },
+  {
+    "id": "ENT-3-026",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Qué actor interpretó a Hannibal Lecter en «El silencio de los corderos»?",
+    "options": [
+      "Jack Nicholson",
+      "Gary Oldman",
+      "Anthony Hopkins",
+      "Robert De Niro"
+    ],
+    "answer": 2,
+    "explanation": "Anthony Hopkins ganó el Óscar por Hannibal Lecter con solo unos 16 minutos en pantalla."
+  },
+  {
+    "id": "ENT-3-027",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Quién dirigió la película de animación japonesa «Akira» (1988)?",
+    "options": [
+      "Hayao Miyazaki",
+      "Satoshi Kon",
+      "Mamoru Oshii",
+      "Katsuhiro Otomo"
+    ],
+    "answer": 3,
+    "explanation": "Katsuhiro Otomo, autor del manga, dirigió la película «Akira»."
+  },
+  {
+    "id": "ENT-3-028",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Qué banda británica lanzó el álbum «OK Computer» en 1997?",
+    "options": [
+      "Radiohead",
+      "Coldplay",
+      "Oasis",
+      "The Verve"
+    ],
+    "answer": 0,
+    "explanation": "«OK Computer» es el tercer álbum de Radiohead."
+  },
+  {
+    "id": "ENT-3-029",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿En qué año se estrenó «El Padrino»?",
+    "options": [
+      "1969",
+      "1974",
+      "1976",
+      "1972"
+    ],
+    "answer": 3,
+    "explanation": "«El Padrino», de Francis Ford Coppola, se estrenó en 1972."
+  },
+  {
+    "id": "ENT-3-030",
+    "category": "entretenimiento",
+    "level": 3,
+    "question": "¿Qué película de Pixar sigue a un pez payaso que busca a su hijo Nemo?",
+    "options": [
+      "Buscando a Dory",
+      "Buscando a Nemo",
+      "Up",
+      "Monstruos S.A."
+    ],
+    "answer": 1,
+    "explanation": "«Buscando a Nemo» (2003) sigue a Marlin en su búsqueda por el océano."
+  },
+  {
+    "answer": 1,
+    "category": "entretenimiento",
+    "explanation": "Nino Rota compuso la célebre banda sonora de «El Padrino», incluido su tema principal.",
+    "id": "ENT-4-001",
+    "level": 4,
+    "options": [
+      "Ennio Morricone",
+      "Nino Rota",
+      "John Williams",
+      "Bernard Herrmann"
+    ],
+    "question": "¿Quién compuso la banda sonora de «El Padrino» (1972)?"
+  },
+  {
+    "answer": 3,
+    "category": "entretenimiento",
+    "explanation": "Roger Moore interpretó a Bond en 7 películas oficiales, más que ningún otro actor.",
+    "id": "ENT-4-002",
+    "level": 4,
+    "options": [
+      "Sean Connery",
+      "Daniel Craig",
+      "Pierce Brosnan",
+      "Roger Moore"
+    ],
+    "question": "¿Qué actor ha interpretado a James Bond en más películas oficiales de Eon Productions?"
+  },
+  {
+    "answer": 2,
+    "category": "entretenimiento",
+    "explanation": "«2001: Una odisea del espacio» se estrenó en 1968.",
+    "id": "ENT-4-003",
+    "level": 4,
+    "options": [
+      "1964",
+      "1971",
+      "1968",
+      "1975"
+    ],
+    "question": "¿En qué año se estrenó «2001: Una odisea del espacio», de Stanley Kubrick?"
+  },
+  {
+    "answer": 2,
+    "category": "entretenimiento",
+    "explanation": "Philip K. Dick publicó la novela en 1968; Ridley Scott la adaptó como «Blade Runner» en 1982.",
+    "id": "ENT-4-004",
+    "level": 4,
+    "options": [
+      "Isaac Asimov",
+      "Arthur C. Clarke",
+      "Philip K. Dick",
+      "Ray Bradbury"
+    ],
+    "question": "¿Quién escribió la novela «¿Sueñan los androides con ovejas eléctricas?», en la que se basa «Blade Runner»?"
+  },
+  {
+    "answer": 0,
+    "category": "entretenimiento",
+    "explanation": "«Persona», con Liv Ullmann y Bibi Andersson, es una de las obras maestras de Ingmar Bergman.",
+    "id": "ENT-4-005",
+    "level": 4,
+    "options": [
+      "Ingmar Bergman",
+      "Akira Kurosawa",
+      "Federico Fellini",
+      "Andrei Tarkovski"
+    ],
+    "question": "¿Quién dirigió «Persona» (1966), clásico del cine sueco?"
+  },
+  {
+    "id": "ENT-4-006",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Quién compuso la banda sonora de «Psicosis» (1960)?",
+    "options": [
+      "Bernard Herrmann",
+      "John Williams",
+      "Ennio Morricone",
+      "Henry Mancini"
+    ],
+    "answer": 0,
+    "explanation": "Bernard Herrmann compuso la famosa música de la escena de la ducha en «Psicosis»."
+  },
+  {
+    "id": "ENT-4-007",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Qué actor interpretó a James Bond en la película no oficial «Casino Royale» (1967)?",
+    "options": [
+      "Sean Connery",
+      "David Niven",
+      "George Lazenby",
+      "Roger Moore"
+    ],
+    "answer": 1,
+    "explanation": "David Niven fue Bond en la parodia «Casino Royale» de 1967."
+  },
+  {
+    "id": "ENT-4-008",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Quién escribió la novela en la que se basa «El resplandor» (1980)?",
+    "options": [
+      "Clive Barker",
+      "Peter Straub",
+      "Stephen King",
+      "Richard Matheson"
+    ],
+    "answer": 2,
+    "explanation": "Stephen King publicó «El resplandor» en 1977; Kubrick la adaptó en 1980."
+  },
+  {
+    "id": "ENT-4-009",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Quién dirigió «El séptimo sello» (1957)?",
+    "options": [
+      "Carl Theodor Dreyer",
+      "Andrei Tarkovski",
+      "Luis Buñuel",
+      "Ingmar Bergman"
+    ],
+    "answer": 3,
+    "explanation": "«El séptimo sello», con su partida de ajedrez con la Muerte, es de Ingmar Bergman."
+  },
+  {
+    "id": "ENT-4-010",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Quién fue la primera ganadora del Óscar a la mejor actriz?",
+    "options": [
+      "Janet Gaynor",
+      "Greta Garbo",
+      "Mary Pickford",
+      "Joan Crawford"
+    ],
+    "answer": 0,
+    "explanation": "Janet Gaynor ganó el primer Óscar a mejor actriz en 1929."
+  },
+  {
+    "id": "ENT-4-011",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Qué película de Fritz Lang, de 1927, es un clásico del cine mudo de ciencia ficción?",
+    "options": [
+      "M, el vampiro de Düsseldorf",
+      "El testamento del Dr. Mabuse",
+      "Metrópolis",
+      "Nosferatu"
+    ],
+    "answer": 2,
+    "explanation": "«Metrópolis» (1927) es la obra maestra de ciencia ficción de Fritz Lang."
+  },
+  {
+    "id": "ENT-4-012",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Qué videojuego de Nintendo 64 de 1998 protagoniza Link?",
+    "options": [
+      "The Legend of Zelda: Majora's Mask",
+      "The Legend of Zelda: Ocarina of Time",
+      "Super Mario 64",
+      "GoldenEye 007"
+    ],
+    "answer": 1,
+    "explanation": "«Ocarina of Time» (1998) es uno de los videojuegos mejor valorados de la historia."
+  },
+  {
+    "id": "ENT-4-013",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿En qué ciudad nació Freddie Mercury?",
+    "options": [
+      "Londres",
+      "Bombay",
+      "Dublín",
+      "Zanzíbar"
+    ],
+    "answer": 3,
+    "explanation": "Freddie Mercury nació en Stone Town, Zanzíbar, en 1946."
+  },
+  {
+    "id": "ENT-4-014",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2021?",
+    "options": [
+      "Nomadland",
+      "El padre",
+      "Mank",
+      "El juicio de los 7 de Chicago"
+    ],
+    "answer": 0,
+    "explanation": "«Nomadland», de Chloé Zhao, ganó el Óscar a mejor película en 2021."
+  },
+  {
+    "id": "ENT-4-015",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Quién dirigió «Rashomon» (1950)?",
+    "options": [
+      "Yasujirō Ozu",
+      "Kenji Mizoguchi",
+      "Akira Kurosawa",
+      "Mikio Naruse"
+    ],
+    "answer": 2,
+    "explanation": "«Rashomon» (1950) es la película que dio a conocer a Kurosawa en Occidente."
+  },
+  {
+    "id": "ENT-4-016",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Qué actor interpretó a Drácula en la película de 1931?",
+    "options": [
+      "Boris Karloff",
+      "Bela Lugosi",
+      "Christopher Lee",
+      "Max Schreck"
+    ],
+    "answer": 1,
+    "explanation": "Bela Lugosi encarnó a Drácula en la película de Universal de 1931."
+  },
+  {
+    "id": "ENT-4-017",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿En qué año se emitió el primer episodio de «Doctor Who»?",
+    "options": [
+      "1963",
+      "1958",
+      "1969",
+      "1973"
+    ],
+    "answer": 0,
+    "explanation": "«Doctor Who» se estrenó en la BBC el 23 de noviembre de 1963."
+  },
+  {
+    "id": "ENT-4-018",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Quién compuso la banda sonora de «Lawrence de Arabia» (1962)?",
+    "options": [
+      "John Barry",
+      "Miklós Rózsa",
+      "Elmer Bernstein",
+      "Maurice Jarre"
+    ],
+    "answer": 3,
+    "explanation": "Maurice Jarre ganó el Óscar por la música de «Lawrence de Arabia»."
+  },
+  {
+    "id": "ENT-4-019",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Qué película de Sergio Leone, de 1966, es un clásico del spaghetti western?",
+    "options": [
+      "Por un puñado de dólares",
+      "El bueno, el feo y el malo",
+      "La muerte tenía un precio",
+      "Érase una vez en América"
+    ],
+    "answer": 1,
+    "explanation": "«El bueno, el feo y el malo» (1966) es el western más famoso de Sergio Leone."
+  },
+  {
+    "id": "ENT-4-020",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Qué actriz interpretó a Honey Ryder, la primera chica Bond, en «Agente 007 contra el Dr. No»?",
+    "options": [
+      "Honor Blackman",
+      "Diana Rigg",
+      "Ursula Andress",
+      "Jane Seymour"
+    ],
+    "answer": 2,
+    "explanation": "Ursula Andress salió del mar con bikini blanco en «Dr. No» (1962)."
+  },
+  {
+    "id": "ENT-4-021",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Qué videojuego creó Hideo Kojima en 1998 para PlayStation?",
+    "options": [
+      "Metal Gear Solid",
+      "Resident Evil",
+      "Silent Hill",
+      "Final Fantasy VII"
+    ],
+    "answer": 0,
+    "explanation": "«Metal Gear Solid» (1998) es la obra más influyente de Hideo Kojima."
+  },
+  {
+    "id": "ENT-4-022",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Qué película de 1982 fue pionera en el uso extensivo de imágenes generadas por ordenador?",
+    "options": [
+      "Blade Runner",
+      "E.T.",
+      "El retorno del Jedi",
+      "Tron"
+    ],
+    "answer": 3,
+    "explanation": "«Tron» (1982) usó unos 15 minutos de CGI, algo inédito entonces."
+  },
+  {
+    "id": "ENT-4-023",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Quién dirigió «El gran dictador» (1940)?",
+    "options": [
+      "Ernst Lubitsch",
+      "Buster Keaton",
+      "Orson Welles",
+      "Charles Chaplin"
+    ],
+    "answer": 3,
+    "explanation": "Charles Chaplin dirigió y protagonizó su sátira de Hitler en «El gran dictador»."
+  },
+  {
+    "id": "ENT-4-024",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Qué álbum de Michael Jackson es el más vendido de la historia?",
+    "options": [
+      "Bad",
+      "Off the Wall",
+      "Thriller",
+      "Dangerous"
+    ],
+    "answer": 2,
+    "explanation": "«Thriller» (1982) ha vendido más de 70 millones de copias."
+  },
+  {
+    "id": "ENT-4-025",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Quién escribió el guion de «Chinatown» (1974)?",
+    "options": [
+      "Robert Towne",
+      "William Goldman",
+      "Francis Ford Coppola",
+      "Paul Schrader"
+    ],
+    "answer": 0,
+    "explanation": "Robert Towne ganó el Óscar al mejor guion original por «Chinatown»."
+  },
+  {
+    "id": "ENT-4-026",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Qué actor interpretó a Don Draper en «Mad Men»?",
+    "options": [
+      "Bryan Cranston",
+      "Jon Hamm",
+      "Matthew Weiner",
+      "Vincent Kartheiser"
+    ],
+    "answer": 1,
+    "explanation": "Jon Hamm interpretó al publicista Don Draper durante las siete temporadas de «Mad Men»."
+  },
+  {
+    "id": "ENT-4-027",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿En qué ciudad está ambientada «Vértigo» (1958), de Alfred Hitchcock?",
+    "options": [
+      "Los Ángeles",
+      "San Francisco",
+      "Nueva York",
+      "Chicago"
+    ],
+    "answer": 1,
+    "explanation": "«Vértigo» transcurre en San Francisco, con el puente Golden Gate como escenario clave."
+  },
+  {
+    "id": "ENT-4-028",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Qué estudio de videojuegos creó «Half-Life» (1998)?",
+    "options": [
+      "id Software",
+      "Epic Games",
+      "Valve",
+      "Blizzard"
+    ],
+    "answer": 2,
+    "explanation": "Valve, fundada por Gabe Newell, debutó con «Half-Life» en 1998."
+  },
+  {
+    "id": "ENT-4-029",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Qué actriz interpretó a Scarlett O'Hara en «Lo que el viento se llevó» (1939)?",
+    "options": [
+      "Vivien Leigh",
+      "Olivia de Havilland",
+      "Joan Fontaine",
+      "Bette Davis"
+    ],
+    "answer": 0,
+    "explanation": "Vivien Leigh ganó el Óscar por Scarlett O'Hara en «Lo que el viento se llevó»."
+  },
+  {
+    "id": "ENT-4-030",
+    "category": "entretenimiento",
+    "level": 4,
+    "question": "¿Qué cantante de ópera era conocida como «La Divina»?",
+    "options": [
+      "Montserrat Caballé",
+      "Renata Tebaldi",
+      "Joan Sutherland",
+      "Maria Callas"
+    ],
+    "answer": 3,
+    "explanation": "Maria Callas, «La Divina», fue la soprano más famosa del siglo XX."
+  },
+  {
+    "answer": 0,
+    "category": "entretenimiento",
+    "explanation": "«Alas» (Wings, 1927), de William A. Wellman, fue la primera ganadora del Óscar a mejor película.",
+    "id": "ENT-5-001",
+    "level": 5,
+    "options": [
+      "Alas",
+      "El cantante de jazz",
+      "Amanecer",
+      "El séptimo cielo"
+    ],
+    "question": "¿Qué película ganó el primer Óscar a la mejor película, en la ceremonia de 1929?"
+  },
+  {
+    "answer": 1,
+    "category": "entretenimiento",
+    "explanation": "Peter O'Toole fue nominado 8 veces y nunca ganó el Óscar competitivo; recibió uno honorífico en 2003.",
+    "id": "ENT-5-002",
+    "level": 5,
+    "options": [
+      "Richard Burton",
+      "Peter O'Toole",
+      "Albert Finney",
+      "Montgomery Clift"
+    ],
+    "question": "¿Qué actor acumula 8 nominaciones al Óscar como actor sin haber ganado nunca el premio competitivo?"
+  },
+  {
+    "answer": 2,
+    "category": "entretenimiento",
+    "explanation": "«La bella y la bestia» (1991) fue la primera película animada nominada a mejor película.",
+    "id": "ENT-5-003",
+    "level": 5,
+    "options": [
+      "Toy Story",
+      "Up",
+      "La bella y la bestia",
+      "Shrek"
+    ],
+    "question": "¿Cuál fue la primera película de animación nominada al Óscar a la mejor película?"
+  },
+  {
+    "answer": 3,
+    "category": "entretenimiento",
+    "explanation": "Alfred Newman ganó 9 Óscar a la mejor banda sonora, más que ningún otro compositor.",
+    "id": "ENT-5-004",
+    "level": 5,
+    "options": [
+      "John Williams",
+      "Ennio Morricone",
+      "Howard Shore",
+      "Alfred Newman"
+    ],
+    "question": "¿Qué compositor ha ganado más Óscar a la mejor banda sonora?"
+  },
+  {
+    "answer": 0,
+    "category": "entretenimiento",
+    "explanation": "«Juego de Tronos» ganó 59 premios Emmy, récord para una serie dramática.",
+    "id": "ENT-5-005",
+    "level": 5,
+    "options": [
+      "Juego de Tronos",
+      "Los Soprano",
+      "Breaking Bad",
+      "Mad Men"
+    ],
+    "question": "¿Qué serie dramática ha ganado más premios Emmy de la historia?"
+  },
+  {
+    "id": "ENT-5-006",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Qué película fue la primera en color en ganar el Óscar a la mejor película?",
+    "options": [
+      "Lo que el viento se llevó",
+      "El mago de Oz",
+      "Blancanieves y los siete enanitos",
+      "Rebeca"
+    ],
+    "answer": 0,
+    "explanation": "«Lo que el viento se llevó» (1939) fue la primera película en color ganadora del Óscar."
+  },
+  {
+    "id": "ENT-5-007",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Quién es la persona más joven en ganar un Óscar competitivo?",
+    "options": [
+      "Anna Paquin",
+      "Tatum O'Neal",
+      "Shirley Temple",
+      "Patty Duke"
+    ],
+    "answer": 1,
+    "explanation": "Tatum O'Neal ganó el Óscar con 10 años por «Luna de papel» (1973)."
+  },
+  {
+    "id": "ENT-5-008",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Qué director acumula cinco nominaciones al Óscar a mejor director sin haber ganado nunca el premio competitivo?",
+    "options": [
+      "Stanley Kubrick",
+      "Alfred Hitchcock",
+      "Robert Altman",
+      "Ridley Scott"
+    ],
+    "answer": 2,
+    "explanation": "Robert Altman fue nominado por «M*A*S*H», «Nashville», «El juego de Hollywood», «Vidas cruzadas» y «Gosford Park»."
+  },
+  {
+    "id": "ENT-5-009",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Cuál es el videojuego individual más vendido de la historia?",
+    "options": [
+      "Grand Theft Auto V",
+      "Tetris",
+      "Wii Sports",
+      "Minecraft"
+    ],
+    "answer": 3,
+    "explanation": "«Minecraft» ha vendido más de 300 millones de copias desde 2011."
+  },
+  {
+    "id": "ENT-5-010",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Quién fue el primer actor en interpretar a James Bond en pantalla?",
+    "options": [
+      "Barry Nelson",
+      "Sean Connery",
+      "David Niven",
+      "Roger Moore"
+    ],
+    "answer": 0,
+    "explanation": "Barry Nelson fue Bond en la adaptación televisiva de «Casino Royale» en 1954."
+  },
+  {
+    "id": "ENT-5-011",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Cuál fue el primer largometraje de animación de la historia?",
+    "options": [
+      "Pinocho",
+      "Fantasía",
+      "Blancanieves y los siete enanitos",
+      "Dumbo"
+    ],
+    "answer": 2,
+    "explanation": "«Blancanieves y los siete enanitos» (1937) fue el primer largometraje animado de Disney."
+  },
+  {
+    "id": "ENT-5-012",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Quién fue el primer actor en ganar dos Óscar a mejor actor de forma consecutiva?",
+    "options": [
+      "Humphrey Bogart",
+      "Spencer Tracy",
+      "Gary Cooper",
+      "Clark Gable"
+    ],
+    "answer": 1,
+    "explanation": "Spencer Tracy ganó en 1937 y 1938 por «Capitanes intrépidos» y «Forja de hombres»."
+  },
+  {
+    "id": "ENT-5-013",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Qué película de 1927 fue la primera con sonido sincronizado?",
+    "options": [
+      "Luces de la ciudad",
+      "El ángel azul",
+      "Amanecer",
+      "El cantante de jazz"
+    ],
+    "answer": 3,
+    "explanation": "«El cantante de jazz» (1927) fue la primera película con diálogo sincronizado."
+  },
+  {
+    "id": "ENT-5-014",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Quién compuso la banda sonora de «Ben-Hur» (1959)?",
+    "options": [
+      "Miklós Rózsa",
+      "Franz Waxman",
+      "Alfred Newman",
+      "Dimitri Tiomkin"
+    ],
+    "answer": 0,
+    "explanation": "Miklós Rózsa ganó el Óscar por la música de «Ben-Hur»."
+  },
+  {
+    "id": "ENT-5-015",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Qué película de Pedro Almodóvar ganó el León de Oro en Venecia en 2024?",
+    "options": [
+      "Dolor y gloria",
+      "Madres paralelas",
+      "La habitación de al lado",
+      "Julieta"
+    ],
+    "answer": 2,
+    "explanation": "«La habitación de al lado» (2024) ganó el León de Oro, el primero de Almodóvar."
+  },
+  {
+    "id": "ENT-5-016",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿En qué año se estrenó la serie «Twin Peaks»?",
+    "options": [
+      "1988",
+      "1990",
+      "1992",
+      "1994"
+    ],
+    "answer": 1,
+    "explanation": "«Twin Peaks», de David Lynch y Mark Frost, se estrenó en 1990."
+  },
+  {
+    "id": "ENT-5-017",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Qué videojuego de 1993 popularizó el modo multijugador deathmatch?",
+    "options": [
+      "Doom",
+      "Quake",
+      "Duke Nukem 3D",
+      "Wolfenstein 3D"
+    ],
+    "answer": 0,
+    "explanation": "«Doom» (1993), de id Software, popularizó el deathmatch en red."
+  },
+  {
+    "id": "ENT-5-018",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Cuál fue la primera película de Pixar?",
+    "options": [
+      "Bichos",
+      "Monstruos S.A.",
+      "Buscando a Nemo",
+      "Toy Story"
+    ],
+    "answer": 3,
+    "explanation": "«Toy Story» (1995) fue el primer largometraje de Pixar."
+  },
+  {
+    "id": "ENT-5-019",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Qué actor interpretó a Atticus Finch en «Matar a un ruiseñor» (1962)?",
+    "options": [
+      "James Stewart",
+      "Henry Fonda",
+      "Gregory Peck",
+      "Spencer Tracy"
+    ],
+    "answer": 2,
+    "explanation": "Gregory Peck ganó el Óscar por Atticus Finch en «Matar a un ruiseñor»."
+  },
+  {
+    "id": "ENT-5-020",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Quién dirigió «El acorazado Potemkin» (1925)?",
+    "options": [
+      "Dziga Vertov",
+      "Serguéi Eisenstein",
+      "Fritz Lang",
+      "Jean Renoir"
+    ],
+    "answer": 1,
+    "explanation": "Serguéi Eisenstein dirigió «El acorazado Potemkin», famoso por la escalinata de Odesa."
+  },
+  {
+    "id": "ENT-5-021",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Cuál es la película más taquillera de la historia sin ajustar por inflación?",
+    "options": [
+      "Avatar",
+      "Vengadores: Endgame",
+      "Titanic",
+      "Avatar: El sentido del agua"
+    ],
+    "answer": 0,
+    "explanation": "«Avatar» (2009) lidera la taquilla mundial con unos 2.900 millones de dólares."
+  },
+  {
+    "id": "ENT-5-022",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Qué actor interpretó al primer Doctor en «Doctor Who» (1963)?",
+    "options": [
+      "Patrick Troughton",
+      "Jon Pertwee",
+      "Tom Baker",
+      "William Hartnell"
+    ],
+    "answer": 3,
+    "explanation": "William Hartnell fue el Primer Doctor entre 1963 y 1966."
+  },
+  {
+    "id": "ENT-5-023",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Quién dirigió «La regla del juego» (1939), considerada una de las mejores películas de la historia?",
+    "options": [
+      "Marcel Carné",
+      "François Truffaut",
+      "Jean Renoir",
+      "Jean-Luc Godard"
+    ],
+    "answer": 2,
+    "explanation": "«La regla del juego» es la obra maestra de Jean Renoir."
+  },
+  {
+    "id": "ENT-5-024",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Qué actriz ganó el Óscar a mejor actriz por «Network» (1976)?",
+    "options": [
+      "Jane Fonda",
+      "Faye Dunaway",
+      "Diane Keaton",
+      "Ellen Burstyn"
+    ],
+    "answer": 1,
+    "explanation": "Faye Dunaway ganó el Óscar por su periodista en «Network» (1976)."
+  },
+  {
+    "id": "ENT-5-025",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿En qué año se celebró la primera ceremonia de los premios Óscar?",
+    "options": [
+      "1929",
+      "1927",
+      "1931",
+      "1934"
+    ],
+    "answer": 0,
+    "explanation": "La primera ceremonia de los Óscar se celebró el 16 de mayo de 1929."
+  },
+  {
+    "id": "ENT-5-026",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Qué videojuego de Atari de 1972 es considerado el primer videojuego comercial de éxito?",
+    "options": [
+      "Space Invaders",
+      "Asteroids",
+      "Breakout",
+      "Pong"
+    ],
+    "answer": 3,
+    "explanation": "«Pong» (1972) fue el primer gran éxito comercial de Atari."
+  },
+  {
+    "id": "ENT-5-027",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Qué artista es el más vendido de la historia en Estados Unidos según la RIAA?",
+    "options": [
+      "Elvis Presley",
+      "Michael Jackson",
+      "The Beatles",
+      "Garth Brooks"
+    ],
+    "answer": 2,
+    "explanation": "The Beatles son el artista con más discos certificados por la RIAA en EE. UU."
+  },
+  {
+    "id": "ENT-5-028",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Qué película de Akira Kurosawa ganó el Óscar a la mejor película extranjera en 1976?",
+    "options": [
+      "Ran",
+      "Dersu Uzala",
+      "Kagemusha",
+      "Los siete samuráis"
+    ],
+    "answer": 1,
+    "explanation": "«Dersu Uzala» (1975), coproducción soviético-japonesa, ganó el Óscar en 1976."
+  },
+  {
+    "id": "ENT-5-029",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Qué película de Stanley Kubrick está basada en una novela de Anthony Burgess?",
+    "options": [
+      "La naranja mecánica",
+      "Barry Lyndon",
+      "El resplandor",
+      "Eyes Wide Shut"
+    ],
+    "answer": 0,
+    "explanation": "«La naranja mecánica» (1971) adapta la novela de Anthony Burgess de 1962."
+  },
+  {
+    "id": "ENT-5-030",
+    "category": "entretenimiento",
+    "level": 5,
+    "question": "¿Quién dirigió «El hombre elefante» (1980)?",
+    "options": [
+      "Martin Scorsese",
+      "Ridley Scott",
+      "Terry Gilliam",
+      "David Lynch"
+    ],
+    "answer": 3,
+    "explanation": "David Lynch dirigió «El hombre elefante», su segunda película."
+  }
+]

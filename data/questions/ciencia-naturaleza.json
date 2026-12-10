@@ -1,0 +1,2102 @@
+[
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "Su color rojizo se debe al óxido de hierro de su superficie.",
+    "id": "CIE-1-001",
+    "level": 1,
+    "options": [
+      "Venus",
+      "Marte",
+      "Júpiter",
+      "Mercurio"
+    ],
+    "question": "¿Qué planeta es conocido como el «planeta rojo»?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "Cada molécula de agua está formada por dos átomos de hidrógeno y uno de oxígeno.",
+    "id": "CIE-1-002",
+    "level": 1,
+    "options": [
+      "CO₂",
+      "O₂",
+      "H₂O",
+      "NaCl"
+    ],
+    "question": "¿Cuál es la fórmula química del agua?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "Las plantas captan CO₂ y liberan oxígeno al fabricar su alimento.",
+    "id": "CIE-1-003",
+    "level": 1,
+    "options": [
+      "Oxígeno",
+      "Nitrógeno",
+      "Hidrógeno",
+      "Dióxido de carbono"
+    ],
+    "question": "¿Qué gas absorben las plantas durante la fotosíntesis?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "El corazón late unas 100.000 veces al día para impulsar la sangre.",
+    "id": "CIE-1-004",
+    "level": 1,
+    "options": [
+      "Corazón",
+      "Hígado",
+      "Pulmón",
+      "Riñón"
+    ],
+    "question": "¿Qué órgano bombea la sangre por todo el cuerpo humano?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "Todos los organismos están formados por una o más células.",
+    "id": "CIE-1-005",
+    "level": 1,
+    "options": [
+      "La célula",
+      "El tejido",
+      "El átomo",
+      "El ADN"
+    ],
+    "question": "¿Cuál es la unidad básica de todos los seres vivos?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "Los electrones se mueven alrededor del núcleo del átomo.",
+    "id": "CIE-2-001",
+    "level": 2,
+    "options": [
+      "Protón",
+      "Neutrón",
+      "Electrón",
+      "Fotón"
+    ],
+    "question": "¿Qué partícula subatómica tiene carga eléctrica negativa?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El aluminio constituye alrededor del 8 % de la corteza terrestre.",
+    "id": "CIE-2-002",
+    "level": 2,
+    "options": [
+      "Hierro",
+      "Aluminio",
+      "Cobre",
+      "Zinc"
+    ],
+    "question": "¿Cuál es el metal más abundante en la corteza terrestre?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "Los humanos tenemos 23 pares de cromosomas, 46 en total.",
+    "id": "CIE-2-003",
+    "level": 2,
+    "options": [
+      "23",
+      "44",
+      "48",
+      "46"
+    ],
+    "question": "¿Cuántos cromosomas tiene una célula humana normal?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "Los anillos de Saturno están formados por hielo y roca.",
+    "id": "CIE-2-004",
+    "level": 2,
+    "options": [
+      "Saturno",
+      "Marte",
+      "Júpiter",
+      "Neptuno"
+    ],
+    "question": "¿Qué planeta es famoso por sus anillos?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "La luz recorre aproximadamente 299.792 km/s en el vacío.",
+    "id": "CIE-2-005",
+    "level": 2,
+    "options": [
+      "300.000 km/s",
+      "150.000 km/s",
+      "450.000 km/s",
+      "1.000.000 km/s"
+    ],
+    "question": "¿A qué velocidad viaja la luz en el vacío?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "«Fe» viene del latín ferrum, que significa hierro.",
+    "id": "CIE-3-001",
+    "level": 3,
+    "options": [
+      "Flúor",
+      "Fósforo",
+      "Hierro",
+      "Plomo"
+    ],
+    "question": "¿Qué elemento químico tiene el símbolo «Fe»?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El ohmio (Ω) mide la oposición al paso de la corriente eléctrica.",
+    "id": "CIE-3-002",
+    "level": 3,
+    "options": [
+      "Voltio",
+      "Ohmio",
+      "Amperio",
+      "Vatio"
+    ],
+    "question": "¿Cuál es la unidad de medida de la resistencia eléctrica?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "Los rayos gamma tienen longitudes de onda inferiores a unos 10 picómetros, mucho menores que las de la luz visible.",
+    "id": "CIE-3-003",
+    "level": 3,
+    "options": [
+      "Luz visible",
+      "Rayos gamma",
+      "Rayos infrarrojos",
+      "Rayos ultravioleta"
+    ],
+    "question": "¿Qué tipo de radiación electromagnética tiene la longitud de onda más corta?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El fémur, en el muslo, puede medir cerca de medio metro en un adulto.",
+    "id": "CIE-3-004",
+    "level": 3,
+    "options": [
+      "Tibia",
+      "Fémur",
+      "Húmero",
+      "Radio"
+    ],
+    "question": "¿Cuál es el hueso más largo del cuerpo humano?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "El neón emite su característico color rojo anaranjado al electrificarse.",
+    "id": "CIE-3-005",
+    "level": 3,
+    "options": [
+      "Argón",
+      "Kriptón",
+      "Xenón",
+      "Neón"
+    ],
+    "question": "¿Qué gas noble se usa tradicionalmente en los letreros luminosos de neón?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "Es el número de partículas que hay en un mol de sustancia.",
+    "id": "CIE-4-001",
+    "level": 4,
+    "options": [
+      "6,022 × 10²³",
+      "1,602 × 10⁻¹⁹",
+      "9,109 × 10⁻³¹",
+      "3,00 × 10⁸"
+    ],
+    "question": "¿Qué valor tiene aproximadamente la constante de Avogadro?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "Heisenberg lo formuló en 1927 y limita la precisión simultánea de ambas magnitudes.",
+    "id": "CIE-4-002",
+    "level": 4,
+    "options": [
+      "Principio de exclusión de Pauli",
+      "Principio de superposición",
+      "Principio de incertidumbre de Heisenberg",
+      "Principio de correspondencia"
+    ],
+    "question": "¿Qué principio de la física cuántica afirma que no se pueden conocer a la vez con total precisión la posición y el momento de una partícula?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "El mercurio funde a −38,8 °C, por lo que es líquido a temperatura ambiente.",
+    "id": "CIE-4-003",
+    "level": 4,
+    "options": [
+      "Cesio",
+      "Galio",
+      "Sodio",
+      "Mercurio"
+    ],
+    "question": "¿Cuál es el único metal que es líquido a temperatura ambiente?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "La atmósfera dispersa la luz azul mucho más que la roja.",
+    "id": "CIE-4-004",
+    "level": 4,
+    "options": [
+      "Refracción atmosférica",
+      "Efecto Doppler",
+      "Difracción de Fraunhofer",
+      "Dispersión de Rayleigh"
+    ],
+    "question": "¿Qué fenómeno explica que el cielo se vea azul?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "La plata tiene la mayor conductividad eléctrica de todos los metales, por encima del cobre.",
+    "id": "CIE-4-005",
+    "level": 4,
+    "options": [
+      "Cobre",
+      "Oro",
+      "Plata",
+      "Aluminio"
+    ],
+    "question": "¿Qué metal es el mejor conductor de la electricidad?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "El oganesón (Og) es el elemento más pesado de la tabla periódica.",
+    "id": "CIE-5-001",
+    "level": 5,
+    "options": [
+      "Oganesón",
+      "Livermorio",
+      "Teneso",
+      "Moscovio"
+    ],
+    "question": "¿Qué elemento químico tiene el número atómico 118?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El helio se detectó en el espectro solar en 1868 y no se aisló en la Tierra hasta 1895.",
+    "id": "CIE-5-002",
+    "level": 5,
+    "options": [
+      "Hidrógeno",
+      "Helio",
+      "Litio",
+      "Neón"
+    ],
+    "question": "¿Qué elemento se descubrió en el Sol antes de encontrarse en la Tierra?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "Un día venusiano dura 243 días terrestres y su año solo 225.",
+    "id": "CIE-5-003",
+    "level": 5,
+    "options": [
+      "Mercurio",
+      "Marte",
+      "Urano",
+      "Venus"
+    ],
+    "question": "¿Qué planeta tarda más en girar sobre sí mismo que en dar una vuelta alrededor del Sol?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "El osmio tiene una densidad de 22,59 g/cm³, ligeramente superior a la del iridio.",
+    "id": "CIE-5-004",
+    "level": 5,
+    "options": [
+      "Iridio",
+      "Plomo",
+      "Osmio",
+      "Platino"
+    ],
+    "question": "¿Qué elemento es el más denso de la tabla periódica?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "Un objeto necesita unos 11,2 km/s para escapar de la gravedad terrestre sin propulsión adicional.",
+    "id": "CIE-5-005",
+    "level": 5,
+    "options": [
+      "7,9 km/s",
+      "11,2 km/s",
+      "16,7 km/s",
+      "29,8 km/s"
+    ],
+    "question": "¿Cuál es la velocidad de escape de la Tierra?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El nitrógeno constituye alrededor del 78 % de la atmósfera terrestre.",
+    "id": "CIE-1-006",
+    "level": 1,
+    "options": [
+      "Dióxido de carbono",
+      "Nitrógeno",
+      "Oxígeno",
+      "Argón"
+    ],
+    "question": "¿Qué gas es el más abundante en la atmósfera terrestre?"
+  },
+  {
+    "id": "CIE-1-007",
+    "category": "ciencia-naturaleza",
+    "level": 1,
+    "question": "¿Cuál es el órgano más grande del cuerpo humano?",
+    "options": [
+      "El corazón",
+      "El hígado",
+      "La piel",
+      "El cerebro"
+    ],
+    "answer": 2,
+    "explanation": "La piel es el órgano más grande del cuerpo humano, con unos 2 m² de superficie en un adulto."
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "El guepardo alcanza unos 100 km/h en carreras cortas.",
+    "id": "CIE-1-008",
+    "level": 1,
+    "options": [
+      "León",
+      "Caballo",
+      "Antílope",
+      "Guepardo"
+    ],
+    "question": "¿Qué animal terrestre es el más rápido?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "La ballena azul puede superar los 30 metros y las 150 toneladas.",
+    "id": "CIE-1-009",
+    "level": 1,
+    "options": [
+      "Ballena azul",
+      "Oso polar",
+      "Elefante africano",
+      "Jirafa"
+    ],
+    "question": "¿Qué mamífero es el más grande del mundo?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "A nivel del mar el agua hierve a 100 °C.",
+    "id": "CIE-1-010",
+    "level": 1,
+    "options": [
+      "100 °C",
+      "80 °C",
+      "90 °C",
+      "120 °C"
+    ],
+    "question": "¿A cuántos grados Celsius hierve el agua a nivel del mar?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "La luz solar permite que la piel sintetice vitamina D.",
+    "id": "CIE-1-011",
+    "level": 1,
+    "options": [
+      "Vitamina A",
+      "Vitamina D",
+      "Vitamina C",
+      "Vitamina B12"
+    ],
+    "question": "¿Qué vitamina produce la piel al exponerse al sol?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "Mercurio es el planeta más próximo al Sol.",
+    "id": "CIE-1-012",
+    "level": 1,
+    "options": [
+      "Mercurio",
+      "Tierra",
+      "Venus",
+      "Marte"
+    ],
+    "question": "¿Qué planeta es el más cercano al Sol?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "Los riñones filtran la sangre y forman la orina.",
+    "id": "CIE-1-013",
+    "level": 1,
+    "options": [
+      "Bazo",
+      "Riñón",
+      "Páncreas",
+      "Hígado"
+    ],
+    "question": "¿Qué órgano humano filtra la sangre y produce la orina?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "La Luna es el único satélite natural de la Tierra.",
+    "id": "CIE-1-014",
+    "level": 1,
+    "options": [
+      "Europa",
+      "Titán",
+      "Fobos",
+      "La Luna"
+    ],
+    "question": "¿Cómo se llama el satélite natural de la Tierra?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "La gravedad del Sol mantiene a los planetas en órbita.",
+    "id": "CIE-1-015",
+    "level": 1,
+    "options": [
+      "Gravedad",
+      "Fricción",
+      "Magnetismo",
+      "Inercia"
+    ],
+    "question": "¿Qué fuerza mantiene a los planetas en órbita alrededor del Sol?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "El oxígeno es el gas que el cuerpo usa para obtener energía.",
+    "id": "CIE-1-016",
+    "level": 1,
+    "options": [
+      "Helio",
+      "Hidrógeno",
+      "Oxígeno",
+      "Nitrógeno"
+    ],
+    "question": "¿Qué gas necesitan los humanos para respirar?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "El termómetro mide la temperatura.",
+    "id": "CIE-1-017",
+    "level": 1,
+    "options": [
+      "Higrómetro",
+      "Altímetro",
+      "Termómetro",
+      "Barómetro"
+    ],
+    "question": "¿Qué instrumento se usa para medir la temperatura?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "Los años bisiestos tienen 366 días, con un 29 de febrero.",
+    "id": "CIE-1-018",
+    "level": 1,
+    "options": [
+      "366",
+      "365",
+      "367",
+      "364"
+    ],
+    "question": "¿Cuántos días tiene un año bisiesto?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "Las hojas captan la luz del Sol para la fotosíntesis.",
+    "id": "CIE-1-019",
+    "level": 1,
+    "options": [
+      "Flor",
+      "Raíz",
+      "Hoja",
+      "Tallo"
+    ],
+    "question": "¿Qué parte de la planta realiza la fotosíntesis principalmente?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "El murciélago es el único mamífero con vuelo activo; la ardilla voladora solo planea.",
+    "id": "CIE-1-020",
+    "level": 1,
+    "options": [
+      "Colibrí",
+      "Búho",
+      "Murciélago",
+      "Ardilla voladora"
+    ],
+    "question": "¿Qué animal es el único mamífero capaz de volar?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "El ADN guarda las instrucciones genéticas de los seres vivos.",
+    "id": "CIE-1-021",
+    "level": 1,
+    "options": [
+      "ATP",
+      "Glucosa",
+      "ADN",
+      "ARN"
+    ],
+    "question": "¿Qué molécula guarda la información genética de los seres vivos?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El Sahara, el mayor desierto cálido del mundo, está en el norte de África.",
+    "id": "CIE-1-022",
+    "level": 1,
+    "options": [
+      "Asia",
+      "África",
+      "América del Sur",
+      "Australia"
+    ],
+    "question": "¿En qué continente se encuentra el desierto del Sahara?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El símbolo «O» corresponde al oxígeno.",
+    "id": "CIE-1-023",
+    "level": 1,
+    "options": [
+      "Plata",
+      "Oxígeno",
+      "Osmio",
+      "Oro"
+    ],
+    "question": "¿Qué elemento químico tiene el símbolo «O»?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "Las arañas tienen ocho patas, a diferencia de los insectos, que tienen seis.",
+    "id": "CIE-1-024",
+    "level": 1,
+    "options": [
+      "10",
+      "4",
+      "6",
+      "8"
+    ],
+    "question": "¿Cuántas patas tiene una araña?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "Júpiter es el planeta más grande del sistema solar.",
+    "id": "CIE-1-025",
+    "level": 1,
+    "options": [
+      "Saturno",
+      "Júpiter",
+      "Urano",
+      "Neptuno"
+    ],
+    "question": "¿Qué planeta es el más grande del sistema solar?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "La hemoglobina de los glóbulos rojos da el color rojo a la sangre.",
+    "id": "CIE-1-026",
+    "level": 1,
+    "options": [
+      "Melanina",
+      "Colágeno",
+      "Hemoglobina",
+      "Queratina"
+    ],
+    "question": "¿Qué sustancia hace que la sangre sea roja?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "A nivel del mar el agua se congela a 0 °C.",
+    "id": "CIE-1-027",
+    "level": 1,
+    "options": [
+      "0 °C",
+      "4 °C",
+      "-10 °C",
+      "10 °C"
+    ],
+    "question": "¿A qué temperatura se congela el agua a nivel del mar?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "En los pulmones el oxígeno pasa a la sangre y sale el dióxido de carbono.",
+    "id": "CIE-1-028",
+    "level": 1,
+    "options": [
+      "Riñones",
+      "Corazón",
+      "Hígado",
+      "Pulmones"
+    ],
+    "question": "¿Qué órganos realizan el intercambio de gases al respirar?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "El otoño sigue al verano en el ciclo de las estaciones.",
+    "id": "CIE-1-029",
+    "level": 1,
+    "options": [
+      "Verano",
+      "Invierno",
+      "Primavera",
+      "Otoño"
+    ],
+    "question": "¿Qué estación sigue al verano?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "El hierro es ferromagnético y resulta atraído por los imanes.",
+    "id": "CIE-1-030",
+    "level": 1,
+    "options": [
+      "Hierro",
+      "Aluminio",
+      "Plomo",
+      "Cobre"
+    ],
+    "question": "¿Qué metal es atraído por un imán?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "Un adulto tiene 206 huesos; los bebés nacen con unos 300 que se fusionan al crecer.",
+    "id": "CIE-2-006",
+    "level": 2,
+    "options": [
+      "206",
+      "226",
+      "256",
+      "186"
+    ],
+    "question": "¿Cuántos huesos tiene el esqueleto de un humano adulto?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "El páncreas produce la insulina que regula el azúcar en sangre.",
+    "id": "CIE-2-007",
+    "level": 2,
+    "options": [
+      "Páncreas",
+      "Tiroides",
+      "Hígado",
+      "Bazo"
+    ],
+    "question": "¿Qué órgano produce la insulina?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "El hidrógeno es el elemento más abundante del universo, seguido del helio.",
+    "id": "CIE-2-008",
+    "level": 2,
+    "options": [
+      "Helio",
+      "Oxígeno",
+      "Carbono",
+      "Hidrógeno"
+    ],
+    "question": "¿Qué elemento es el más abundante del universo?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "El efecto invernadero de Venus eleva su superficie a unos 465 °C.",
+    "id": "CIE-2-009",
+    "level": 2,
+    "options": [
+      "Venus",
+      "Marte",
+      "Mercurio",
+      "Júpiter"
+    ],
+    "question": "¿Qué planeta es el más caliente del sistema solar?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "El gen es la unidad básica de la herencia.",
+    "id": "CIE-2-010",
+    "level": 2,
+    "options": [
+      "Cromosoma",
+      "Alelo",
+      "Gen",
+      "Proteína"
+    ],
+    "question": "¿Cuál es la unidad básica de la herencia?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "Darwin propuso la evolución por selección natural en «El origen de las especies» (1859).",
+    "id": "CIE-2-011",
+    "level": 2,
+    "options": [
+      "Lamarck",
+      "Darwin",
+      "Mendel",
+      "Pasteur"
+    ],
+    "question": "¿Qué científico formuló la teoría de la evolución por selección natural?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "La clorofila es el pigmento verde que capta la luz en la fotosíntesis.",
+    "id": "CIE-2-012",
+    "level": 2,
+    "options": [
+      "Melanina",
+      "Caroteno",
+      "Hemoglobina",
+      "Clorofila"
+    ],
+    "question": "¿Qué pigmento da el color verde a las plantas?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "La Luna está a unos 384.400 km de la Tierra de media.",
+    "id": "CIE-2-013",
+    "level": 2,
+    "options": [
+      "150.000 km",
+      "1.000.000 km",
+      "384.400 km",
+      "38.400 km"
+    ],
+    "question": "¿Cuál es la distancia aproximada de la Tierra a la Luna?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El delfín es un mamífero: respira aire y amamanta a sus crías.",
+    "id": "CIE-2-014",
+    "level": 2,
+    "options": [
+      "Anfibio",
+      "Mamífero",
+      "Pez",
+      "Reptil"
+    ],
+    "question": "¿Qué tipo de animal es un delfín?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "Un hexágono tiene seis lados, como las celdas de un panal.",
+    "id": "CIE-2-015",
+    "level": 2,
+    "options": [
+      "5",
+      "8",
+      "7",
+      "6"
+    ],
+    "question": "¿Cuántos lados tiene un hexágono?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "Las mitocondrias generan la mayor parte de la energía (ATP) de la célula.",
+    "id": "CIE-2-016",
+    "level": 2,
+    "options": [
+      "Ribosoma",
+      "Lisosoma",
+      "Núcleo",
+      "Mitocondria"
+    ],
+    "question": "¿Qué parte de la célula produce la mayor parte de la energía?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "«Au» viene de aurum, el nombre latino del oro.",
+    "id": "CIE-2-017",
+    "level": 2,
+    "options": [
+      "Argón",
+      "Aluminio",
+      "Oro",
+      "Plata"
+    ],
+    "question": "¿Qué metal tiene el símbolo «Au»?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "En un eclipse solar la Luna se interpone entre la Tierra y el Sol.",
+    "id": "CIE-2-018",
+    "level": 2,
+    "options": [
+      "Eclipse solar",
+      "Eclipse lunar",
+      "Solsticio",
+      "Marea viva"
+    ],
+    "question": "¿Qué fenómeno se produce cuando la Luna se interpone entre la Tierra y el Sol?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "La sangre, impulsada por el corazón, distribuye el oxígeno por el cuerpo.",
+    "id": "CIE-2-019",
+    "level": 2,
+    "options": [
+      "Sistema linfático",
+      "Sistema nervioso",
+      "Sistema circulatorio",
+      "Sistema digestivo"
+    ],
+    "question": "¿Qué sistema del cuerpo humano transporta el oxígeno a los tejidos?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "El agua pura tiene pH 7, el valor neutro de la escala.",
+    "id": "CIE-2-020",
+    "level": 2,
+    "options": [
+      "0",
+      "5",
+      "7",
+      "14"
+    ],
+    "question": "¿Cuál es el pH del agua pura?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "Júpiter gira sobre sí mismo en unas 10 horas, el día más corto del sistema solar.",
+    "id": "CIE-2-021",
+    "level": 2,
+    "options": [
+      "Marte",
+      "Júpiter",
+      "Venus",
+      "Saturno"
+    ],
+    "question": "¿Qué planeta tiene el día más corto?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "El barómetro mide la presión atmosférica.",
+    "id": "CIE-2-022",
+    "level": 2,
+    "options": [
+      "Anemómetro",
+      "Termómetro",
+      "Higrómetro",
+      "Barómetro"
+    ],
+    "question": "¿Qué instrumento mide la presión atmosférica?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "La troposfera es la capa más baja de la atmósfera, donde ocurre el clima.",
+    "id": "CIE-2-023",
+    "level": 2,
+    "options": [
+      "Troposfera",
+      "Estratosfera",
+      "Ionosfera",
+      "Mesosfera"
+    ],
+    "question": "¿Cómo se llama la capa de la atmósfera donde vivimos?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "El avestruz pone los huevos más grandes, de hasta unos 15 cm.",
+    "id": "CIE-2-024",
+    "level": 2,
+    "options": [
+      "Cocodrilo",
+      "Gallina",
+      "Pingüino",
+      "Avestruz"
+    ],
+    "question": "¿Qué animal pone los huevos más grandes?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "Las rocas ígneas se forman al enfriarse y solidificarse el magma.",
+    "id": "CIE-2-025",
+    "level": 2,
+    "options": [
+      "Ígnea",
+      "Calcárea",
+      "Sedimentaria",
+      "Metamórfica"
+    ],
+    "question": "¿Qué tipo de roca se forma al enfriarse el magma?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El metano es el componente principal del gas natural.",
+    "id": "CIE-2-026",
+    "level": 2,
+    "options": [
+      "Propano",
+      "Metano",
+      "Butano",
+      "Etano"
+    ],
+    "question": "¿Cuál es el principal componente del gas natural?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "Einstein publicó la relatividad especial en 1905 y la general en 1915.",
+    "id": "CIE-2-027",
+    "level": 2,
+    "options": [
+      "Newton",
+      "Einstein",
+      "Bohr",
+      "Galileo"
+    ],
+    "question": "¿Qué científico propuso la teoría de la relatividad?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "Todos los insectos tienen seis patas.",
+    "id": "CIE-2-028",
+    "level": 2,
+    "options": [
+      "6",
+      "4",
+      "10",
+      "8"
+    ],
+    "question": "¿Cuántas patas tiene un insecto?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "La vitamina K es esencial para que la sangre coagule.",
+    "id": "CIE-2-029",
+    "level": 2,
+    "options": [
+      "Vitamina D",
+      "Vitamina C",
+      "Vitamina K",
+      "Vitamina A"
+    ],
+    "question": "¿Qué vitamina es necesaria para la coagulación de la sangre?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "La Gran Mancha Roja es una tormenta gigante de Júpiter que dura siglos.",
+    "id": "CIE-2-030",
+    "level": 2,
+    "options": [
+      "Neptuno",
+      "Júpiter",
+      "Marte",
+      "Saturno"
+    ],
+    "question": "¿Qué planeta es conocido por su Gran Mancha Roja?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "«Na» viene de natrium, el nombre latino del sodio.",
+    "id": "CIE-3-006",
+    "level": 3,
+    "options": [
+      "Nitrógeno",
+      "Níquel",
+      "Sodio",
+      "Neón"
+    ],
+    "question": "¿Qué elemento químico tiene el símbolo «Na»?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "La sal común es cloruro de sodio, NaCl.",
+    "id": "CIE-3-007",
+    "level": 3,
+    "options": [
+      "NaCl",
+      "NaOH",
+      "CaCl₂",
+      "KCl"
+    ],
+    "question": "¿Cuál es la fórmula química de la sal común?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "La segunda ley de Newton establece que F = m · a.",
+    "id": "CIE-3-008",
+    "level": 3,
+    "options": [
+      "Ley de Boyle",
+      "Primera ley de Newton",
+      "Segunda ley de Newton",
+      "Ley de Hooke"
+    ],
+    "question": "¿Qué ley física relaciona fuerza, masa y aceleración?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "Alexander Fleming descubrió la penicilina en 1928.",
+    "id": "CIE-3-009",
+    "level": 3,
+    "options": [
+      "Pasteur",
+      "Jenner",
+      "Fleming",
+      "Koch"
+    ],
+    "question": "¿Quién descubrió la penicilina?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "Watson y Crick describieron la doble hélice del ADN en 1953.",
+    "id": "CIE-3-010",
+    "level": 3,
+    "options": [
+      "Anillo simple",
+      "Triple hélice",
+      "Hoja plegada",
+      "Doble hélice"
+    ],
+    "question": "¿Qué estructura del ADN descubrieron Watson y Crick en 1953?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El Monte Olimpo de Marte mide unos 22 km, el volcán más alto del sistema solar.",
+    "id": "CIE-3-011",
+    "level": 3,
+    "options": [
+      "Monte Everest",
+      "Monte Olimpo",
+      "Mauna Kea",
+      "Teide"
+    ],
+    "question": "¿Cuál es el volcán más alto del sistema solar?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "El hercio (Hz) mide la frecuencia en ciclos por segundo.",
+    "id": "CIE-3-012",
+    "level": 3,
+    "options": [
+      "Hercio",
+      "Julio",
+      "Pascal",
+      "Tesla"
+    ],
+    "question": "¿Cuál es la unidad de medida de la frecuencia?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "El núcleo externo, de hierro y níquel fundidos, genera el campo magnético terrestre.",
+    "id": "CIE-3-013",
+    "level": 3,
+    "options": [
+      "Corteza",
+      "Manto",
+      "Litosfera",
+      "Núcleo externo"
+    ],
+    "question": "¿Qué capa de la Tierra está formada por hierro y níquel fundidos?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "La sangre 0- no tiene antígenos A, B ni Rh, por lo que puede donarse a todos.",
+    "id": "CIE-3-014",
+    "level": 3,
+    "options": [
+      "0-",
+      "AB+",
+      "A+",
+      "B-"
+    ],
+    "question": "¿Qué grupo sanguíneo es el donante universal?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "La piel es el órgano más grande del cuerpo humano, con unos 2 m² en un adulto.",
+    "id": "CIE-3-015",
+    "level": 3,
+    "options": [
+      "Pulmón",
+      "Piel",
+      "Hígado",
+      "Cerebro"
+    ],
+    "question": "¿Qué órgano humano es el más grande?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "El genoma humano tiene unos 3.000 millones de pares de bases.",
+    "id": "CIE-3-016",
+    "level": 3,
+    "options": [
+      "300.000 millones",
+      "300 millones",
+      "30.000 millones",
+      "3.000 millones"
+    ],
+    "question": "¿Cuántos pares de bases tiene aproximadamente el genoma humano?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El fotón es la partícula elemental que constituye la luz.",
+    "id": "CIE-3-017",
+    "level": 3,
+    "options": [
+      "Electrón",
+      "Fotón",
+      "Neutrón",
+      "Protón"
+    ],
+    "question": "¿Qué partícula es el cuanto de luz?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "Neptuno tiene los vientos más rápidos del sistema solar, de hasta unos 2.100 km/h.",
+    "id": "CIE-3-018",
+    "level": 3,
+    "options": [
+      "Neptuno",
+      "Saturno",
+      "Júpiter",
+      "Urano"
+    ],
+    "question": "¿Qué planeta tiene los vientos más rápidos del sistema solar?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "Próxima Centauri está a unos 4,24 años luz, la estrella más cercana al Sol.",
+    "id": "CIE-3-019",
+    "level": 3,
+    "options": [
+      "Próxima Centauri",
+      "Alfa Centauri A",
+      "Sirio",
+      "Vega"
+    ],
+    "question": "¿Cuál es la estrella más cercana al Sol?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "El cuarzo está formado por dióxido de silicio (SiO₂).",
+    "id": "CIE-3-020",
+    "level": 3,
+    "options": [
+      "Sulfato de calcio",
+      "Óxido de hierro",
+      "Dióxido de silicio",
+      "Carbonato de calcio"
+    ],
+    "question": "¿Qué mineral es el componente principal del cuarzo?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "Copérnico propuso que la Tierra gira alrededor del Sol en «De revolutionibus» (1543).",
+    "id": "CIE-3-021",
+    "level": 3,
+    "options": [
+      "Ptolomeo",
+      "Galileo",
+      "Kepler",
+      "Copérnico"
+    ],
+    "question": "¿Qué científico propuso el modelo heliocéntrico?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "Un año luz es la distancia que recorre la luz en un año: unos 9,46 billones de km.",
+    "id": "CIE-3-022",
+    "level": 3,
+    "options": [
+      "Unidad de brillo de las estrellas",
+      "Tiempo que tarda la luz en dar la vuelta a la Tierra",
+      "Distancia que recorre la luz en un año",
+      "Tiempo que tarda la luz en llegar del Sol a la Tierra"
+    ],
+    "question": "¿Qué es un año luz?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "Los tardígrados han sobrevivido expuestos al vacío del espacio en experimentos orbitales.",
+    "id": "CIE-3-023",
+    "level": 3,
+    "options": [
+      "Ácaro",
+      "Escarabajo",
+      "Tardígrado",
+      "Medusa"
+    ],
+    "question": "¿Qué animal puede sobrevivir en el vacío del espacio?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El wolframio funde a 3.422 °C, el punto de fusión más alto de los metales.",
+    "id": "CIE-3-024",
+    "level": 3,
+    "options": [
+      "Titanio",
+      "Wolframio",
+      "Hierro",
+      "Platino"
+    ],
+    "question": "¿Qué metal tiene el punto de fusión más alto?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "La superficie visible del Sol está a unos 5.500 °C.",
+    "id": "CIE-3-025",
+    "level": 3,
+    "options": [
+      "15.000 °C",
+      "5.500 °C",
+      "1.500 °C",
+      "50.000 °C"
+    ],
+    "question": "¿Cuál es la temperatura de la superficie visible del Sol?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "La ley de Boyle dice que, a temperatura constante, presión y volumen son inversamente proporcionales.",
+    "id": "CIE-3-026",
+    "level": 3,
+    "options": [
+      "Ley de Boyle",
+      "Ley de Charles",
+      "Ley de Dalton",
+      "Ley de Avogadro"
+    ],
+    "question": "¿Qué ley explica que la presión y el volumen de un gas son inversamente proporcionales a temperatura constante?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "El cráneo es la estructura ósea que protege el cerebro.",
+    "id": "CIE-3-027",
+    "level": 3,
+    "options": [
+      "Escápula",
+      "Costillas",
+      "Pelvis",
+      "Cráneo"
+    ],
+    "question": "¿Qué conjunto de huesos protege el cerebro?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "En un eclipse lunar la Tierra se interpone entre el Sol y la Luna.",
+    "id": "CIE-3-028",
+    "level": 3,
+    "options": [
+      "Tránsito de Venus",
+      "Ocultación",
+      "Eclipse solar",
+      "Eclipse lunar"
+    ],
+    "question": "¿Qué tipo de eclipse ocurre cuando la Tierra se interpone entre el Sol y la Luna?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "Los glóbulos rojos llevan el oxígeno de los pulmones a los tejidos.",
+    "id": "CIE-3-029",
+    "level": 3,
+    "options": [
+      "Producir anticuerpos",
+      "Transportar oxígeno",
+      "Regular la temperatura",
+      "Coagular la sangre"
+    ],
+    "question": "¿Cuál es la función principal de los glóbulos rojos?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "El acero es una aleación cuyo componente principal es el hierro.",
+    "id": "CIE-3-030",
+    "level": 3,
+    "options": [
+      "Hierro",
+      "Níquel",
+      "Carbono",
+      "Cromo"
+    ],
+    "question": "¿Qué elemento químico es el principal componente del acero?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "En el núcleo del Sol, donde ocurre la fusión nuclear, la temperatura supera los 15 millones de °C.",
+    "id": "CIE-4-006",
+    "level": 4,
+    "options": [
+      "15 millones de °C",
+      "1,5 millones de °C",
+      "150 millones de °C",
+      "5.500 °C"
+    ],
+    "question": "¿Cuál es la temperatura aproximada del núcleo del Sol?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El sonido viaja en el agua a unos 1.500 m/s, más de cuatro veces más rápido que en el aire.",
+    "id": "CIE-4-007",
+    "level": 4,
+    "options": [
+      "300.000 km/s",
+      "1.500 m/s",
+      "340 m/s",
+      "3.000 m/s"
+    ],
+    "question": "¿A qué velocidad aproximada viaja el sonido en el agua?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "Titán, la mayor luna de Saturno, tiene lagos y mares de metano y etano líquidos.",
+    "id": "CIE-4-008",
+    "level": 4,
+    "options": [
+      "Encélado",
+      "Tetis",
+      "Rea",
+      "Titán"
+    ],
+    "question": "¿Qué luna de Saturno tiene lagos y mares de metano líquido?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "El bosón de Higgs se anunció en 2012 en el CERN, tras los experimentos del LHC.",
+    "id": "CIE-4-009",
+    "level": 4,
+    "options": [
+      "2010",
+      "2008",
+      "2012",
+      "2015"
+    ],
+    "question": "¿En qué año se anunció el descubrimiento del bosón de Higgs?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "J. J. Thomson descubrió el electrón en 1897 estudiando los rayos catódicos.",
+    "id": "CIE-4-010",
+    "level": 4,
+    "options": [
+      "Neutrón",
+      "Positrón",
+      "Protón",
+      "Electrón"
+    ],
+    "question": "¿Qué partícula subatómica descubrió J. J. Thomson en 1897?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "Andrómeda es la gran galaxia espiral más cercana, a unos 2,5 millones de años luz.",
+    "id": "CIE-4-011",
+    "level": 4,
+    "options": [
+      "Triángulo",
+      "Gran Nube de Magallanes",
+      "Andrómeda",
+      "Sombrero"
+    ],
+    "question": "¿Cuál es la gran galaxia espiral más cercana a la Vía Láctea?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "La constante de Planck vale aproximadamente 6,626 × 10⁻³⁴ julios por segundo.",
+    "id": "CIE-4-012",
+    "level": 4,
+    "options": [
+      "9,109 × 10⁻³¹ kg",
+      "8,314 J/(mol·K)",
+      "1,602 × 10⁻¹⁹ J",
+      "6,626 × 10⁻³⁴ J·s"
+    ],
+    "question": "¿Qué valor tiene aproximadamente la constante de Planck?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "La refracción desvía la luz al cambiar de medio, por ejemplo del aire al agua.",
+    "id": "CIE-4-013",
+    "level": 4,
+    "options": [
+      "Refracción",
+      "Polarización",
+      "Reflexión",
+      "Difracción"
+    ],
+    "question": "¿Qué fenómeno hace que la luz se desvíe al pasar del aire al agua?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "El oxígeno es el elemento más abundante de la corteza terrestre, con cerca del 46 % en masa.",
+    "id": "CIE-4-014",
+    "level": 4,
+    "options": [
+      "Oxígeno",
+      "Aluminio",
+      "Hierro",
+      "Silicio"
+    ],
+    "question": "¿Qué elemento es el más abundante en la corteza terrestre?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El argón, con un 0,93 % del aire, es el gas noble más abundante de la atmósfera.",
+    "id": "CIE-4-015",
+    "level": 4,
+    "options": [
+      "Helio",
+      "Argón",
+      "Kriptón",
+      "Neón"
+    ],
+    "question": "¿Qué gas noble es el más abundante en la atmósfera?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "El principio de exclusión de Pauli prohíbe que dos fermiones ocupen el mismo estado cuántico.",
+    "id": "CIE-4-016",
+    "level": 4,
+    "options": [
+      "Pauli",
+      "Dirac",
+      "Heisenberg",
+      "Schrödinger"
+    ],
+    "question": "¿Qué físico enunció el principio de exclusión que lleva su nombre?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "La Tierra es el planeta más denso del sistema solar, con 5,51 g/cm³.",
+    "id": "CIE-4-017",
+    "level": 4,
+    "options": [
+      "Venus",
+      "Marte",
+      "La Tierra",
+      "Mercurio"
+    ],
+    "question": "¿Cuál es el planeta con mayor densidad?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "El cerebelo coordina los movimientos y mantiene el equilibrio.",
+    "id": "CIE-4-018",
+    "level": 4,
+    "options": [
+      "Cerebelo",
+      "Tálamo",
+      "Hipotálamo",
+      "Bulbo raquídeo"
+    ],
+    "question": "¿Qué parte del cerebro controla el equilibrio y la coordinación?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "El Sol es una estrella enana amarilla de tipo espectral G2V.",
+    "id": "CIE-4-019",
+    "level": 4,
+    "options": [
+      "Enana blanca",
+      "Supergigante azul",
+      "Gigante roja",
+      "Enana amarilla"
+    ],
+    "question": "¿Qué tipo de estrella es el Sol?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El óvulo, como el espermatozoide, tiene 23 cromosomas, la mitad que una célula normal.",
+    "id": "CIE-4-020",
+    "level": 4,
+    "options": [
+      "44",
+      "23",
+      "12",
+      "46"
+    ],
+    "question": "¿Cuántos cromosomas tiene un óvulo humano?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "El Himalaya se eleva por la colisión de la placa india con la euroasiática.",
+    "id": "CIE-4-021",
+    "level": 4,
+    "options": [
+      "Sedimentación",
+      "Vulcanismo",
+      "Colisión de placas tectónicas",
+      "Erosión glaciar"
+    ],
+    "question": "¿Qué proceso geológico forma las montañas del Himalaya?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "El julio (J) es la unidad de energía del Sistema Internacional.",
+    "id": "CIE-4-022",
+    "level": 4,
+    "options": [
+      "Newton",
+      "Vatio",
+      "Julio",
+      "Pascal"
+    ],
+    "question": "¿Qué unidad mide la energía en el Sistema Internacional?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El desplazamiento al rojo de las galaxias lejanas revela que el universo se expande.",
+    "id": "CIE-4-023",
+    "level": 4,
+    "options": [
+      "Efecto invernadero",
+      "Expansión del universo",
+      "Precesión",
+      "Aberración estelar"
+    ],
+    "question": "¿Qué efecto describe el desplazamiento al rojo de la luz de galaxias lejanas?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El CO₂ es el gas de efecto invernadero cuya concentración más ha crecido por la actividad humana.",
+    "id": "CIE-4-024",
+    "level": 4,
+    "options": [
+      "Metano",
+      "CO₂",
+      "Ozono",
+      "Vapor de agua"
+    ],
+    "question": "¿Qué gas de efecto invernadero ha aumentado más por la actividad humana?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "Henri Becquerel descubrió la radiactividad natural en 1896 con sales de uranio.",
+    "id": "CIE-4-025",
+    "level": 4,
+    "options": [
+      "Rutherford",
+      "Röntgen",
+      "Becquerel",
+      "Curie"
+    ],
+    "question": "¿Qué científico descubrió la radiactividad natural?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "El efecto Doppler cambia la frecuencia percibida cuando la fuente y el observador se mueven entre sí.",
+    "id": "CIE-4-026",
+    "level": 4,
+    "options": [
+      "Emisión de electrones por la luz",
+      "Cambio de frecuencia por el movimiento relativo entre fuente y observador",
+      "Desintegración radiactiva",
+      "Desviación de la luz por la gravedad"
+    ],
+    "question": "¿Qué es el efecto Doppler?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "El hígado produce la bilis; la vesícula biliar solo la almacena.",
+    "id": "CIE-4-027",
+    "level": 4,
+    "options": [
+      "Páncreas",
+      "Bazo",
+      "Vesícula biliar",
+      "Hígado"
+    ],
+    "question": "¿Qué órgano produce la bilis?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "La velocidad de escape de la Luna es de unos 2,38 km/s, mucho menor que la terrestre.",
+    "id": "CIE-4-028",
+    "level": 4,
+    "options": [
+      "2,38 km/s",
+      "16,7 km/s",
+      "11,2 km/s",
+      "7,9 km/s"
+    ],
+    "question": "¿Cuál es la velocidad de escape de la Luna?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "El sonido es una onda mecánica longitudinal: necesita un medio y vibra en la dirección de propagación.",
+    "id": "CIE-4-029",
+    "level": 4,
+    "options": [
+      "Mecánica longitudinal",
+      "Electromagnética longitudinal",
+      "Mecánica transversal",
+      "Electromagnética transversal"
+    ],
+    "question": "¿Qué tipo de onda es el sonido?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "El plomo (Z = 82) es el elemento estable más pesado; los de mayor número atómico son radiactivos.",
+    "id": "CIE-4-030",
+    "level": 4,
+    "options": [
+      "Uranio",
+      "Mercurio",
+      "Bismuto",
+      "Plomo"
+    ],
+    "question": "¿Cuál es el elemento estable más pesado?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "Dmitri Mendeléyev publicó su tabla periódica en 1869.",
+    "id": "CIE-5-006",
+    "level": 5,
+    "options": [
+      "Berzelius",
+      "Dalton",
+      "Lavoisier",
+      "Mendeléyev"
+    ],
+    "question": "¿Qué científico propuso la tabla periódica en 1869?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "La constante de gravitación universal G vale unos 6,674 × 10⁻¹¹ N·m²/kg².",
+    "id": "CIE-5-007",
+    "level": 5,
+    "options": [
+      "3,00 × 10⁸ m/s",
+      "1,602 × 10⁻¹⁹ C",
+      "9,81 m/s²",
+      "6,674 × 10⁻¹¹ N·m²/kg²"
+    ],
+    "question": "¿Qué valor tiene aproximadamente la constante de gravitación universal?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "El fotón es su propia antipartícula, a diferencia de los fermiones.",
+    "id": "CIE-5-008",
+    "level": 5,
+    "options": [
+      "Neutrino",
+      "Protón",
+      "Fotón",
+      "Electrón"
+    ],
+    "question": "¿Qué partícula elemental es su propia antipartícula?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "Ío, luna de Júpiter, es el cuerpo volcánicamente más activo del sistema solar.",
+    "id": "CIE-5-009",
+    "level": 5,
+    "options": [
+      "Europa",
+      "Ío",
+      "Calisto",
+      "Ganímedes"
+    ],
+    "question": "¿Qué luna de Júpiter es el cuerpo volcánicamente más activo del sistema solar?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "La cuenca del Polo Sur-Aitken, en la Luna, es la mayor estructura de impacto conocida del sistema solar.",
+    "id": "CIE-5-010",
+    "level": 5,
+    "options": [
+      "Cráter Vredefort",
+      "Cuenca del Polo Sur-Aitken",
+      "Cuenca Hellas",
+      "Cráter Chicxulub"
+    ],
+    "question": "¿Qué cráter de impacto es el más grande del sistema solar?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "Kepler formuló las tres leyes del movimiento planetario entre 1609 y 1619.",
+    "id": "CIE-5-011",
+    "level": 5,
+    "options": [
+      "Galileo",
+      "Newton",
+      "Copérnico",
+      "Kepler"
+    ],
+    "question": "¿Qué científico formuló las leyes del movimiento planetario?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "El telescopio espacial Hubble se lanzó en 1990 a bordo del transbordador Discovery.",
+    "id": "CIE-5-012",
+    "level": 5,
+    "options": [
+      "1985",
+      "1995",
+      "2000",
+      "1990"
+    ],
+    "question": "¿En qué año se lanzó el telescopio espacial Hubble?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "El helio hierve a -268,9 °C, el punto de ebullición más bajo de todos los elementos.",
+    "id": "CIE-5-013",
+    "level": 5,
+    "options": [
+      "Helio",
+      "Neón",
+      "Hidrógeno",
+      "Nitrógeno"
+    ],
+    "question": "¿Qué elemento tiene el punto de ebullición más bajo?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "En las estrellas masivas domina el ciclo CNO, que usa carbono, nitrógeno y oxígeno como catalizadores.",
+    "id": "CIE-5-014",
+    "level": 5,
+    "options": [
+      "Ciclo CNO",
+      "Fusión del helio (triple alfa)",
+      "Cadena protón-protón",
+      "Fisión nuclear"
+    ],
+    "question": "¿Qué proceso produce la mayor parte de la energía de las estrellas masivas?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "La gestación del elefante africano dura unos 22 meses, la más larga entre los mamíferos terrestres.",
+    "id": "CIE-5-015",
+    "level": 5,
+    "options": [
+      "Rinoceronte",
+      "Ballena azul",
+      "Jirafa",
+      "Elefante africano"
+    ],
+    "question": "¿Qué animal tiene la gestación más larga?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "Niels Bohr propuso en 1913 un modelo atómico con órbitas electrónicas cuantizadas.",
+    "id": "CIE-5-016",
+    "level": 5,
+    "options": [
+      "Thomson",
+      "Rutherford",
+      "Bohr",
+      "Schrödinger"
+    ],
+    "question": "¿Qué científico propuso el modelo atómico con electrones en órbitas cuantizadas?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "El sulfuro de hidrógeno (H₂S) es el gas responsable del olor a huevos podridos.",
+    "id": "CIE-5-017",
+    "level": 5,
+    "options": [
+      "Sulfuro de hidrógeno",
+      "Amoníaco",
+      "Metano",
+      "Dióxido de azufre"
+    ],
+    "question": "¿Qué gas es responsable del olor a huevos podridos?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "Urano gira «de lado», con una inclinación axial de unos 98°.",
+    "id": "CIE-5-018",
+    "level": 5,
+    "options": [
+      "Venus",
+      "Saturno",
+      "Urano",
+      "Neptuno"
+    ],
+    "question": "¿Qué planeta tiene la mayor inclinación axial?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "Se estima que la Vía Láctea contiene entre 100.000 y 400.000 millones de estrellas.",
+    "id": "CIE-5-019",
+    "level": 5,
+    "options": [
+      "1.000 millones",
+      "1 billón",
+      "100.000 millones",
+      "10 billones"
+    ],
+    "question": "¿Cuál es el número aproximado de estrellas en la Vía Láctea?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "La fosa de las Marianas alcanza unos 10.935 m en el abismo Challenger, el punto más profundo del océano.",
+    "id": "CIE-5-020",
+    "level": 5,
+    "options": [
+      "8.000 m",
+      "11.000 m",
+      "15.000 m",
+      "6.000 m"
+    ],
+    "question": "¿Qué profundidad tiene la fosa de las Marianas?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "La viruela fue declarada erradicada en 1980, la primera enfermedad eliminada por vacunación.",
+    "id": "CIE-5-021",
+    "level": 5,
+    "options": [
+      "Tuberculosis",
+      "Viruela",
+      "Sarampión",
+      "Polio"
+    ],
+    "question": "¿Qué enfermedad fue la primera erradicada mediante vacunación?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "Röntgen descubrió los rayos X en 1895, lo que le valió el primer Nobel de Física.",
+    "id": "CIE-5-022",
+    "level": 5,
+    "options": [
+      "Rayos X",
+      "Rayos gamma",
+      "Rayos ultravioleta",
+      "Rayos cósmicos"
+    ],
+    "question": "¿Qué tipo de radiación descubrió Wilhelm Röntgen en 1895?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "Ganímedes, luna de Júpiter, es el satélite natural más grande del sistema solar.",
+    "id": "CIE-5-023",
+    "level": 5,
+    "options": [
+      "La Luna",
+      "Ganímedes",
+      "Calisto",
+      "Titán"
+    ],
+    "question": "¿Cuál es el satélite natural más grande del sistema solar?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "El cuerpo humano adulto es aproximadamente un 60 % agua.",
+    "id": "CIE-5-024",
+    "level": 5,
+    "options": [
+      "80 %",
+      "90 %",
+      "60 %",
+      "40 %"
+    ],
+    "question": "¿Qué porcentaje aproximado del cuerpo humano es agua?"
+  },
+  {
+    "answer": 2,
+    "category": "ciencia-naturaleza",
+    "explanation": "Georges Lemaître propuso en 1927 la idea del «átomo primitivo», origen de la teoría del Big Bang.",
+    "id": "CIE-5-025",
+    "level": 5,
+    "options": [
+      "Hubble",
+      "Gamow",
+      "Lemaître",
+      "Einstein"
+    ],
+    "question": "¿Qué científico propuso la teoría del Big Bang?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "El taipán del interior tiene el veneno más tóxico de las serpientes terrestres según su DL50.",
+    "id": "CIE-5-026",
+    "level": 5,
+    "options": [
+      "Taipán del interior",
+      "Víbora de Russell",
+      "Cobra real",
+      "Mamba negra"
+    ],
+    "question": "¿Qué serpiente tiene el veneno más tóxico del mundo?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "El cero absoluto, la temperatura mínima posible, es -273,15 °C (0 K).",
+    "id": "CIE-5-027",
+    "level": 5,
+    "options": [
+      "-273,15 °C",
+      "-100 °C",
+      "-200 °C",
+      "0 °C"
+    ],
+    "question": "¿Cuál es la temperatura más baja posible, el cero absoluto?"
+  },
+  {
+    "answer": 0,
+    "category": "ciencia-naturaleza",
+    "explanation": "Saturno tiene 274 lunas confirmadas, más que ningún otro planeta del sistema solar.",
+    "id": "CIE-5-028",
+    "level": 5,
+    "options": [
+      "Saturno",
+      "Neptuno",
+      "Urano",
+      "Júpiter"
+    ],
+    "question": "¿Qué planeta tiene el mayor número de lunas conocidas?"
+  },
+  {
+    "answer": 3,
+    "category": "ciencia-naturaleza",
+    "explanation": "El estribo, en el oído medio, es el hueso más pequeño del cuerpo humano, de unos 3 mm.",
+    "id": "CIE-5-029",
+    "level": 5,
+    "options": [
+      "Falange",
+      "Yunque",
+      "Martillo",
+      "Estribo"
+    ],
+    "question": "¿Qué hueso es el más pequeño del cuerpo humano?"
+  },
+  {
+    "answer": 1,
+    "category": "ciencia-naturaleza",
+    "explanation": "Los CFC liberan cloro que destruye el ozono estratosférico, como se descubrió en los años 80.",
+    "id": "CIE-5-030",
+    "level": 5,
+    "options": [
+      "Metano",
+      "Clorofluorocarbonos (CFC)",
+      "CO₂",
+      "Óxidos de nitrógeno"
+    ],
+    "question": "¿Qué compuestos provocaron principalmente el agujero de la capa de ozono?"
+  }
+]

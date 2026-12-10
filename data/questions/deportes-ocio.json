@@ -1,0 +1,2102 @@
+[
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "En el fútbol juegan 11 contra 11.",
+    "id": "DEP-1-001",
+    "level": 1,
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "question": "¿Cuántos jugadores de cada equipo hay sobre el campo en un partido de fútbol?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Los Juegos Olímpicos de verano se celebran cada cuatro años.",
+    "id": "DEP-1-002",
+    "level": 1,
+    "options": [
+      "Cada 2 años",
+      "Cada 4 años",
+      "Cada 3 años",
+      "Cada 5 años"
+    ],
+    "question": "¿Cada cuántos años se celebran los Juegos Olímpicos de verano?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Wimbledon se juega en Londres, en el All England Club.",
+    "id": "DEP-1-003",
+    "level": 1,
+    "options": [
+      "Londres",
+      "París",
+      "Nueva York",
+      "Madrid"
+    ],
+    "question": "¿En qué ciudad se disputa el torneo de tenis de Wimbledon?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Un tiro desde detrás de la línea de tres puntos vale 3 puntos.",
+    "id": "DEP-1-004",
+    "level": 1,
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "question": "¿Cuántos puntos vale un triple en baloncesto?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Brasil ha ganado cinco Mundiales (1958, 1962, 1970, 1994 y 2002).",
+    "id": "DEP-1-005",
+    "level": 1,
+    "options": [
+      "Alemania",
+      "Argentina",
+      "Brasil",
+      "Italia"
+    ],
+    "question": "¿Qué país ha ganado más Copas del Mundo de fútbol?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "En rugby se anota un ensayo apoyando el balón en la zona de marca rival.",
+    "id": "DEP-1-006",
+    "level": 1,
+    "options": [
+      "Fútbol",
+      "Rugby",
+      "Baloncesto",
+      "Hockey"
+    ],
+    "question": "¿En qué deporte se anota un 'ensayo'?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Un partido reglamentario de fútbol dura 90 minutos, en dos tiempos de 45.",
+    "id": "DEP-1-007",
+    "level": 1,
+    "options": [
+      "90 minutos",
+      "60 minutos",
+      "80 minutos",
+      "120 minutos"
+    ],
+    "question": "¿Cuántos minutos dura un partido reglamentario de fútbol?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Simone Biles es la gimnasta más laureada de la historia.",
+    "id": "DEP-1-008",
+    "level": 1,
+    "options": [
+      "Natación",
+      "Atletismo",
+      "Gimnasia artística",
+      "Patinaje"
+    ],
+    "question": "¿Qué deporte practica Simone Biles?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "El fútbol moderno se codificó en Inglaterra en el siglo XIX.",
+    "id": "DEP-1-009",
+    "level": 1,
+    "options": [
+      "Brasil",
+      "España",
+      "Italia",
+      "Inglaterra"
+    ],
+    "question": "¿Qué país es considerado la cuna del fútbol moderno?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "En béisbol el bateador golpea la pelota lanzada por el pitcher.",
+    "id": "DEP-1-010",
+    "level": 1,
+    "options": [
+      "Tenis",
+      "Béisbol",
+      "Golf",
+      "Cricket"
+    ],
+    "question": "¿En qué deporte se usa un bate para golpear la pelota?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Barcelona acogió los Juegos Olímpicos de verano de 1992.",
+    "id": "DEP-1-011",
+    "level": 1,
+    "options": [
+      "Barcelona",
+      "Sevilla",
+      "Madrid",
+      "Valencia"
+    ],
+    "question": "¿En qué ciudad española se celebraron los Juegos Olímpicos de 1992?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "El símbolo olímpico tiene cinco aros entrelazados de colores.",
+    "id": "DEP-1-012",
+    "level": 1,
+    "options": [
+      "4",
+      "6",
+      "5",
+      "7"
+    ],
+    "question": "¿Cuántos aros tiene el símbolo olímpico?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Tiger Woods es uno de los golfistas más famosos de la historia.",
+    "id": "DEP-1-013",
+    "level": 1,
+    "options": [
+      "Tenis",
+      "Golf",
+      "Boxeo",
+      "Ciclismo"
+    ],
+    "question": "¿Qué deporte practica Tiger Woods?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "En baloncesto juegan cinco contra cinco en la cancha.",
+    "id": "DEP-1-014",
+    "level": 1,
+    "options": [
+      "5",
+      "6",
+      "7",
+      "4"
+    ],
+    "question": "¿Cuántos jugadores de cada equipo hay en la cancha en un partido de baloncesto?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Un 'hole in one' es meter la bola en el hoyo de un solo golpe en golf.",
+    "id": "DEP-1-015",
+    "level": 1,
+    "options": [
+      "Tenis",
+      "Béisbol",
+      "Fútbol",
+      "Golf"
+    ],
+    "question": "¿En qué deporte se puede conseguir un 'hole in one'?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "El Real Madrid juega en el estadio Santiago Bernabéu.",
+    "id": "DEP-1-016",
+    "level": 1,
+    "options": [
+      "Camp Nou",
+      "Wanda Metropolitano",
+      "Santiago Bernabéu",
+      "San Mamés"
+    ],
+    "question": "¿Cómo se llama el estadio del Real Madrid?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Wimbledon es el único Grand Slam que se juega sobre hierba.",
+    "id": "DEP-1-017",
+    "level": 1,
+    "options": [
+      "Tierra batida",
+      "Hierba",
+      "Pista dura",
+      "Moqueta"
+    ],
+    "question": "¿Sobre qué superficie se juega el torneo de Wimbledon?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "En voleibol juegan seis contra seis en la pista.",
+    "id": "DEP-1-018",
+    "level": 1,
+    "options": [
+      "6",
+      "5",
+      "7",
+      "4"
+    ],
+    "question": "¿Cuántos jugadores de cada equipo hay en la pista en un partido de voleibol?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "En el Monopoly los jugadores compran calles y construyen casas y hoteles.",
+    "id": "DEP-1-019",
+    "level": 1,
+    "options": [
+      "Ajedrez",
+      "Cluedo",
+      "Risk",
+      "Monopoly"
+    ],
+    "question": "¿Qué juego de mesa consiste en comprar calles y construir casas y hoteles?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "España ganó la Eurocopa 2024 al vencer a Inglaterra por 2-1 en la final.",
+    "id": "DEP-1-020",
+    "level": 1,
+    "options": [
+      "Francia",
+      "Inglaterra",
+      "España",
+      "Alemania"
+    ],
+    "question": "¿Qué selección ganó la Eurocopa de fútbol de 2024?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "La Super Bowl es la final de la liga de fútbol americano (NFL).",
+    "id": "DEP-1-021",
+    "level": 1,
+    "options": [
+      "Fútbol americano",
+      "Béisbol",
+      "Baloncesto",
+      "Rugby"
+    ],
+    "question": "¿En qué deporte se disputa la Super Bowl?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "En el hockey sobre hielo se golpea un disco (puck) con un stick.",
+    "id": "DEP-1-022",
+    "level": 1,
+    "options": [
+      "Hockey hierba",
+      "Hockey sobre hielo",
+      "Curling",
+      "Patinaje"
+    ],
+    "question": "¿Qué deporte se practica sobre hielo con un disco?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "El Masters de Augusta se juega cada abril en el Augusta National Golf Club.",
+    "id": "DEP-1-023",
+    "level": 1,
+    "options": [
+      "El Open Británico",
+      "La Ryder Cup",
+      "El Masters",
+      "El US Open"
+    ],
+    "question": "¿Qué torneo de golf se disputa cada año en Augusta?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Los All Blacks son la selección de rugby de Nueva Zelanda.",
+    "id": "DEP-1-024",
+    "level": 1,
+    "options": [
+      "Rugby",
+      "Fútbol",
+      "Cricket",
+      "Baloncesto"
+    ],
+    "question": "¿Qué deporte practica el equipo de los All Blacks?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "El líder del Tour de Francia viste el maillot amarillo.",
+    "id": "DEP-1-025",
+    "level": 1,
+    "options": [
+      "La Vuelta a España",
+      "El Giro de Italia",
+      "La París-Roubaix",
+      "El Tour de Francia"
+    ],
+    "question": "¿En qué carrera ciclista se compite por el maillot amarillo?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "El fútbol es el deporte con más aficionados y practicantes del mundo.",
+    "id": "DEP-1-026",
+    "level": 1,
+    "options": [
+      "El cricket",
+      "El fútbol",
+      "El baloncesto",
+      "El tenis"
+    ],
+    "question": "¿Cuál es el deporte más popular del mundo por número de aficionados?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Un 'ace' es un saque directo que el rival no llega ni a tocar.",
+    "id": "DEP-1-027",
+    "level": 1,
+    "options": [
+      "Sacar sin que el rival toque la pelota",
+      "Ganar el partido",
+      "Romper el saque rival",
+      "Un saque a la red"
+    ],
+    "question": "¿Qué significa que un tenista consiga un 'ace'?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "En voleibol la pelota no debe tocar el suelo del propio campo.",
+    "id": "DEP-1-028",
+    "level": 1,
+    "options": [
+      "Balonmano",
+      "Tenis",
+      "Voleibol",
+      "Bádminton"
+    ],
+    "question": "¿En qué deporte se juega con una red alta y no se puede dejar caer la pelota al suelo?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "El biatlón combina esquí de fondo y tiro con carabina.",
+    "id": "DEP-1-029",
+    "level": 1,
+    "options": [
+      "El triatlón",
+      "El pentatlón",
+      "El decatlón",
+      "El biatlón"
+    ],
+    "question": "¿Qué deporte combina esquí de fondo y tiro con carabina?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "En el Scrabble se forman palabras con fichas de letras sobre un tablero.",
+    "id": "DEP-1-030",
+    "level": 1,
+    "options": [
+      "El parchís",
+      "El Scrabble",
+      "El dominó",
+      "El Trivial Pursuit"
+    ],
+    "question": "¿En qué juego de mesa hay que formar palabras con fichas sobre un tablero?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "España ganó su primer Mundial en 2010 tras vencer a Países Bajos en la final.",
+    "id": "DEP-2-001",
+    "level": 2,
+    "options": [
+      "Países Bajos",
+      "Alemania",
+      "España",
+      "Argentina"
+    ],
+    "question": "¿Qué país ganó el Mundial de fútbol de Sudáfrica 2010?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Son cuatro: Australia, Roland Garros, Wimbledon y el US Open.",
+    "id": "DEP-2-002",
+    "level": 2,
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "question": "¿Cuántos torneos de Grand Slam de tenis se disputan cada año?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Los primeros Juegos Olímpicos modernos se celebraron en Atenas en 1896.",
+    "id": "DEP-2-003",
+    "level": 2,
+    "options": [
+      "1900",
+      "1924",
+      "1892",
+      "1896"
+    ],
+    "question": "¿En qué año se celebraron los primeros Juegos Olímpicos de la era moderna?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Lionel Messi ha ganado el Balón de Oro en ocho ocasiones.",
+    "id": "DEP-2-004",
+    "level": 2,
+    "options": [
+      "Cristiano Ronaldo",
+      "Lionel Messi",
+      "Johan Cruyff",
+      "Michel Platini"
+    ],
+    "question": "¿Qué futbolista ha ganado más Balones de Oro?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "La Copa Davis es la competición internacional por equipos de tenis masculino.",
+    "id": "DEP-2-005",
+    "level": 2,
+    "options": [
+      "Golf",
+      "Baloncesto",
+      "Tenis",
+      "Rugby"
+    ],
+    "question": "¿En qué deporte se disputa la Copa Davis?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "La maratón mide 42,195 kilómetros, distancia fijada en los Juegos de Londres 1908.",
+    "id": "DEP-2-006",
+    "level": 2,
+    "options": [
+      "40 km",
+      "42 km",
+      "42,195 km",
+      "45 km"
+    ],
+    "question": "¿Cuánto mide una maratón?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Argentina ganó el Mundial de Qatar 2022 al vencer a Francia en los penaltis.",
+    "id": "DEP-2-007",
+    "level": 2,
+    "options": [
+      "Francia",
+      "Argentina",
+      "Brasil",
+      "Croacia"
+    ],
+    "question": "¿Qué país ganó el Mundial de fútbol de Qatar 2022?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "España ganó su primera Eurocopa en 1964, en el Bernabéu ante la Unión Soviética.",
+    "id": "DEP-2-008",
+    "level": 2,
+    "options": [
+      "1964",
+      "1984",
+      "2008",
+      "2012"
+    ],
+    "question": "¿En qué año ganó España su primera Eurocopa?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Roger Federer ganó Wimbledon en ocho ocasiones, más que ningún otro hombre.",
+    "id": "DEP-2-009",
+    "level": 2,
+    "options": [
+      "Rafael Nadal",
+      "Novak Djokovic",
+      "Pete Sampras",
+      "Roger Federer"
+    ],
+    "question": "¿Qué tenista ha ganado más veces el torneo de Wimbledon en categoría masculina?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "El Real Madrid ha ganado 11 Copas de Europa de baloncesto, más que ningún otro club.",
+    "id": "DEP-2-010",
+    "level": 2,
+    "options": [
+      "CSKA Moscú",
+      "Real Madrid",
+      "Panathinaikos",
+      "Maccabi Tel Aviv"
+    ],
+    "question": "¿Qué equipo ha ganado más Copas de Europa (Euroligas) de baloncesto?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Río de Janeiro acogió los Juegos Olímpicos de verano de 2016.",
+    "id": "DEP-2-011",
+    "level": 2,
+    "options": [
+      "Buenos Aires",
+      "São Paulo",
+      "Río de Janeiro",
+      "Ciudad de México"
+    ],
+    "question": "¿En qué ciudad se celebraron los Juegos Olímpicos de 2016?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "En balonmano juegan siete contra siete en la pista, incluido el portero.",
+    "id": "DEP-2-012",
+    "level": 2,
+    "options": [
+      "7",
+      "6",
+      "5",
+      "11"
+    ],
+    "question": "¿Cuántos jugadores de cada equipo hay en la pista en un partido de balonmano?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Alberto Contador ganó 7 grandes vueltas: 2 Tours, 2 Giros y 3 Vueltas.",
+    "id": "DEP-2-013",
+    "level": 2,
+    "options": [
+      "Miguel Induráin",
+      "Roberto Heras",
+      "Pedro Delgado",
+      "Alberto Contador"
+    ],
+    "question": "¿Qué ciclista español ha ganado más grandes vueltas (Tour, Giro y Vuelta)?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "La Ryder Cup enfrenta cada dos años a los golfistas de Europa y Estados Unidos.",
+    "id": "DEP-2-014",
+    "level": 2,
+    "options": [
+      "Tenis",
+      "Golf",
+      "Vela",
+      "Hípica"
+    ],
+    "question": "¿En qué deporte se disputa la Ryder Cup?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Cristiano Ronaldo es el máximo goleador histórico de la Champions League, con 140 goles.",
+    "id": "DEP-2-015",
+    "level": 2,
+    "options": [
+      "Cristiano Ronaldo",
+      "Lionel Messi",
+      "Robert Lewandowski",
+      "Raúl González"
+    ],
+    "question": "¿Quién es el máximo goleador histórico de la Liga de Campeones de fútbol?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Rafael Nadal ganó Roland Garros 14 veces, entre 2005 y 2022.",
+    "id": "DEP-2-016",
+    "level": 2,
+    "options": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "question": "¿Cuántas veces ganó Rafael Nadal el torneo de Roland Garros?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "España ganó el Mundial femenino de 2023 al vencer a Inglaterra por 1-0.",
+    "id": "DEP-2-017",
+    "level": 2,
+    "options": [
+      "Estados Unidos",
+      "Inglaterra",
+      "Alemania",
+      "España"
+    ],
+    "question": "¿Qué país ganó el Mundial de fútbol femenino de 2023?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "NBA son las siglas de National Basketball Association, la liga de baloncesto de EE. UU.",
+    "id": "DEP-2-018",
+    "level": 2,
+    "options": [
+      "National Baseball Association",
+      "National Basketball Association",
+      "North Basketball America",
+      "National Boxing Association"
+    ],
+    "question": "¿Qué significan las siglas NBA?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Michael Phelps ganó 8 medallas de oro en los Juegos de Pekín 2008.",
+    "id": "DEP-2-019",
+    "level": 2,
+    "options": [
+      "Michael Phelps",
+      "Mark Spitz",
+      "Ian Thorpe",
+      "Caeleb Dressel"
+    ],
+    "question": "¿Qué nadador ganó ocho medallas de oro en los Juegos Olímpicos de Pekín 2008?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "El canadiense James Naismith inventó el baloncesto en 1891 en Springfield.",
+    "id": "DEP-2-020",
+    "level": 2,
+    "options": [
+      "Michael Jordan",
+      "Walter Camp",
+      "James Naismith",
+      "Abner Doubleday"
+    ],
+    "question": "¿Quién inventó el baloncesto?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "En los Grand Slams masculinos se juega al mejor de cinco sets: hay que ganar tres.",
+    "id": "DEP-2-021",
+    "level": 2,
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "question": "¿Cuántos sets hay que ganar para vencer en un partido de Grand Slam masculino?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Estados Unidos encabezó el medallero de París 2024 con 126 medallas en total.",
+    "id": "DEP-2-022",
+    "level": 2,
+    "options": [
+      "Estados Unidos",
+      "China",
+      "Japón",
+      "Francia"
+    ],
+    "question": "¿Qué país ganó más medallas en total en los Juegos Olímpicos de París 2024?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "España ganó su primer Mundial de baloncesto en Japón 2006, con Pau Gasol como MVP.",
+    "id": "DEP-2-023",
+    "level": 2,
+    "options": [
+      "2002",
+      "2010",
+      "2014",
+      "2006"
+    ],
+    "question": "¿En qué año ganó España su primer Mundial de baloncesto?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Miguel Induráin ganó cinco Tours consecutivos entre 1991 y 1995.",
+    "id": "DEP-2-024",
+    "level": 2,
+    "options": [
+      "Federico Bahamontes",
+      "Luis Ocaña",
+      "Miguel Induráin",
+      "Pedro Delgado"
+    ],
+    "question": "¿Qué ciclista ganó cinco Tours de Francia seguidos?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "El Liverpool juega sus partidos como local en Anfield desde 1892.",
+    "id": "DEP-2-025",
+    "level": 2,
+    "options": [
+      "Manchester United",
+      "Liverpool",
+      "Arsenal",
+      "Chelsea"
+    ],
+    "question": "¿Qué equipo de fútbol juega en el estadio de Anfield?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Sudáfrica ha ganado cuatro Mundiales de rugby (1995, 2007, 2019 y 2023).",
+    "id": "DEP-2-026",
+    "level": 2,
+    "options": [
+      "Sudáfrica",
+      "Nueva Zelanda",
+      "Inglaterra",
+      "Australia"
+    ],
+    "question": "¿Qué selección ha ganado más Mundiales de rugby?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Rodri ganó el Balón de Oro 2024, el primero para un español desde Luis Suárez en 1960.",
+    "id": "DEP-2-027",
+    "level": 2,
+    "options": [
+      "Lamine Yamal",
+      "Vinícius Júnior",
+      "Jude Bellingham",
+      "Rodri"
+    ],
+    "question": "¿Quién ganó el Balón de Oro de 2024?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Un campo de golf reglamentario tiene 18 hoyos.",
+    "id": "DEP-2-028",
+    "level": 2,
+    "options": [
+      "9",
+      "12",
+      "18",
+      "24"
+    ],
+    "question": "¿Cuántos hoyos tiene un campo de golf reglamentario?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "El lanzamiento de disco, jabalina y peso son pruebas de atletismo.",
+    "id": "DEP-2-029",
+    "level": 2,
+    "options": [
+      "Gimnasia",
+      "Atletismo",
+      "Halterofilia",
+      "Remo"
+    ],
+    "question": "¿A qué deporte pertenecen las pruebas de lanzamiento de disco, jabalina y peso?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Jannik Sinner ganó el US Open 2024 al vencer a Taylor Fritz en la final.",
+    "id": "DEP-2-030",
+    "level": 2,
+    "options": [
+      "Jannik Sinner",
+      "Carlos Alcaraz",
+      "Daniil Medvédev",
+      "Alexander Zverev"
+    ],
+    "question": "¿Qué tenista ganó el US Open masculino de 2024?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Novak Djokovic ha ganado 24 títulos individuales de Grand Slam, más que ningún otro hombre.",
+    "id": "DEP-3-001",
+    "level": 3,
+    "options": [
+      "Rafael Nadal",
+      "Roger Federer",
+      "Novak Djokovic",
+      "Pete Sampras"
+    ],
+    "question": "¿Qué tenista ha ganado más títulos individuales de Grand Slam en categoría masculina?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Tadej Pogačar ganó en 2024 su tercer Tour de Francia, tras los de 2020 y 2021.",
+    "id": "DEP-3-002",
+    "level": 3,
+    "options": [
+      "Tadej Pogačar",
+      "Jonas Vingegaard",
+      "Remco Evenepoel",
+      "Primož Roglič"
+    ],
+    "question": "¿Quién ganó el Tour de Francia de 2024?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Spa-Francorchamps mide 7,004 km, el trazado más largo de la Fórmula 1.",
+    "id": "DEP-3-003",
+    "level": 3,
+    "options": [
+      "Monza",
+      "Silverstone",
+      "Suzuka",
+      "Spa-Francorchamps"
+    ],
+    "question": "¿Cuál es el circuito más largo del calendario de Fórmula 1?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Estados Unidos suma 17 oros olímpicos en baloncesto masculino, la selección más laureada de la historia.",
+    "id": "DEP-3-004",
+    "level": 3,
+    "options": [
+      "España",
+      "Estados Unidos",
+      "Argentina",
+      "Lituania"
+    ],
+    "question": "¿Qué país ha ganado más medallas de oro en baloncesto masculino olímpico?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Margaret Court ganó 24 títulos individuales de Grand Slam entre 1960 y 1973.",
+    "id": "DEP-3-005",
+    "level": 3,
+    "options": [
+      "Serena Williams",
+      "Steffi Graf",
+      "Margaret Court",
+      "Martina Navratilova"
+    ],
+    "question": "¿Qué tenista ha ganado más títulos individuales de Grand Slam en categoría femenina?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Italia ganó el Mundial de Alemania 2006 al vencer a Francia en los penaltis.",
+    "id": "DEP-3-006",
+    "level": 3,
+    "options": [
+      "Francia",
+      "Italia",
+      "Alemania",
+      "Portugal"
+    ],
+    "question": "¿Qué país ganó el Mundial de fútbol de Alemania 2006?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Primož Roglič ganó su cuarta Vuelta a España en 2024.",
+    "id": "DEP-3-007",
+    "level": 3,
+    "options": [
+      "Jonas Vingegaard",
+      "Tadej Pogačar",
+      "Primož Roglič",
+      "Enric Mas"
+    ],
+    "question": "¿Quién ganó la Vuelta a España de 2024?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Steffi Graf ganó 22 títulos individuales de Grand Slam entre 1987 y 1999.",
+    "id": "DEP-3-008",
+    "level": 3,
+    "options": [
+      "Steffi Graf",
+      "Serena Williams",
+      "Chris Evert",
+      "Martina Navratilova"
+    ],
+    "question": "¿Cuántos títulos individuales de Grand Slam ganó Steffi Graf?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Max Verstappen ganó su cuarto Mundial consecutivo de Fórmula 1 en 2024.",
+    "id": "DEP-3-009",
+    "level": 3,
+    "options": [
+      "Lewis Hamilton",
+      "Lando Norris",
+      "Charles Leclerc",
+      "Max Verstappen"
+    ],
+    "question": "¿Qué piloto ganó el Mundial de Fórmula 1 de 2024?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "El Real Madrid se fundó el 6 de marzo de 1902.",
+    "id": "DEP-3-010",
+    "level": 3,
+    "options": [
+      "1899",
+      "1902",
+      "1905",
+      "1910"
+    ],
+    "question": "¿En qué año se fundó el Real Madrid?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Mireia Belmonte suma cuatro medallas olímpicas en natación, más que ningún otro nadador español.",
+    "id": "DEP-3-011",
+    "level": 3,
+    "options": [
+      "Nina Zhivanevskaya",
+      "Gemma Mengual",
+      "Mireia Belmonte",
+      "Jessica Vall"
+    ],
+    "question": "¿Qué nadadora española tiene más medallas olímpicas?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Italia ganó la Eurocopa 2020 (jugada en 2021) al vencer a Inglaterra en los penaltis.",
+    "id": "DEP-3-012",
+    "level": 3,
+    "options": [
+      "Italia",
+      "Inglaterra",
+      "España",
+      "Bélgica"
+    ],
+    "question": "¿Qué selección ganó la Eurocopa 2020, disputada en 2021?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "España ha ganado la Copa Davis seis veces: 2000, 2004, 2008, 2009, 2011 y 2019.",
+    "id": "DEP-3-013",
+    "level": 3,
+    "options": [
+      "4",
+      "6",
+      "5",
+      "7"
+    ],
+    "question": "¿Cuántas veces ha ganado España la Copa Davis de tenis?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Miroslav Klose marcó 16 goles en Mundiales, récord histórico.",
+    "id": "DEP-3-014",
+    "level": 3,
+    "options": [
+      "Ronaldo Nazário",
+      "Gerd Müller",
+      "Pelé",
+      "Miroslav Klose"
+    ],
+    "question": "¿Quién es el máximo goleador histórico de los Mundiales de fútbol?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "El Real Madrid ganó la primera Copa de Europa en 1956, ante el Stade de Reims.",
+    "id": "DEP-3-015",
+    "level": 3,
+    "options": [
+      "AC Milan",
+      "Benfica",
+      "Real Madrid",
+      "Ajax"
+    ],
+    "question": "¿Qué equipo ganó la primera Copa de Europa (hoy Champions League) en 1956?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "El campeón del mundo de ciclismo en ruta viste el maillot arcoíris durante un año.",
+    "id": "DEP-3-016",
+    "level": 3,
+    "options": [
+      "Ciclismo",
+      "Atletismo",
+      "Natación",
+      "Remo"
+    ],
+    "question": "¿En qué deporte se entrega el maillot arcoíris al campeón del mundo?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Novak Djokovic ganó el oro olímpico en París 2024 al vencer a Carlos Alcaraz.",
+    "id": "DEP-3-017",
+    "level": 3,
+    "options": [
+      "Carlos Alcaraz",
+      "Novak Djokovic",
+      "Rafael Nadal",
+      "Daniil Medvédev"
+    ],
+    "question": "¿Qué tenista ganó el oro olímpico individual masculino en París 2024?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Un partido de rugby dura 80 minutos, en dos tiempos de 40.",
+    "id": "DEP-3-018",
+    "level": 3,
+    "options": [
+      "60 minutos",
+      "70 minutos",
+      "80 minutos",
+      "90 minutos"
+    ],
+    "question": "¿Cuánto dura un partido de rugby?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "India ha ganado ocho oros olímpicos en hockey sobre hierba masculino, más que ningún otro país.",
+    "id": "DEP-3-019",
+    "level": 3,
+    "options": [
+      "Países Bajos",
+      "Alemania",
+      "Australia",
+      "India"
+    ],
+    "question": "¿Qué país ha ganado más medallas de oro olímpicas en hockey sobre hierba masculino?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Jonas Vingegaard ganó su segundo Tour de Francia consecutivo en 2023.",
+    "id": "DEP-3-020",
+    "level": 3,
+    "options": [
+      "Jonas Vingegaard",
+      "Tadej Pogačar",
+      "Primož Roglič",
+      "Remco Evenepoel"
+    ],
+    "question": "¿Quién ganó el Tour de Francia de 2023?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Carlos Sainz ganó el Rally Dakar en coches en 2010, 2018, 2020 y 2024.",
+    "id": "DEP-3-021",
+    "level": 3,
+    "options": [
+      "Nani Roma",
+      "Carlos Sainz",
+      "Marc Coma",
+      "Joan Barreda"
+    ],
+    "question": "¿Qué piloto español ganó el Rally Dakar en coches en 2010, 2018 y 2020?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "El primer Mundial de fútbol femenino se celebró en China en 1991.",
+    "id": "DEP-3-022",
+    "level": 3,
+    "options": [
+      "1987",
+      "1995",
+      "1991",
+      "1999"
+    ],
+    "question": "¿En qué año se celebró el primer Mundial de fútbol femenino?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Los Boston Celtics suman 18 anillos de la NBA, más que ningún otro equipo.",
+    "id": "DEP-3-023",
+    "level": 3,
+    "options": [
+      "Boston Celtics",
+      "Los Angeles Lakers",
+      "Chicago Bulls",
+      "Golden State Warriors"
+    ],
+    "question": "¿Qué equipo de la NBA ha ganado más campeonatos?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Kelvin Kiptum corrió la maratón de Berlín 2023 en 2:00:35, récord mundial.",
+    "id": "DEP-3-024",
+    "level": 3,
+    "options": [
+      "2:01:09",
+      "2:01:39",
+      "2:02:57",
+      "2:00:35"
+    ],
+    "question": "¿Con qué tiempo batió Kelvin Kiptum el récord mundial de maratón en Berlín 2023?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "En fútbol americano hay 11 jugadores de cada equipo sobre el campo.",
+    "id": "DEP-3-025",
+    "level": 3,
+    "options": [
+      "9",
+      "11",
+      "13",
+      "15"
+    ],
+    "question": "¿Cuántos jugadores de cada equipo hay sobre el campo en un partido de fútbol americano?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "España ganó el oro olímpico en fútbol masculino en París 2024 al vencer a Francia por 5-3.",
+    "id": "DEP-3-026",
+    "level": 3,
+    "options": [
+      "Francia",
+      "Argentina",
+      "España",
+      "Marruecos"
+    ],
+    "question": "¿Qué selección ganó el oro olímpico en fútbol masculino en París 2024?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Novak Djokovic ha sido número 1 del mundo durante 428 semanas, récord histórico.",
+    "id": "DEP-3-027",
+    "level": 3,
+    "options": [
+      "Novak Djokovic",
+      "Roger Federer",
+      "Rafael Nadal",
+      "Pete Sampras"
+    ],
+    "question": "¿Qué tenista ha sido número 1 del mundo durante más semanas en categoría masculina?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "La Copa América de vela es la competición de vela más antigua del mundo.",
+    "id": "DEP-3-028",
+    "level": 3,
+    "options": [
+      "Fútbol",
+      "Rugby",
+      "Golf",
+      "Vela"
+    ],
+    "question": "¿En qué deporte se compite por la Copa América (America's Cup)?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Tadej Pogačar ganó el Giro de Italia 2024 con casi diez minutos de ventaja.",
+    "id": "DEP-3-029",
+    "level": 3,
+    "options": [
+      "Jonas Vingegaard",
+      "Tadej Pogačar",
+      "Primož Roglič",
+      "Geraint Thomas"
+    ],
+    "question": "¿Quién ganó el Giro de Italia de 2024?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Dinamarca ganó el Mundial de balonmano 2025, su cuarto título consecutivo, al vencer a Croacia por 32-26.",
+    "id": "DEP-3-030",
+    "level": 3,
+    "options": [
+      "Francia",
+      "Croacia",
+      "Dinamarca",
+      "Suecia"
+    ],
+    "question": "¿Qué selección ganó el Mundial de balonmano masculino de 2025?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Uruguay ganó el primer Mundial en 1930, celebrado en Montevideo.",
+    "id": "DEP-4-001",
+    "level": 4,
+    "options": [
+      "Brasil",
+      "Uruguay",
+      "Argentina",
+      "Italia"
+    ],
+    "question": "¿Qué país ganó el primer Mundial de fútbol, en 1930?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Michael Schumacher ganó siete títulos entre 1994 y 2004, el primero en lograrlo.",
+    "id": "DEP-4-002",
+    "level": 4,
+    "options": [
+      "Ayrton Senna",
+      "Alain Prost",
+      "Lewis Hamilton",
+      "Michael Schumacher"
+    ],
+    "question": "¿Qué piloto fue el primero en ganar siete campeonatos mundiales de Fórmula 1?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Carl Lewis ganó nueve oros olímpicos entre Los Ángeles 1984 y Atlanta 1996.",
+    "id": "DEP-4-003",
+    "level": 4,
+    "options": [
+      "Carl Lewis",
+      "Usain Bolt",
+      "Jesse Owens",
+      "Paavo Nurmi"
+    ],
+    "question": "¿Qué atleta ganó nueve medallas de oro olímpicas en atletismo?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "La Unión Soviética ganó la primera Eurocopa en 1960, derrotando a Yugoslavia en la final.",
+    "id": "DEP-4-004",
+    "level": 4,
+    "options": [
+      "España",
+      "Yugoslavia",
+      "Unión Soviética",
+      "Checoslovaquia"
+    ],
+    "question": "¿Qué selección ganó la primera Eurocopa, celebrada en 1960?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Just Fontaine marcó 13 goles en el Mundial de Suecia 1958, un récord que sigue vigente.",
+    "id": "DEP-4-005",
+    "level": 4,
+    "options": [
+      "Gerd Müller",
+      "Just Fontaine",
+      "Ronaldo Nazário",
+      "Miroslav Klose"
+    ],
+    "question": "¿Qué jugador marcó más goles en una sola edición de un Mundial de fútbol?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Andrés Iniesta marcó en la prórroga el gol de la final del Mundial 2010 ante Países Bajos.",
+    "id": "DEP-4-006",
+    "level": 4,
+    "options": [
+      "Andrés Iniesta",
+      "David Villa",
+      "Xavi Hernández",
+      "Fernando Torres"
+    ],
+    "question": "¿Quién marcó el gol de España en la final del Mundial de fútbol de 2010?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Nueva Zelanda ganó el primer Mundial de rugby en 1987, como anfitriona.",
+    "id": "DEP-4-007",
+    "level": 4,
+    "options": [
+      "Australia",
+      "Nueva Zelanda",
+      "Francia",
+      "Inglaterra"
+    ],
+    "question": "¿Qué país ganó el primer Mundial de rugby, en 1987?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Juan Manuel Fangio ganó cinco títulos mundiales de Fórmula 1 entre 1951 y 1957.",
+    "id": "DEP-4-008",
+    "level": 4,
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "question": "¿Cuántos campeonatos mundiales de Fórmula 1 ganó Juan Manuel Fangio?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Federico Martín Bahamontes ganó el Tour de Francia de 1959, el primer español en lograrlo.",
+    "id": "DEP-4-009",
+    "level": 4,
+    "options": [
+      "Federico Bahamontes",
+      "Luis Ocaña",
+      "Miguel Induráin",
+      "Pedro Delgado"
+    ],
+    "question": "¿Quién fue el primer ciclista español en ganar el Tour de Francia?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "El Panathinaikos ganó la Euroliga 2024 al vencer al Real Madrid en la final de Berlín.",
+    "id": "DEP-4-010",
+    "level": 4,
+    "options": [
+      "Real Madrid",
+      "Fenerbahçe",
+      "Olympiacos",
+      "Panathinaikos"
+    ],
+    "question": "¿Qué equipo ganó la Euroliga de baloncesto de 2024?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Noah Lyles ganó los 100 metros lisos de París 2024 con 9,79 segundos.",
+    "id": "DEP-4-011",
+    "level": 4,
+    "options": [
+      "Kishane Thompson",
+      "Noah Lyles",
+      "Fred Kerley",
+      "Marcell Jacobs"
+    ],
+    "question": "¿Quién ganó el oro olímpico en los 100 metros lisos masculinos en París 2024?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Jannik Sinner ganó el Abierto de Australia 2025 al vencer a Alexander Zverev.",
+    "id": "DEP-4-012",
+    "level": 4,
+    "options": [
+      "Carlos Alcaraz",
+      "Daniil Medvédev",
+      "Jannik Sinner",
+      "Novak Djokovic"
+    ],
+    "question": "¿Qué tenista ganó el Abierto de Australia masculino de 2025?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "El Corinthians ganó el primer Mundial de Clubes de la FIFA en el año 2000, en Brasil.",
+    "id": "DEP-4-013",
+    "level": 4,
+    "options": [
+      "Corinthians",
+      "Real Madrid",
+      "Boca Juniors",
+      "Manchester United"
+    ],
+    "question": "¿Qué equipo ganó el primer Mundial de Clubes de la FIFA, en el año 2000?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Pekín acogió los Juegos Olímpicos de invierno de 2022.",
+    "id": "DEP-4-014",
+    "level": 4,
+    "options": [
+      "Pyeongchang",
+      "Sochi",
+      "Oslo",
+      "Pekín"
+    ],
+    "question": "¿En qué ciudad se celebraron los Juegos Olímpicos de invierno de 2022?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Mark Cavendish suma 35 victorias de etapa en el Tour, récord histórico desde 2024.",
+    "id": "DEP-4-015",
+    "level": 4,
+    "options": [
+      "34",
+      "35",
+      "36",
+      "33"
+    ],
+    "question": "¿Cuántas victorias de etapa en el Tour de Francia tiene Mark Cavendish, récord histórico?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "David Villa marcó 59 goles con la selección española, récord histórico.",
+    "id": "DEP-4-016",
+    "level": 4,
+    "options": [
+      "David Villa",
+      "Raúl González",
+      "Fernando Torres",
+      "Álvaro Morata"
+    ],
+    "question": "¿Quién es el máximo goleador histórico de la selección española de fútbol?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Giuseppe 'Nino' Farina ganó el primer campeonato mundial de Fórmula 1, en 1950.",
+    "id": "DEP-4-017",
+    "level": 4,
+    "options": [
+      "Alberto Ascari",
+      "Juan Manuel Fangio",
+      "Giuseppe Farina",
+      "Stirling Moss"
+    ],
+    "question": "¿Qué piloto ganó el primer campeonato mundial de Fórmula 1, en 1950?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Björn Borg ganó 11 títulos de Grand Slam: 6 Roland Garros y 5 Wimbledon.",
+    "id": "DEP-4-018",
+    "level": 4,
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "question": "¿Cuántos títulos individuales de Grand Slam ganó Björn Borg?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Argentina ganó la Copa América 2024 al vencer a Colombia por 1-0 en la final.",
+    "id": "DEP-4-019",
+    "level": 4,
+    "options": [
+      "Brasil",
+      "Argentina",
+      "Uruguay",
+      "Colombia"
+    ],
+    "question": "¿Qué selección ganó la Copa América de fútbol de 2024?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Scottie Scheffler ganó el Masters de Augusta 2024, su segundo título en ese torneo.",
+    "id": "DEP-4-020",
+    "level": 4,
+    "options": [
+      "Scottie Scheffler",
+      "Jon Rahm",
+      "Rory McIlroy",
+      "Hideki Matsuyama"
+    ],
+    "question": "¿Quién ganó el Masters de Augusta de golf de 2024?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Wilt Chamberlain anotó 100 puntos en un partido de la NBA en 1962, récord vigente.",
+    "id": "DEP-4-021",
+    "level": 4,
+    "options": [
+      "Michael Jordan",
+      "Kobe Bryant",
+      "Wilt Chamberlain",
+      "Kareem Abdul-Jabbar"
+    ],
+    "question": "¿Qué jugador de baloncesto anotó 100 puntos en un solo partido de la NBA?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Chequia ganó el Mundial de hockey sobre hielo 2024 en Praga, ante Suiza.",
+    "id": "DEP-4-022",
+    "level": 4,
+    "options": [
+      "Canadá",
+      "Suecia",
+      "Estados Unidos",
+      "Chequia"
+    ],
+    "question": "¿Qué país ganó el Mundial de hockey sobre hielo de 2024?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Armand Duplantis tiene el récord mundial de salto con pértiga, por encima de los 6,20 metros.",
+    "id": "DEP-4-023",
+    "level": 4,
+    "options": [
+      "Renaud Lavillenie",
+      "Armand Duplantis",
+      "Sergey Bubka",
+      "Sam Kendricks"
+    ],
+    "question": "¿Qué atleta tiene el récord mundial de salto con pértiga?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Sepp Kuss ganó la Vuelta a España 2023 con su equipo Jumbo-Visma.",
+    "id": "DEP-4-024",
+    "level": 4,
+    "options": [
+      "Sepp Kuss",
+      "Jonas Vingegaard",
+      "Primož Roglič",
+      "Juan Ayuso"
+    ],
+    "question": "¿Quién ganó la Vuelta a España de 2023?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Los Green Bay Packers ganaron la primera Super Bowl en 1967, ante los Kansas City Chiefs.",
+    "id": "DEP-4-025",
+    "level": 4,
+    "options": [
+      "Dallas Cowboys",
+      "Miami Dolphins",
+      "Green Bay Packers",
+      "Pittsburgh Steelers"
+    ],
+    "question": "¿Qué equipo ganó la primera Super Bowl, en 1967?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "La NBA se fundó en 1946 con el nombre de BAA (Basketball Association of America).",
+    "id": "DEP-4-026",
+    "level": 4,
+    "options": [
+      "1936",
+      "1950",
+      "1949",
+      "1946"
+    ],
+    "question": "¿En qué año se fundó la NBA?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Carlos Alcaraz ganó Roland Garros 2024 al vencer a Alexander Zverev en cinco sets.",
+    "id": "DEP-4-027",
+    "level": 4,
+    "options": [
+      "Novak Djokovic",
+      "Carlos Alcaraz",
+      "Jannik Sinner",
+      "Casper Ruud"
+    ],
+    "question": "¿Qué tenista ganó Roland Garros masculino en 2024?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Argentina ha ganado la Copa América 16 veces, más que ninguna otra selección.",
+    "id": "DEP-4-028",
+    "level": 4,
+    "options": [
+      "Argentina",
+      "Uruguay",
+      "Brasil",
+      "Chile"
+    ],
+    "question": "¿Qué selección ha ganado más veces la Copa América de fútbol?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Fernando Alonso ganó su primer Gran Premio de Fórmula 1 en Hungría 2003.",
+    "id": "DEP-4-029",
+    "level": 4,
+    "options": [
+      "Carlos Sainz Jr.",
+      "Pedro de la Rosa",
+      "Fernando Alonso",
+      "Marc Gené"
+    ],
+    "question": "¿Quién fue el primer piloto español en ganar un Gran Premio de Fórmula 1?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Nadia Comaneci ganó cinco medallas en Montreal 1976: tres oros, una plata y un bronce.",
+    "id": "DEP-4-030",
+    "level": 4,
+    "options": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "question": "¿Cuántas medallas olímpicas ganó Nadia Comaneci en los Juegos de Montreal 1976?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Maurice Garin ganó el primer Tour de Francia en 1903, liderando la carrera de principio a fin.",
+    "id": "DEP-5-001",
+    "level": 5,
+    "options": [
+      "Henri Desgrange",
+      "Lucien Petit-Breton",
+      "Maurice Garin",
+      "Octave Lapize"
+    ],
+    "question": "¿Qué ciclista ganó el primer Tour de Francia, en 1903?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Manuel Santana fue el primer español en ganar un Grand Slam, en Roland Garros 1961.",
+    "id": "DEP-5-002",
+    "level": 5,
+    "options": [
+      "Manuel Santana",
+      "Andrés Gimeno",
+      "Manuel Orantes",
+      "Sergi Bruguera"
+    ],
+    "question": "¿Quién fue el primer tenista español en ganar un torneo de Grand Slam?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "El piragüista David Cal ganó cinco medallas olímpicas entre 2004 y 2012, más que ningún otro deportista español.",
+    "id": "DEP-5-003",
+    "level": 5,
+    "options": [
+      "Rafael Nadal",
+      "Mireia Belmonte",
+      "Pau Gasol",
+      "David Cal"
+    ],
+    "question": "¿Qué deportista español ha ganado más medallas olímpicas?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Miloslav Mečíř ganó el oro en Seúl 1988, el año en que el tenis volvió al programa olímpico.",
+    "id": "DEP-5-004",
+    "level": 5,
+    "options": [
+      "Stefan Edberg",
+      "Miloslav Mečíř",
+      "Boris Becker",
+      "Tim Mayotte"
+    ],
+    "question": "¿Quién ganó la medalla de oro en tenis individual masculino en los Juegos Olímpicos de Seúl 1988?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Alemania ganó su primer Mundial de baloncesto en 2023, derrotando a Serbia por 83-77 en la final.",
+    "id": "DEP-5-005",
+    "level": 5,
+    "options": [
+      "Estados Unidos",
+      "Serbia",
+      "Alemania",
+      "Canadá"
+    ],
+    "question": "¿Qué país ganó el Mundial de baloncesto FIBA de 2023?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "José de Amézola y Francisco Villota ganaron el oro en pelota vasca en París 1900, primer oro olímpico español.",
+    "id": "DEP-5-006",
+    "level": 5,
+    "options": [
+      "Pedro Pidal",
+      "José Álvarez de Bohórquez",
+      "José de Amézola",
+      "Juan Bautista Aznar"
+    ],
+    "question": "¿Quién fue uno de los primeros medallistas de oro olímpicos de España, en pelota vasca en París 1900?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "El Tour de France Femmes se estrenó en 2022, con victoria de Annemiek van Vleuten.",
+    "id": "DEP-5-007",
+    "level": 5,
+    "options": [
+      "2022",
+      "2019",
+      "2020",
+      "2015"
+    ],
+    "question": "¿En qué año se celebró la primera edición del Tour de Francia femenino actual (Tour de France Femmes)?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Argentina ganó el primer Mundial de baloncesto en 1950, como anfitriona.",
+    "id": "DEP-5-008",
+    "level": 5,
+    "options": [
+      "Estados Unidos",
+      "Brasil",
+      "Yugoslavia",
+      "Argentina"
+    ],
+    "question": "¿Qué país ganó el primer Mundial de baloncesto FIBA, en 1950?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Wilhelm Steinitz fue el primer campeón mundial oficial de ajedrez, en 1886.",
+    "id": "DEP-5-009",
+    "level": 5,
+    "options": [
+      "Emanuel Lasker",
+      "Wilhelm Steinitz",
+      "José Raúl Capablanca",
+      "Alexander Alekhine"
+    ],
+    "question": "¿Quién fue el primer campeón mundial oficial de ajedrez?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "El belga Gustaaf Deloor ganó la primera Vuelta a España en 1935.",
+    "id": "DEP-5-010",
+    "level": 5,
+    "options": [
+      "Gustaaf Deloor",
+      "Mariano Cañardo",
+      "Julián Berrendero",
+      "Delio Rodríguez"
+    ],
+    "question": "¿Qué ciclista ganó la primera Vuelta a España, en 1935?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "El belga John Langenus arbitró la primera final de un Mundial, Uruguay-Argentina en 1930.",
+    "id": "DEP-5-011",
+    "level": 5,
+    "options": [
+      "Thomas Balvay",
+      "Henri Christophe",
+      "John Langenus",
+      "Gilberto de Almeida Rêgo"
+    ],
+    "question": "¿Quién arbitró la primera final de un Mundial de fútbol, en 1930?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Roy Emerson ganó 12 títulos individuales de Grand Slam entre 1961 y 1967.",
+    "id": "DEP-5-012",
+    "level": 5,
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "question": "¿Cuántos títulos individuales de Grand Slam ganó el australiano Roy Emerson?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Carlos Sainz ganó el Rally Dakar 2024 en coches, su cuarta victoria en la prueba.",
+    "id": "DEP-5-013",
+    "level": 5,
+    "options": [
+      "Nasser Al-Attiyah",
+      "Carlos Sainz",
+      "Sébastien Loeb",
+      "Stéphane Peterhansel"
+    ],
+    "question": "¿Quién ganó el Rally Dakar 2024 en la categoría de coches?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Joan Benoit ganó la primera maratón femenina olímpica, en Los Ángeles 1984.",
+    "id": "DEP-5-014",
+    "level": 5,
+    "options": [
+      "Joan Benoit",
+      "Grete Waitz",
+      "Rosa Mota",
+      "Ingrid Kristiansen"
+    ],
+    "question": "¿Quién ganó la primera maratón femenina de la historia olímpica, en Los Ángeles 1984?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "El ASK Riga ganó la primera Copa de Europa de baloncesto en 1958, ante el Akademik de Sofía.",
+    "id": "DEP-5-015",
+    "level": 5,
+    "options": [
+      "Real Madrid",
+      "CSKA Moscú",
+      "ASK Riga",
+      "Dinamo Tiflis"
+    ],
+    "question": "¿Qué equipo ganó la primera Copa de Europa de baloncesto, en 1958?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "El primer partido internacional de fútbol fue Escocia-Inglaterra en 1872, que acabó 0-0.",
+    "id": "DEP-5-016",
+    "level": 5,
+    "options": [
+      "1863",
+      "1870",
+      "1888",
+      "1872"
+    ],
+    "question": "¿En qué año se disputó el primer partido internacional de fútbol?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Cristiano Ronaldo marcó 450 goles con el Real Madrid, récord histórico del club.",
+    "id": "DEP-5-017",
+    "level": 5,
+    "options": [
+      "Raúl González",
+      "Cristiano Ronaldo",
+      "Alfredo Di Stéfano",
+      "Karim Benzema"
+    ],
+    "question": "¿Quién es el máximo goleador histórico del Real Madrid?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Barbora Krejčíková ganó Wimbledon femenino 2024 al vencer a Jasmine Paolini.",
+    "id": "DEP-5-018",
+    "level": 5,
+    "options": [
+      "Barbora Krejčíková",
+      "Iga Świątek",
+      "Coco Gauff",
+      "Elena Rybakina"
+    ],
+    "question": "¿Qué tenista ganó el torneo de Wimbledon femenino en 2024?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Camerún llegó a cuartos de final del Mundial de Italia 1990, primer equipo africano en lograrlo.",
+    "id": "DEP-5-019",
+    "level": 5,
+    "options": [
+      "Nigeria",
+      "Ghana",
+      "Camerún",
+      "Marruecos"
+    ],
+    "question": "¿Cuál fue el primer país africano en llegar a cuartos de final de un Mundial de fútbol?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Primož Roglič ganó el Giro de Italia 2023 por solo 14 segundos sobre Geraint Thomas.",
+    "id": "DEP-5-020",
+    "level": 5,
+    "options": [
+      "Tadej Pogačar",
+      "Jonas Vingegaard",
+      "Remco Evenepoel",
+      "Primož Roglič"
+    ],
+    "question": "¿Quién ganó el Giro de Italia de 2023?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Jim Hines ganó los 100 metros lisos en México 1968 con 9,95 segundos.",
+    "id": "DEP-5-021",
+    "level": 5,
+    "options": [
+      "Bob Hayes",
+      "Jim Hines",
+      "Tommie Smith",
+      "Valeriy Borzov"
+    ],
+    "question": "¿Qué atleta ganó el oro olímpico en los 100 metros lisos en México 1968?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Fermín Cacho ganó el oro olímpico de 1.500 metros en Barcelona 1992.",
+    "id": "DEP-5-022",
+    "level": 5,
+    "options": [
+      "Atletismo",
+      "Ciclismo",
+      "Natación",
+      "Judo"
+    ],
+    "question": "¿En qué deporte destacó el español Fermín Cacho, oro olímpico en Barcelona 1992?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "El Athletic Club ha ganado 24 Copas del Rey, la última en 2024 ante el Mallorca.",
+    "id": "DEP-5-023",
+    "level": 5,
+    "options": [
+      "20",
+      "23",
+      "24",
+      "25"
+    ],
+    "question": "¿Cuántas Copas del Rey ha ganado el Athletic Club?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "El FC Barcelona ganó la Champions League femenina 2024 al vencer al Olympique de Lyon por 2-0.",
+    "id": "DEP-5-024",
+    "level": 5,
+    "options": [
+      "Olympique de Lyon",
+      "Wolfsburgo",
+      "Arsenal",
+      "FC Barcelona"
+    ],
+    "question": "¿Qué equipo ganó la Champions League femenina de fútbol de 2024?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Steffi Graf completó en 1988 el Golden Slam: los cuatro Grand Slams y el oro olímpico en un mismo año.",
+    "id": "DEP-5-025",
+    "level": 5,
+    "options": [
+      "Serena Williams",
+      "Steffi Graf",
+      "Martina Navratilova",
+      "Margaret Court"
+    ],
+    "question": "¿Qué tenista fue la primera en completar el Golden Slam (cuatro Grand Slams y oro olímpico en el mismo año)?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "Mark Spitz ganó siete medallas de oro en natación en los Juegos de Múnich 1972.",
+    "id": "DEP-5-026",
+    "level": 5,
+    "options": [
+      "Mark Spitz",
+      "Michael Phelps",
+      "Johnny Weissmüller",
+      "Ian Thorpe"
+    ],
+    "question": "¿Qué nadador ganó siete medallas de oro en los Juegos Olímpicos de Múnich 1972?"
+  },
+  {
+    "answer": 2,
+    "category": "deportes-ocio",
+    "explanation": "Estados Unidos ganó el oro olímpico en baloncesto femenino en París 2024, ante Francia.",
+    "id": "DEP-5-027",
+    "level": 5,
+    "options": [
+      "Francia",
+      "Australia",
+      "Estados Unidos",
+      "Bélgica"
+    ],
+    "question": "¿Qué selección ganó el oro olímpico en baloncesto femenino en París 2024?"
+  },
+  {
+    "answer": 3,
+    "category": "deportes-ocio",
+    "explanation": "Madison Keys ganó el Abierto de Australia femenino 2025 al vencer a Aryna Sabalenka.",
+    "id": "DEP-5-028",
+    "level": 5,
+    "options": [
+      "Aryna Sabalenka",
+      "Iga Świątek",
+      "Coco Gauff",
+      "Madison Keys"
+    ],
+    "question": "¿Qué tenista ganó el Abierto de Australia femenino de 2025?"
+  },
+  {
+    "answer": 1,
+    "category": "deportes-ocio",
+    "explanation": "Jorge Martín ganó el Mundial de MotoGP 2024 con el equipo Pramac Ducati.",
+    "id": "DEP-5-029",
+    "level": 5,
+    "options": [
+      "Marc Márquez",
+      "Jorge Martín",
+      "Francesco Bagnaia",
+      "Pedro Acosta"
+    ],
+    "question": "¿Qué piloto español ganó el Mundial de MotoGP de 2024?"
+  },
+  {
+    "answer": 0,
+    "category": "deportes-ocio",
+    "explanation": "El baloncesto nació en Springfield (Massachusetts), donde James Naismith lo inventó en 1891.",
+    "id": "DEP-5-030",
+    "level": 5,
+    "options": [
+      "Springfield",
+      "Boston",
+      "Chicago",
+      "Nueva York"
+    ],
+    "question": "¿En qué ciudad de Estados Unidos nació el baloncesto?"
+  }
+]

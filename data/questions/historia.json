@@ -1,0 +1,2102 @@
+[
+  {
+    "answer": 1,
+    "category": "historia",
+    "explanation": "Alemania invadió Polonia el 1 de septiembre de 1939, lo que dio inicio a la Segunda Guerra Mundial.",
+    "id": "HIS-1-001",
+    "level": 1,
+    "options": [
+      "1914",
+      "1939",
+      "1945",
+      "1918"
+    ],
+    "question": "¿En qué año comenzó la Segunda Guerra Mundial?"
+  },
+  {
+    "answer": 2,
+    "category": "historia",
+    "explanation": "George Washington fue el primer presidente de Estados Unidos, entre 1789 y 1797.",
+    "id": "HIS-1-002",
+    "level": 1,
+    "options": [
+      "Abraham Lincoln",
+      "Thomas Jefferson",
+      "George Washington",
+      "John Adams"
+    ],
+    "question": "¿Quién fue el primer presidente de los Estados Unidos?"
+  },
+  {
+    "answer": 0,
+    "category": "historia",
+    "explanation": "Colón llegó a las Bahamas el 12 de octubre de 1492.",
+    "id": "HIS-1-003",
+    "level": 1,
+    "options": [
+      "1492",
+      "1482",
+      "1502",
+      "1512"
+    ],
+    "question": "¿En qué año llegó Cristóbal Colón a América?"
+  },
+  {
+    "answer": 3,
+    "category": "historia",
+    "explanation": "Las pirámides de Guiza se construyeron en el Imperio Antiguo egipcio, hacia 2560 a.C.",
+    "id": "HIS-1-004",
+    "level": 1,
+    "options": [
+      "Los romanos",
+      "Los griegos",
+      "Los mayas",
+      "Los egipcios"
+    ],
+    "question": "¿Qué civilización construyó las pirámides de Guiza?"
+  },
+  {
+    "answer": 1,
+    "category": "historia",
+    "explanation": "El Muro de Berlín cayó el 9 de noviembre de 1989.",
+    "id": "HIS-1-005",
+    "level": 1,
+    "options": [
+      "La Gran Muralla china",
+      "El Muro de Berlín",
+      "El Muro de Adriano",
+      "El Muro de los Lamentos"
+    ],
+    "question": "¿Qué muro cayó en 1989, marcando el fin de la Guerra Fría?"
+  },
+  {
+    "answer": 2,
+    "category": "historia",
+    "explanation": "La Constitución se aprobó en referéndum el 6 de diciembre de 1978.",
+    "id": "HIS-2-001",
+    "level": 2,
+    "options": [
+      "1931",
+      "1975",
+      "1978",
+      "1982"
+    ],
+    "question": "¿En qué año se aprobó la Constitución española vigente?"
+  },
+  {
+    "answer": 3,
+    "category": "historia",
+    "explanation": "Constantinopla fue la capital bizantina hasta su caída en manos de los otomanos en 1453.",
+    "id": "HIS-2-002",
+    "level": 2,
+    "options": [
+      "Atenas",
+      "Roma",
+      "Alejandría",
+      "Constantinopla"
+    ],
+    "question": "¿Cuál fue la capital del Imperio bizantino?"
+  },
+  {
+    "answer": 2,
+    "category": "historia",
+    "explanation": "La Armada Invencible, enviada por Felipe II contra Inglaterra, fue dispersada por la flota inglesa en 1588.",
+    "id": "HIS-2-003",
+    "level": 2,
+    "options": [
+      "La Flota de Indias",
+      "La Armada de Barlovento",
+      "La Armada Invencible",
+      "La Escuadra de Flandes"
+    ],
+    "question": "¿Cómo se conoce a la flota española derrotada por Inglaterra en 1588?"
+  },
+  {
+    "answer": 1,
+    "category": "historia",
+    "explanation": "La Revolución de Octubre de 1917 llevó a Lenin y a los bolcheviques al poder en Rusia.",
+    "id": "HIS-2-004",
+    "level": 2,
+    "options": [
+      "1905",
+      "1917",
+      "1924",
+      "1936"
+    ],
+    "question": "¿En qué año triunfó la Revolución rusa que llevó a los bolcheviques al poder?"
+  },
+  {
+    "answer": 0,
+    "category": "historia",
+    "explanation": "El Coliseo se construyó en Roma bajo los emperadores flavios, entre los años 70 y 80 d.C.",
+    "id": "HIS-2-005",
+    "level": 2,
+    "options": [
+      "El Imperio romano",
+      "El Imperio griego",
+      "El Imperio otomano",
+      "El Imperio persa"
+    ],
+    "question": "¿Qué imperio construyó el Coliseo de Roma?"
+  },
+  {
+    "answer": 1,
+    "category": "historia",
+    "explanation": "El Tratado de Tordesillas, de 1494, repartió las tierras descubiertas y por descubrir entre España y Portugal.",
+    "id": "HIS-3-001",
+    "level": 3,
+    "options": [
+      "1479",
+      "1494",
+      "1492",
+      "1500"
+    ],
+    "question": "¿En qué año se firmó el Tratado de Tordesillas entre España y Portugal?"
+  },
+  {
+    "answer": 2,
+    "category": "historia",
+    "explanation": "Augusto, sobrino e hijo adoptivo de Julio César, se convirtió en el primer emperador romano en 27 a.C.",
+    "id": "HIS-3-002",
+    "level": 3,
+    "options": [
+      "Julio César",
+      "Nerón",
+      "Augusto",
+      "Trajano"
+    ],
+    "question": "¿Quién fue el primer emperador romano?"
+  },
+  {
+    "answer": 1,
+    "category": "historia",
+    "explanation": "Ricardo III murió en la batalla de Bosworth, que puso fin a la Guerra de las Dos Rosas.",
+    "id": "HIS-3-003",
+    "level": 3,
+    "options": [
+      "Hastings",
+      "Bosworth",
+      "Agincourt",
+      "Towton"
+    ],
+    "question": "¿En qué batalla murió el rey Ricardo III de Inglaterra en 1485?"
+  },
+  {
+    "answer": 3,
+    "category": "historia",
+    "explanation": "Felipe III decretó la expulsión de los moriscos en 1609.",
+    "id": "HIS-3-004",
+    "level": 3,
+    "options": [
+      "Felipe II",
+      "Carlos I",
+      "Fernando VII",
+      "Felipe III"
+    ],
+    "question": "¿Qué rey ordenó la expulsión de los moriscos de España en 1609?"
+  },
+  {
+    "answer": 0,
+    "category": "historia",
+    "explanation": "Según la tradición, Rómulo fundó Roma en el año 753 a.C.",
+    "id": "HIS-3-005",
+    "level": 3,
+    "options": [
+      "753 a.C.",
+      "509 a.C.",
+      "1000 a.C.",
+      "44 a.C."
+    ],
+    "question": "¿En qué año se fundó Roma según la tradición?"
+  },
+  {
+    "answer": 1,
+    "category": "historia",
+    "explanation": "La Paz de Westfalia, firmada en 1648, puso fin a la Guerra de los Treinta Años.",
+    "id": "HIS-4-001",
+    "level": 4,
+    "options": [
+      "El Tratado de Utrecht",
+      "La Paz de Westfalia",
+      "La Paz de Augsburgo",
+      "El Tratado de Versalles"
+    ],
+    "question": "¿Qué tratado puso fin a la Guerra de los Treinta Años en 1648?"
+  },
+  {
+    "answer": 3,
+    "category": "historia",
+    "explanation": "Cuauhtémoc, último tlatoani mexica, resistió el asedio de Tenochtitlan y fue ejecutado en 1525.",
+    "id": "HIS-4-002",
+    "level": 4,
+    "options": [
+      "Moctezuma II",
+      "Cuitláhuac",
+      "Atahualpa",
+      "Cuauhtémoc"
+    ],
+    "question": "¿Quién fue el último emperador azteca?"
+  },
+  {
+    "answer": 1,
+    "category": "historia",
+    "explanation": "La Liga Santa, con Juan de Austria al mando, venció a los otomanos en Lepanto el 7 de octubre de 1571.",
+    "id": "HIS-4-003",
+    "level": 4,
+    "options": [
+      "1588",
+      "1571",
+      "1521",
+      "1565"
+    ],
+    "question": "¿En qué año se libró la batalla de Lepanto?"
+  },
+  {
+    "answer": 0,
+    "category": "historia",
+    "explanation": "Justiniano I mandó construir Santa Sofía de Constantinopla, inaugurada en el año 537.",
+    "id": "HIS-4-004",
+    "level": 4,
+    "options": [
+      "Justiniano I",
+      "Constantino I",
+      "Teodosio II",
+      "Heraclio"
+    ],
+    "question": "¿Qué emperador bizantino ordenó construir la basílica de Santa Sofía?"
+  },
+  {
+    "answer": 2,
+    "category": "historia",
+    "explanation": "La Ciudad Prohibida se construyó bajo el emperador Yongle, de la dinastía Ming, entre 1406 y 1420.",
+    "id": "HIS-4-005",
+    "level": 4,
+    "options": [
+      "Dinastía Qing",
+      "Dinastía Tang",
+      "Dinastía Ming",
+      "Dinastía Song"
+    ],
+    "question": "¿Bajo qué dinastía se construyó la Ciudad Prohibida de Pekín?"
+  },
+  {
+    "answer": 0,
+    "category": "historia",
+    "explanation": "En Alesia (52 a.C.), Julio César derrotó a los galos de Vercingétorix, culminando la conquista de la Galia.",
+    "id": "HIS-5-001",
+    "level": 5,
+    "options": [
+      "52 a.C.",
+      "58 a.C.",
+      "49 a.C.",
+      "44 a.C."
+    ],
+    "question": "¿En qué año se libró la batalla de Alesia, en la que César derrotó a Vercingétorix?"
+  },
+  {
+    "answer": 1,
+    "category": "historia",
+    "explanation": "Recesvinto promulgó en 654 el Liber Iudiciorum, código único para godos e hispanorromanos, base del Fuero Juzgo.",
+    "id": "HIS-5-002",
+    "level": 5,
+    "options": [
+      "Leovigildo",
+      "Recesvinto",
+      "Chindasvinto",
+      "Wamba"
+    ],
+    "question": "¿Qué rey visigodo promulgó el Liber Iudiciorum en el año 654?"
+  },
+  {
+    "answer": 2,
+    "category": "historia",
+    "explanation": "En Manzikert (1071), los turcos selyúcidas de Alp Arslan derrotaron y capturaron al emperador bizantino Romano IV.",
+    "id": "HIS-5-003",
+    "level": 5,
+    "options": [
+      "1099",
+      "1054",
+      "1071",
+      "1187"
+    ],
+    "question": "¿En qué año tuvo lugar la batalla de Manzikert?"
+  },
+  {
+    "answer": 3,
+    "category": "historia",
+    "explanation": "Tras la muerte de Teodosio I en 395, el Imperio se dividió definitivamente entre sus hijos Arcadio y Honorio.",
+    "id": "HIS-5-004",
+    "level": 5,
+    "options": [
+      "Diocleciano",
+      "Constantino I",
+      "Aureliano",
+      "Teodosio I"
+    ],
+    "question": "¿Qué emperador fue el último en gobernar la totalidad del Imperio romano antes de su división definitiva?"
+  },
+  {
+    "answer": 1,
+    "category": "historia",
+    "explanation": "Francisco II disolvió el Sacro Imperio Romano Germánico en 1806, durante las guerras napoleónicas.",
+    "id": "HIS-5-005",
+    "level": 5,
+    "options": [
+      "Carlos V",
+      "Francisco II",
+      "José II",
+      "Leopoldo II"
+    ],
+    "question": "¿Quién fue el último emperador del Sacro Imperio Romano Germánico?"
+  },
+  {
+    "id": "HIS-1-006",
+    "category": "historia",
+    "level": 1,
+    "question": "¿En qué año se proclamó la independencia de los Estados Unidos?",
+    "options": [
+      "1776",
+      "1789",
+      "1800",
+      "1750"
+    ],
+    "answer": 0,
+    "explanation": "La Declaración de Independencia de los Estados Unidos se firmó el 4 de julio de 1776."
+  },
+  {
+    "id": "HIS-1-007",
+    "category": "historia",
+    "level": 1,
+    "question": "¿En qué año comenzó la Primera Guerra Mundial?",
+    "options": [
+      "1918",
+      "1914",
+      "1905",
+      "1939"
+    ],
+    "answer": 1,
+    "explanation": "La Primera Guerra Mundial estalló en 1914 tras el atentado de Sarajevo."
+  },
+  {
+    "id": "HIS-1-008",
+    "category": "historia",
+    "level": 1,
+    "question": "¿Quién fue el primer hombre en pisar la Luna?",
+    "options": [
+      "Buzz Aldrin",
+      "Yuri Gagarin",
+      "Neil Armstrong",
+      "Michael Collins"
+    ],
+    "answer": 2,
+    "explanation": "Neil Armstrong pisó la Luna el 20 de julio de 1969."
+  },
+  {
+    "id": "HIS-1-009",
+    "category": "historia",
+    "level": 1,
+    "question": "¿Qué civilización construyó el Partenón de Atenas?",
+    "options": [
+      "Los romanos",
+      "Los egipcios",
+      "Los persas",
+      "Los griegos"
+    ],
+    "answer": 3,
+    "explanation": "El Partenón fue construido por los griegos en el siglo V a.C."
+  },
+  {
+    "id": "HIS-1-010",
+    "category": "historia",
+    "level": 1,
+    "question": "¿Qué reina financió el primer viaje de Cristóbal Colón?",
+    "options": [
+      "Isabel la Católica",
+      "Juana la Loca",
+      "Isabel II",
+      "María Tudor"
+    ],
+    "answer": 0,
+    "explanation": "Isabel la Católica financió la expedición de Colón de 1492."
+  },
+  {
+    "id": "HIS-1-011",
+    "category": "historia",
+    "level": 1,
+    "question": "¿Quién gobernó España como dictador tras la Guerra Civil?",
+    "options": [
+      "Miguel Primo de Rivera",
+      "Francisco Franco",
+      "José Antonio Primo de Rivera",
+      "Alfonso XIII"
+    ],
+    "answer": 1,
+    "explanation": "Francisco Franco gobernó España desde 1939 hasta su muerte en 1975."
+  },
+  {
+    "id": "HIS-1-012",
+    "category": "historia",
+    "level": 1,
+    "question": "¿En qué año terminó la Guerra Civil española?",
+    "options": [
+      "1936",
+      "1945",
+      "1939",
+      "1931"
+    ],
+    "answer": 2,
+    "explanation": "La Guerra Civil española terminó el 1 de abril de 1939."
+  },
+  {
+    "id": "HIS-1-013",
+    "category": "historia",
+    "level": 1,
+    "question": "¿Qué ciudad fue la capital del Imperio romano?",
+    "options": [
+      "Constantinopla",
+      "Atenas",
+      "Cartago",
+      "Roma"
+    ],
+    "answer": 3,
+    "explanation": "Roma fue la capital del Imperio romano desde su fundación."
+  },
+  {
+    "id": "HIS-1-014",
+    "category": "historia",
+    "level": 1,
+    "question": "¿En qué año estalló la Revolución francesa?",
+    "options": [
+      "1789",
+      "1776",
+      "1804",
+      "1815"
+    ],
+    "answer": 0,
+    "explanation": "La Revolución francesa comenzó en 1789 con la toma de la Bastilla."
+  },
+  {
+    "id": "HIS-1-015",
+    "category": "historia",
+    "level": 1,
+    "question": "¿Qué ocurrió el 11 de septiembre de 2001 en Estados Unidos?",
+    "options": [
+      "El fin de la Guerra Fría",
+      "Los atentados contra las Torres Gemelas",
+      "La llegada del hombre a la Luna",
+      "El asesinato de Kennedy"
+    ],
+    "answer": 1,
+    "explanation": "El 11 de septiembre de 2001 Al Qaeda atentó contra las Torres Gemelas de Nueva York."
+  },
+  {
+    "id": "HIS-1-016",
+    "category": "historia",
+    "level": 1,
+    "question": "¿Quién fue la primera mujer en ganar un premio Nobel?",
+    "options": [
+      "Ada Lovelace",
+      "Rosalind Franklin",
+      "Marie Curie",
+      "Florence Nightingale"
+    ],
+    "answer": 2,
+    "explanation": "Marie Curie ganó el Nobel de Física en 1903, la primera mujer en lograrlo."
+  },
+  {
+    "id": "HIS-1-017",
+    "category": "historia",
+    "level": 1,
+    "question": "¿Qué faraón ordenó construir la Gran Pirámide de Guiza?",
+    "options": [
+      "Tutankamón",
+      "Ramsés II",
+      "Akenatón",
+      "Keops"
+    ],
+    "answer": 3,
+    "explanation": "La Gran Pirámide de Guiza fue la tumba del faraón Keops."
+  },
+  {
+    "id": "HIS-1-018",
+    "category": "historia",
+    "level": 1,
+    "question": "¿Qué civilización inventó la escritura cuneiforme?",
+    "options": [
+      "Los sumerios",
+      "Los egipcios",
+      "Los fenicios",
+      "Los babilonios"
+    ],
+    "answer": 0,
+    "explanation": "Los sumerios, en Mesopotamia, crearon la escritura cuneiforme hacia 3400 a.C."
+  },
+  {
+    "id": "HIS-1-019",
+    "category": "historia",
+    "level": 1,
+    "question": "¿En qué año llegó el ser humano a la Luna por primera vez?",
+    "options": [
+      "1957",
+      "1969",
+      "1961",
+      "1975"
+    ],
+    "answer": 1,
+    "explanation": "El Apolo 11 alunizó en 1969."
+  },
+  {
+    "id": "HIS-1-020",
+    "category": "historia",
+    "level": 1,
+    "question": "¿En qué año se inauguró el canal de Suez?",
+    "options": [
+      "1800",
+      "1901",
+      "1869",
+      "1882"
+    ],
+    "answer": 2,
+    "explanation": "El canal de Suez se inauguró en 1869, uniendo el Mediterráneo con el mar Rojo."
+  },
+  {
+    "id": "HIS-1-021",
+    "category": "historia",
+    "level": 1,
+    "question": "¿Quién fue el último zar de Rusia?",
+    "options": [
+      "Alejandro II",
+      "Iván el Terrible",
+      "Pedro el Grande",
+      "Nicolás II"
+    ],
+    "answer": 3,
+    "explanation": "Nicolás II, ejecutado en 1918, fue el último zar de Rusia."
+  },
+  {
+    "id": "HIS-1-022",
+    "category": "historia",
+    "level": 1,
+    "question": "¿Qué ciudad romana fue destruida por la erupción del Vesubio en el año 79?",
+    "options": [
+      "Pompeya",
+      "Ostia",
+      "Nápoles",
+      "Capua"
+    ],
+    "answer": 0,
+    "explanation": "Pompeya quedó sepultada por la erupción del Vesubio en el año 79 d.C."
+  },
+  {
+    "id": "HIS-1-023",
+    "category": "historia",
+    "level": 1,
+    "question": "¿En qué año se fundó la ONU?",
+    "options": [
+      "1919",
+      "1945",
+      "1939",
+      "1955"
+    ],
+    "answer": 1,
+    "explanation": "La ONU se fundó en 1945, tras la Segunda Guerra Mundial."
+  },
+  {
+    "id": "HIS-1-024",
+    "category": "historia",
+    "level": 1,
+    "question": "¿Qué tratado puso fin a la Primera Guerra Mundial?",
+    "options": [
+      "Tratado de Utrecht",
+      "Tratado de París",
+      "Tratado de Versalles",
+      "Paz de Westfalia"
+    ],
+    "answer": 2,
+    "explanation": "El Tratado de Versalles, firmado en 1919, puso fin a la Primera Guerra Mundial."
+  },
+  {
+    "id": "HIS-1-025",
+    "category": "historia",
+    "level": 1,
+    "question": "¿Quién fue el líder de la Alemania nazi durante la Segunda Guerra Mundial?",
+    "options": [
+      "Erwin Rommel",
+      "Heinrich Himmler",
+      "Joseph Goebbels",
+      "Adolf Hitler"
+    ],
+    "answer": 3,
+    "explanation": "Adolf Hitler dirigió la Alemania nazi entre 1933 y 1945."
+  },
+  {
+    "id": "HIS-1-026",
+    "category": "historia",
+    "level": 1,
+    "question": "¿Qué civilización prehispánica construyó Tenochtitlan, la actual Ciudad de México?",
+    "options": [
+      "Los aztecas",
+      "Los mayas",
+      "Los olmecas",
+      "Los incas"
+    ],
+    "answer": 0,
+    "explanation": "Los aztecas o mexicas fundaron Tenochtitlan en 1325."
+  },
+  {
+    "id": "HIS-1-027",
+    "category": "historia",
+    "level": 1,
+    "question": "¿En qué país se libró la batalla de Waterloo en 1815?",
+    "options": [
+      "Francia",
+      "Bélgica",
+      "Alemania",
+      "Países Bajos"
+    ],
+    "answer": 1,
+    "explanation": "Waterloo se encuentra en la actual Bélgica, donde Napoleón fue derrotado en 1815."
+  },
+  {
+    "id": "HIS-1-028",
+    "category": "historia",
+    "level": 1,
+    "question": "¿Quién fue Cleopatra?",
+    "options": [
+      "Una reina de Persia",
+      "Una emperatriz romana",
+      "La última reina del Egipto ptolemaico",
+      "Una sacerdotisa griega"
+    ],
+    "answer": 2,
+    "explanation": "Cleopatra VII fue la última gobernante activa del Egipto ptolemaico."
+  },
+  {
+    "id": "HIS-1-029",
+    "category": "historia",
+    "level": 1,
+    "question": "¿En qué año comenzó la Guerra Civil española?",
+    "options": [
+      "1931",
+      "1934",
+      "1939",
+      "1936"
+    ],
+    "answer": 3,
+    "explanation": "La Guerra Civil española comenzó en julio de 1936 con el golpe de Estado."
+  },
+  {
+    "id": "HIS-1-030",
+    "category": "historia",
+    "level": 1,
+    "question": "¿Qué imperio comenzó la construcción de la Gran Muralla china?",
+    "options": [
+      "El Imperio chino",
+      "El Imperio romano",
+      "El Imperio persa",
+      "El Imperio mongol"
+    ],
+    "answer": 0,
+    "explanation": "La Gran Muralla comenzó a construirse bajo la dinastía Qin, en el Imperio chino."
+  },
+  {
+    "id": "HIS-2-006",
+    "category": "historia",
+    "level": 2,
+    "question": "¿En qué año se firmó el Tratado de Utrecht?",
+    "options": [
+      "1713",
+      "1701",
+      "1720",
+      "1697"
+    ],
+    "answer": 0,
+    "explanation": "El Tratado de Utrecht de 1713 puso fin a la Guerra de Sucesión española."
+  },
+  {
+    "id": "HIS-2-007",
+    "category": "historia",
+    "level": 2,
+    "question": "¿Quién fue el primer emperador de China?",
+    "options": [
+      "Confucio",
+      "Qin Shi Huang",
+      "Kublai Kan",
+      "Wu Zetian"
+    ],
+    "answer": 1,
+    "explanation": "Qin Shi Huang unificó China y se proclamó su primer emperador en 221 a.C."
+  },
+  {
+    "id": "HIS-2-008",
+    "category": "historia",
+    "level": 2,
+    "question": "¿En qué año se libró la batalla de Hastings?",
+    "options": [
+      "1415",
+      "1215",
+      "1066",
+      "1485"
+    ],
+    "answer": 2,
+    "explanation": "Guillermo el Conquistador venció en Hastings en 1066 y se hizo rey de Inglaterra."
+  },
+  {
+    "id": "HIS-2-009",
+    "category": "historia",
+    "level": 2,
+    "question": "¿Qué rey ordenó construir el monasterio de El Escorial?",
+    "options": [
+      "Carlos I",
+      "Carlos III",
+      "Felipe III",
+      "Felipe II"
+    ],
+    "answer": 3,
+    "explanation": "Felipe II mandó construir El Escorial en el siglo XVI."
+  },
+  {
+    "id": "HIS-2-010",
+    "category": "historia",
+    "level": 2,
+    "question": "¿En qué año se libró la batalla de Trafalgar?",
+    "options": [
+      "1805",
+      "1798",
+      "1815",
+      "1821"
+    ],
+    "answer": 0,
+    "explanation": "En Trafalgar (1805) la flota británica de Nelson derrotó a la franco-española."
+  },
+  {
+    "id": "HIS-2-011",
+    "category": "historia",
+    "level": 2,
+    "question": "¿Quién escribió «El arte de la guerra»?",
+    "options": [
+      "Confucio",
+      "Sun Tzu",
+      "Lao Tse",
+      "Gengis Kan"
+    ],
+    "answer": 1,
+    "explanation": "«El arte de la guerra» es el tratado militar atribuido a Sun Tzu."
+  },
+  {
+    "id": "HIS-2-012",
+    "category": "historia",
+    "level": 2,
+    "question": "¿En qué año se libró la batalla de Waterloo?",
+    "options": [
+      "1805",
+      "1812",
+      "1815",
+      "1821"
+    ],
+    "answer": 2,
+    "explanation": "Napoleón fue derrotado definitivamente en Waterloo el 18 de junio de 1815."
+  },
+  {
+    "id": "HIS-2-013",
+    "category": "historia",
+    "level": 2,
+    "question": "¿Quién fue el primer presidente de la Segunda República española?",
+    "options": [
+      "Manuel Azaña",
+      "Alejandro Lerroux",
+      "Juan Negrín",
+      "Niceto Alcalá-Zamora"
+    ],
+    "answer": 3,
+    "explanation": "Niceto Alcalá-Zamora fue presidente de la República entre 1931 y 1936."
+  },
+  {
+    "id": "HIS-2-014",
+    "category": "historia",
+    "level": 2,
+    "question": "¿Qué ciudad fue capital de España antes de que Felipe II fijara la corte en Madrid?",
+    "options": [
+      "Toledo",
+      "Sevilla",
+      "Valladolid",
+      "Burgos"
+    ],
+    "answer": 0,
+    "explanation": "Toledo fue la capital del reino hasta que la corte se trasladó a Madrid en 1561."
+  },
+  {
+    "id": "HIS-2-015",
+    "category": "historia",
+    "level": 2,
+    "question": "¿Quién completó la primera vuelta al mundo en barco?",
+    "options": [
+      "Fernando de Magallanes",
+      "Juan Sebastián Elcano",
+      "Vasco de Gama",
+      "Cristóbal Colón"
+    ],
+    "answer": 1,
+    "explanation": "Elcano completó en 1522 la vuelta al mundo iniciada por Magallanes."
+  },
+  {
+    "id": "HIS-2-016",
+    "category": "historia",
+    "level": 2,
+    "question": "¿En qué año se libró la batalla de las Navas de Tolosa?",
+    "options": [
+      "1230",
+      "1195",
+      "1212",
+      "1248"
+    ],
+    "answer": 2,
+    "explanation": "En las Navas de Tolosa (1212) los reinos cristianos vencieron a los almohades."
+  },
+  {
+    "id": "HIS-2-017",
+    "category": "historia",
+    "level": 2,
+    "question": "¿Qué imperio conquistó Constantinopla en 1453?",
+    "options": [
+      "El Imperio persa",
+      "El Imperio mongol",
+      "El Imperio ruso",
+      "El Imperio otomano"
+    ],
+    "answer": 3,
+    "explanation": "Los otomanos de Mehmed II tomaron Constantinopla en 1453."
+  },
+  {
+    "id": "HIS-2-018",
+    "category": "historia",
+    "level": 2,
+    "question": "¿En qué año tuvo lugar la Revolución de los Claveles en Portugal?",
+    "options": [
+      "1974",
+      "1968",
+      "1975",
+      "1986"
+    ],
+    "answer": 0,
+    "explanation": "La Revolución de los Claveles derrocó la dictadura portuguesa el 25 de abril de 1974."
+  },
+  {
+    "id": "HIS-2-019",
+    "category": "historia",
+    "level": 2,
+    "question": "¿Qué batalla de 1453 puso fin a la Guerra de los Cien Años?",
+    "options": [
+      "Agincourt",
+      "Castillon",
+      "Crécy",
+      "Poitiers"
+    ],
+    "answer": 1,
+    "explanation": "La batalla de Castillon (1453) fue la última gran batalla de la Guerra de los Cien Años."
+  },
+  {
+    "id": "HIS-2-020",
+    "category": "historia",
+    "level": 2,
+    "question": "¿Quién fue el fundador del Imperio mongol?",
+    "options": [
+      "Kublai Kan",
+      "Atila",
+      "Gengis Kan",
+      "Tamerlán"
+    ],
+    "answer": 2,
+    "explanation": "Gengis Kan unificó a los mongoles y fundó su imperio en 1206."
+  },
+  {
+    "id": "HIS-2-021",
+    "category": "historia",
+    "level": 2,
+    "question": "¿Quién fue el último emperador romano de Occidente?",
+    "options": [
+      "Julio Nepote",
+      "Constantino III",
+      "Odoacro",
+      "Rómulo Augústulo"
+    ],
+    "answer": 3,
+    "explanation": "Rómulo Augústulo fue depuesto en 476, fecha tradicional de la caída de Roma."
+  },
+  {
+    "id": "HIS-2-022",
+    "category": "historia",
+    "level": 2,
+    "question": "¿En qué año cayó el Imperio romano de Occidente?",
+    "options": [
+      "476",
+      "410",
+      "395",
+      "1453"
+    ],
+    "answer": 0,
+    "explanation": "La deposición de Rómulo Augústulo en 476 marca la caída del Imperio romano de Occidente."
+  },
+  {
+    "id": "HIS-2-023",
+    "category": "historia",
+    "level": 2,
+    "question": "¿Qué guerra enfrentó a Atenas y Esparta en la antigua Grecia?",
+    "options": [
+      "La guerra de Troya",
+      "La guerra del Peloponeso",
+      "Las guerras médicas",
+      "La guerra de Corinto"
+    ],
+    "answer": 1,
+    "explanation": "La guerra del Peloponeso (431-404 a.C.) enfrentó a Atenas y Esparta."
+  },
+  {
+    "id": "HIS-2-024",
+    "category": "historia",
+    "level": 2,
+    "question": "¿En qué año se libró la batalla de Maratón?",
+    "options": [
+      "480 a.C.",
+      "431 a.C.",
+      "490 a.C.",
+      "338 a.C."
+    ],
+    "answer": 2,
+    "explanation": "Los atenienses vencieron a los persas en Maratón en 490 a.C."
+  },
+  {
+    "id": "HIS-2-025",
+    "category": "historia",
+    "level": 2,
+    "question": "¿Qué ciudad fue la capital del Imperio inca?",
+    "options": [
+      "Machu Picchu",
+      "Quito",
+      "Lima",
+      "Cuzco"
+    ],
+    "answer": 3,
+    "explanation": "Cuzco era la capital del Imperio inca."
+  },
+  {
+    "id": "HIS-2-026",
+    "category": "historia",
+    "level": 2,
+    "question": "¿En qué año se libró la batalla de Gettysburg, decisiva en la Guerra Civil estadounidense?",
+    "options": [
+      "1863",
+      "1861",
+      "1865",
+      "1862"
+    ],
+    "answer": 0,
+    "explanation": "Gettysburg (1863) fue la batalla más sangrienta de la Guerra Civil estadounidense."
+  },
+  {
+    "id": "HIS-2-027",
+    "category": "historia",
+    "level": 2,
+    "question": "¿Quién era el primer ministro británico durante la Segunda Guerra Mundial?",
+    "options": [
+      "Neville Chamberlain",
+      "Winston Churchill",
+      "Clement Attlee",
+      "Anthony Eden"
+    ],
+    "answer": 1,
+    "explanation": "Winston Churchill fue primer ministro británico durante casi toda la Segunda Guerra Mundial."
+  },
+  {
+    "id": "HIS-2-028",
+    "category": "historia",
+    "level": 2,
+    "question": "¿Qué rey francés fue guillotinado durante la Revolución en 1793?",
+    "options": [
+      "Luis XIV",
+      "Luis XV",
+      "Luis XVI",
+      "Carlos X"
+    ],
+    "answer": 2,
+    "explanation": "Luis XVI fue ejecutado en la guillotina el 21 de enero de 1793."
+  },
+  {
+    "id": "HIS-2-029",
+    "category": "historia",
+    "level": 2,
+    "question": "¿Qué imperio construyó Machu Picchu?",
+    "options": [
+      "El Imperio azteca",
+      "El Imperio chimú",
+      "El Imperio maya",
+      "El Imperio inca"
+    ],
+    "answer": 3,
+    "explanation": "Machu Picchu fue construida por los incas en el siglo XV."
+  },
+  {
+    "id": "HIS-2-030",
+    "category": "historia",
+    "level": 2,
+    "question": "¿Quién conquistó el Imperio azteca?",
+    "options": [
+      "Hernán Cortés",
+      "Francisco Pizarro",
+      "Pedro de Alvarado",
+      "Vasco Núñez de Balboa"
+    ],
+    "answer": 0,
+    "explanation": "Hernán Cortés conquistó Tenochtitlan y el Imperio azteca entre 1519 y 1521."
+  },
+  {
+    "id": "HIS-3-006",
+    "category": "historia",
+    "level": 3,
+    "question": "¿En qué año se firmó la Paz de los Pirineos entre España y Francia?",
+    "options": [
+      "1659",
+      "1648",
+      "1668",
+      "1678"
+    ],
+    "answer": 0,
+    "explanation": "La Paz de los Pirineos se firmó en 1659, poniendo fin a la guerra franco-española."
+  },
+  {
+    "id": "HIS-3-007",
+    "category": "historia",
+    "level": 3,
+    "question": "¿Qué batalla de 732 frenó la expansión musulmana en Europa occidental?",
+    "options": [
+      "Hastings",
+      "Tours (Poitiers)",
+      "Lepanto",
+      "Alesia"
+    ],
+    "answer": 1,
+    "explanation": "Carlos Martel venció a los musulmanes en Poitiers en 732."
+  },
+  {
+    "id": "HIS-3-008",
+    "category": "historia",
+    "level": 3,
+    "question": "¿En qué año se libró la batalla de Agincourt?",
+    "options": [
+      "1453",
+      "1346",
+      "1415",
+      "1429"
+    ],
+    "answer": 2,
+    "explanation": "Enrique V de Inglaterra venció en Agincourt en 1415 durante la Guerra de los Cien Años."
+  },
+  {
+    "id": "HIS-3-009",
+    "category": "historia",
+    "level": 3,
+    "question": "¿Quién fue el primer emperador del Sacro Imperio Romano Germánico?",
+    "options": [
+      "Carlomagno",
+      "Carlos V",
+      "Federico Barbarroja",
+      "Otón I"
+    ],
+    "answer": 3,
+    "explanation": "Otón I fue coronado emperador en 962, dando inicio al Sacro Imperio Romano Germánico."
+  },
+  {
+    "id": "HIS-3-010",
+    "category": "historia",
+    "level": 3,
+    "question": "¿En qué año se libró la batalla de Pavía?",
+    "options": [
+      "1525",
+      "1519",
+      "1530",
+      "1547"
+    ],
+    "answer": 0,
+    "explanation": "En Pavía (1525) el ejército imperial capturó al rey Francisco I de Francia."
+  },
+  {
+    "id": "HIS-3-011",
+    "category": "historia",
+    "level": 3,
+    "question": "¿Qué rey murió en la batalla de Muret en 1213?",
+    "options": [
+      "Jaime I de Aragón",
+      "Pedro II de Aragón",
+      "Alfonso VIII de Castilla",
+      "Sancho VII de Navarra"
+    ],
+    "answer": 1,
+    "explanation": "Pedro II de Aragón murió en Muret en 1213 luchando junto a los cátaros."
+  },
+  {
+    "id": "HIS-3-012",
+    "category": "historia",
+    "level": 3,
+    "question": "¿En qué año se libró la batalla de Rocroi?",
+    "options": [
+      "1634",
+      "1648",
+      "1643",
+      "1659"
+    ],
+    "answer": 2,
+    "explanation": "En Rocroi (1643) Francia derrotó a los tercios españoles, símbolo del declive hispano."
+  },
+  {
+    "id": "HIS-3-013",
+    "category": "historia",
+    "level": 3,
+    "question": "¿Qué tratado de 1555 permitió a cada príncipe alemán elegir la religión de su territorio?",
+    "options": [
+      "Paz de Westfalia",
+      "Tratado de Cateau-Cambrésis",
+      "Edicto de Nantes",
+      "Paz de Augsburgo"
+    ],
+    "answer": 3,
+    "explanation": "La Paz de Augsburgo (1555) consagró el principio «cuius regio, eius religio»."
+  },
+  {
+    "id": "HIS-3-014",
+    "category": "historia",
+    "level": 3,
+    "question": "¿En qué año se libró la batalla de Mohács?",
+    "options": [
+      "1526",
+      "1514",
+      "1541",
+      "1571"
+    ],
+    "answer": 0,
+    "explanation": "En Mohács (1526) los otomanos derrotaron a Hungría y abrieron el camino hacia Viena."
+  },
+  {
+    "id": "HIS-3-015",
+    "category": "historia",
+    "level": 3,
+    "question": "¿Quién fue el último rey visigodo de Hispania?",
+    "options": [
+      "Recaredo",
+      "Rodrigo",
+      "Leovigildo",
+      "Witiza"
+    ],
+    "answer": 1,
+    "explanation": "El rey Rodrigo murió en 711 en la batalla de Guadalete, frente a los musulmanes."
+  },
+  {
+    "id": "HIS-3-016",
+    "category": "historia",
+    "level": 3,
+    "question": "¿En qué año tuvo lugar el segundo sitio de Viena por los otomanos?",
+    "options": [
+      "1529",
+      "1697",
+      "1683",
+      "1716"
+    ],
+    "answer": 2,
+    "explanation": "El sitio de Viena de 1683 terminó con la derrota otomana ante la coalición cristiana."
+  },
+  {
+    "id": "HIS-3-017",
+    "category": "historia",
+    "level": 3,
+    "question": "¿Quién se proclamó primer califa de Córdoba en 929?",
+    "options": [
+      "Abderramán I",
+      "Hisham II",
+      "Almanzor",
+      "Abderramán III"
+    ],
+    "answer": 3,
+    "explanation": "Abderramán III se proclamó califa de Córdoba en 929."
+  },
+  {
+    "id": "HIS-3-018",
+    "category": "historia",
+    "level": 3,
+    "question": "¿En qué año tuvo lugar tradicionalmente la batalla de Covadonga?",
+    "options": [
+      "722",
+      "718",
+      "711",
+      "739"
+    ],
+    "answer": 0,
+    "explanation": "Según la tradición, Pelayo venció a los musulmanes en Covadonga en 722, inicio de la Reconquista."
+  },
+  {
+    "id": "HIS-3-019",
+    "category": "historia",
+    "level": 3,
+    "question": "¿En qué siglo comenzó la construcción de la Alhambra de Granada?",
+    "options": [
+      "Siglo X",
+      "Siglo XIII",
+      "Siglo XI",
+      "Siglo XV"
+    ],
+    "answer": 1,
+    "explanation": "La Alhambra comenzó a construirse en el siglo XIII bajo Muhammad I."
+  },
+  {
+    "id": "HIS-3-020",
+    "category": "historia",
+    "level": 3,
+    "question": "¿En qué año se libró la batalla de Alarcos?",
+    "options": [
+      "1236",
+      "1212",
+      "1195",
+      "1248"
+    ],
+    "answer": 2,
+    "explanation": "En Alarcos (1195) los almohades derrotaron a Alfonso VIII de Castilla."
+  },
+  {
+    "id": "HIS-3-021",
+    "category": "historia",
+    "level": 3,
+    "question": "¿Qué general romano derrotó a Aníbal en la batalla de Zama?",
+    "options": [
+      "Julio César",
+      "Mario",
+      "Pompeyo",
+      "Escipión el Africano"
+    ],
+    "answer": 3,
+    "explanation": "Escipión el Africano venció a Aníbal en Zama en 202 a.C."
+  },
+  {
+    "id": "HIS-3-022",
+    "category": "historia",
+    "level": 3,
+    "question": "¿En qué año se libró la batalla de Zama?",
+    "options": [
+      "202 a.C.",
+      "216 a.C.",
+      "218 a.C.",
+      "146 a.C."
+    ],
+    "answer": 0,
+    "explanation": "La batalla de Zama (202 a.C.) decidió la segunda guerra púnica a favor de Roma."
+  },
+  {
+    "id": "HIS-3-023",
+    "category": "historia",
+    "level": 3,
+    "question": "¿Qué emperador trasladó la capital del Imperio romano a Constantinopla?",
+    "options": [
+      "Teodosio I",
+      "Constantino I",
+      "Diocleciano",
+      "Justiniano I"
+    ],
+    "answer": 1,
+    "explanation": "Constantino I fundó Constantinopla como nueva capital en el año 330."
+  },
+  {
+    "id": "HIS-3-024",
+    "category": "historia",
+    "level": 3,
+    "question": "¿En qué año se libró la batalla de Crécy?",
+    "options": [
+      "1337",
+      "1356",
+      "1346",
+      "1415"
+    ],
+    "answer": 2,
+    "explanation": "Los ingleses vencieron en Crécy en 1346, al inicio de la Guerra de los Cien Años."
+  },
+  {
+    "id": "HIS-3-025",
+    "category": "historia",
+    "level": 3,
+    "question": "¿En qué año se libró la batalla de Flodden, en la que murió Jacobo IV de Escocia?",
+    "options": [
+      "1502",
+      "1542",
+      "1525",
+      "1513"
+    ],
+    "answer": 3,
+    "explanation": "En Flodden (1513) los ingleses derrotaron a los escoceses y murió su rey Jacobo IV."
+  },
+  {
+    "id": "HIS-3-026",
+    "category": "historia",
+    "level": 3,
+    "question": "¿Quién fue el líder de la revuelta de los Comuneros de Castilla?",
+    "options": [
+      "Juan de Padilla",
+      "El conde-duque de Olivares",
+      "Antonio Pérez",
+      "El Gran Capitán"
+    ],
+    "answer": 0,
+    "explanation": "Juan de Padilla lideró la revuelta comunera, derrotada en Villalar en 1521."
+  },
+  {
+    "id": "HIS-3-027",
+    "category": "historia",
+    "level": 3,
+    "question": "¿En qué año se libró la batalla de Villalar?",
+    "options": [
+      "1520",
+      "1521",
+      "1525",
+      "1522"
+    ],
+    "answer": 1,
+    "explanation": "La derrota comunera de Villalar tuvo lugar el 23 de abril de 1521."
+  },
+  {
+    "id": "HIS-3-028",
+    "category": "historia",
+    "level": 3,
+    "question": "¿Qué rey promulgó los Decretos de Nueva Planta tras la Guerra de Sucesión?",
+    "options": [
+      "Carlos II",
+      "Fernando VI",
+      "Felipe V",
+      "Carlos III"
+    ],
+    "answer": 2,
+    "explanation": "Felipe V promulgó los Decretos de Nueva Planta a partir de 1707."
+  },
+  {
+    "id": "HIS-3-029",
+    "category": "historia",
+    "level": 3,
+    "question": "¿En qué año se libró la batalla de Almansa?",
+    "options": [
+      "1701",
+      "1714",
+      "1710",
+      "1707"
+    ],
+    "answer": 3,
+    "explanation": "En Almansa (1707) el ejército borbónico venció a los partidarios del archiduque Carlos."
+  },
+  {
+    "id": "HIS-3-030",
+    "category": "historia",
+    "level": 3,
+    "question": "¿En qué año se libró la batalla de Bailén?",
+    "options": [
+      "1808",
+      "1812",
+      "1813",
+      "1810"
+    ],
+    "answer": 0,
+    "explanation": "En Bailén (1808) el ejército español logró la primera gran derrota de Napoleón en campo abierto."
+  },
+  {
+    "id": "HIS-4-006",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Gaugamela, en la que Alejandro venció a Darío III?",
+    "options": [
+      "331 a.C.",
+      "333 a.C.",
+      "326 a.C.",
+      "323 a.C."
+    ],
+    "answer": 0,
+    "explanation": "Alejandro Magno derrotó al ejército persa en Gaugamela en 331 a.C."
+  },
+  {
+    "id": "HIS-4-007",
+    "category": "historia",
+    "level": 4,
+    "question": "¿Qué batalla de 1274 a.C. enfrentó a egipcios e hititas?",
+    "options": [
+      "Megido",
+      "Kadesh",
+      "Carquemís",
+      "Maratón"
+    ],
+    "answer": 1,
+    "explanation": "La batalla de Kadesh (1274 a.C.) fue el mayor combate de carros de la Antigüedad."
+  },
+  {
+    "id": "HIS-4-008",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Adrianópolis?",
+    "options": [
+      "312",
+      "410",
+      "378",
+      "451"
+    ],
+    "answer": 2,
+    "explanation": "En Adrianópolis (378) los godos derrotaron al ejército romano."
+  },
+  {
+    "id": "HIS-4-009",
+    "category": "historia",
+    "level": 4,
+    "question": "¿Qué emperador romano murió en la batalla de Adrianópolis?",
+    "options": [
+      "Juliano",
+      "Teodosio I",
+      "Graciano",
+      "Valente"
+    ],
+    "answer": 3,
+    "explanation": "El emperador Valente murió en Adrianópolis en 378 luchando contra los godos."
+  },
+  {
+    "id": "HIS-4-010",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Yarmuk, decisiva en la expansión del islam?",
+    "options": [
+      "636",
+      "642",
+      "661",
+      "674"
+    ],
+    "answer": 0,
+    "explanation": "En Yarmuk (636) los musulmanes vencieron a Bizancio y conquistaron Siria."
+  },
+  {
+    "id": "HIS-4-011",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Ain Jalut, primera gran derrota de los mongoles?",
+    "options": [
+      "1258",
+      "1260",
+      "1271",
+      "1281"
+    ],
+    "answer": 1,
+    "explanation": "En Ain Jalut (1260) los mamelucos frenaron la expansión mongola en Oriente Próximo."
+  },
+  {
+    "id": "HIS-4-012",
+    "category": "historia",
+    "level": 4,
+    "question": "¿Qué batalla de 1187 permitió a Saladino recuperar Jerusalén?",
+    "options": [
+      "Arsuf",
+      "Ascalón",
+      "Hattin",
+      "Jaffa"
+    ],
+    "answer": 2,
+    "explanation": "La victoria de Saladino en Hattin (1187) abrió el camino a la toma de Jerusalén."
+  },
+  {
+    "id": "HIS-4-013",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Bouvines?",
+    "options": [
+      "1204",
+      "1242",
+      "1226",
+      "1214"
+    ],
+    "answer": 3,
+    "explanation": "En Bouvines (1214) Felipe II de Francia derrotó a la coalición anglo-imperial."
+  },
+  {
+    "id": "HIS-4-014",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Sekigahara, en Japón?",
+    "options": [
+      "1600",
+      "1575",
+      "1615",
+      "1637"
+    ],
+    "answer": 0,
+    "explanation": "La batalla de Sekigahara (1600) dio el poder a Tokugawa Ieyasu."
+  },
+  {
+    "id": "HIS-4-015",
+    "category": "historia",
+    "level": 4,
+    "question": "¿Quién ganó la batalla de Sekigahara y fundó el shogunato Tokugawa?",
+    "options": [
+      "Oda Nobunaga",
+      "Tokugawa Ieyasu",
+      "Toyotomi Hideyoshi",
+      "Takeda Shingen"
+    ],
+    "answer": 1,
+    "explanation": "Tokugawa Ieyasu ganó en Sekigahara (1600) y fundó el shogunato que gobernó Japón hasta 1868."
+  },
+  {
+    "id": "HIS-4-016",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Plassey, en la India?",
+    "options": [
+      "1746",
+      "1764",
+      "1757",
+      "1772"
+    ],
+    "answer": 2,
+    "explanation": "En Plassey (1757) la Compañía Británica de las Indias Orientales se hizo con Bengala."
+  },
+  {
+    "id": "HIS-4-017",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Poltava?",
+    "options": [
+      "1700",
+      "1721",
+      "1712",
+      "1709"
+    ],
+    "answer": 3,
+    "explanation": "En Poltava (1709) Pedro el Grande derrotó a Carlos XII de Suecia."
+  },
+  {
+    "id": "HIS-4-018",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Blenheim?",
+    "options": [
+      "1704",
+      "1706",
+      "1708",
+      "1709"
+    ],
+    "answer": 0,
+    "explanation": "En Blenheim (1704) Marlborough y el príncipe Eugenio vencieron a los franco-bávaros."
+  },
+  {
+    "id": "HIS-4-019",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Fontenoy?",
+    "options": [
+      "1743",
+      "1745",
+      "1748",
+      "1756"
+    ],
+    "answer": 1,
+    "explanation": "En Fontenoy (1745) los franceses de Mauricio de Sajonia derrotaron a los aliados."
+  },
+  {
+    "id": "HIS-4-020",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Saratoga, punto de inflexión de la Guerra de Independencia de EE. UU.?",
+    "options": [
+      "1776",
+      "1778",
+      "1777",
+      "1781"
+    ],
+    "answer": 2,
+    "explanation": "La victoria estadounidense de Saratoga (1777) atrajo la alianza francesa."
+  },
+  {
+    "id": "HIS-4-021",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Yorktown?",
+    "options": [
+      "1778",
+      "1779",
+      "1783",
+      "1781"
+    ],
+    "answer": 3,
+    "explanation": "La rendición británica de Yorktown (1781) puso fin a la Guerra de Independencia estadounidense."
+  },
+  {
+    "id": "HIS-4-022",
+    "category": "historia",
+    "level": 4,
+    "question": "¿Qué batalla de 1792 salvó a la Revolución francesa de la invasión prusiana?",
+    "options": [
+      "Valmy",
+      "Jemappes",
+      "Fleurus",
+      "Wattignies"
+    ],
+    "answer": 0,
+    "explanation": "La victoria de Valmy (1792) detuvo el avance prusiano sobre París."
+  },
+  {
+    "id": "HIS-4-023",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Marengo?",
+    "options": [
+      "1796",
+      "1800",
+      "1805",
+      "1806"
+    ],
+    "answer": 1,
+    "explanation": "Napoleón venció a los austriacos en Marengo en 1800."
+  },
+  {
+    "id": "HIS-4-024",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Borodinó?",
+    "options": [
+      "1807",
+      "1813",
+      "1812",
+      "1815"
+    ],
+    "answer": 2,
+    "explanation": "En Borodinó (1812) Napoleón venció a los rusos antes de entrar en Moscú."
+  },
+  {
+    "id": "HIS-4-025",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Leipzig, la «batalla de las Naciones»?",
+    "options": [
+      "1812",
+      "1815",
+      "1814",
+      "1813"
+    ],
+    "answer": 3,
+    "explanation": "En Leipzig (1813) la coalición europea derrotó a Napoleón."
+  },
+  {
+    "id": "HIS-4-026",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Jutlandia, la gran batalla naval de la Primera Guerra Mundial?",
+    "options": [
+      "1916",
+      "1914",
+      "1917",
+      "1915"
+    ],
+    "answer": 0,
+    "explanation": "La batalla de Jutlandia (1916) enfrentó a las flotas británica y alemana."
+  },
+  {
+    "id": "HIS-4-027",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Verdún?",
+    "options": [
+      "1914",
+      "1916",
+      "1915",
+      "1917"
+    ],
+    "answer": 1,
+    "explanation": "Verdún (1916) fue una de las batallas más largas y sangrientas de la Primera Guerra Mundial."
+  },
+  {
+    "id": "HIS-4-028",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Tannenberg?",
+    "options": [
+      "1916",
+      "1915",
+      "1914",
+      "1917"
+    ],
+    "answer": 2,
+    "explanation": "En Tannenberg (1914) Alemania derrotó al ejército ruso al inicio de la Primera Guerra Mundial."
+  },
+  {
+    "id": "HIS-4-029",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año comenzó la campaña de Galípoli?",
+    "options": [
+      "1914",
+      "1917",
+      "1916",
+      "1915"
+    ],
+    "answer": 3,
+    "explanation": "La campaña de Galípoli (1915-1916) fue el fracasado intento aliado de tomar los Dardanelos."
+  },
+  {
+    "id": "HIS-4-030",
+    "category": "historia",
+    "level": 4,
+    "question": "¿En qué año se libró la batalla de Austerlitz, la mayor victoria de Napoleón?",
+    "options": [
+      "1805",
+      "1800",
+      "1807",
+      "1809"
+    ],
+    "answer": 0,
+    "explanation": "En Austerlitz (1805) Napoleón derrotó a rusos y austriacos en la «batalla de los Tres Emperadores»."
+  },
+  {
+    "id": "HIS-5-006",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Talas, entre árabes y chinos?",
+    "options": [
+      "751",
+      "661",
+      "750",
+      "763"
+    ],
+    "answer": 0,
+    "explanation": "En Talas (751) los abasíes vencieron a los Tang y frenaron la expansión china en Asia Central."
+  },
+  {
+    "id": "HIS-5-007",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la primera batalla de Panipat, que fundó el Imperio mogol?",
+    "options": [
+      "1556",
+      "1526",
+      "1761",
+      "1530"
+    ],
+    "answer": 1,
+    "explanation": "Babur venció en Panipat (1526) y fundó el Imperio mogol en la India."
+  },
+  {
+    "id": "HIS-5-008",
+    "category": "historia",
+    "level": 5,
+    "question": "¿Qué tratado de 1559 puso fin a las guerras italianas entre España y Francia?",
+    "options": [
+      "Paz de Augsburgo",
+      "Tratado de Madrid",
+      "Tratado de Cateau-Cambrésis",
+      "Tratado de Noyon"
+    ],
+    "answer": 2,
+    "explanation": "El Tratado de Cateau-Cambrésis (1559) cerró las guerras italianas y confirmó la hegemonía española."
+  },
+  {
+    "id": "HIS-5-009",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Mühlberg?",
+    "options": [
+      "1546",
+      "1552",
+      "1548",
+      "1547"
+    ],
+    "answer": 3,
+    "explanation": "En Mühlberg (1547) Carlos V derrotó a la Liga de Esmalcalda."
+  },
+  {
+    "id": "HIS-5-010",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de San Quintín?",
+    "options": [
+      "1557",
+      "1556",
+      "1558",
+      "1559"
+    ],
+    "answer": 0,
+    "explanation": "En San Quintín (1557) los tercios españoles derrotaron a los franceses."
+  },
+  {
+    "id": "HIS-5-011",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Gravelinas?",
+    "options": [
+      "1557",
+      "1558",
+      "1559",
+      "1568"
+    ],
+    "answer": 1,
+    "explanation": "En Gravelinas (1558) los españoles, al mando del conde de Egmont, derrotaron a Francia."
+  },
+  {
+    "id": "HIS-5-012",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Nördlingen?",
+    "options": [
+      "1631",
+      "1632",
+      "1634",
+      "1635"
+    ],
+    "answer": 2,
+    "explanation": "En Nördlingen (1634) los imperiales vencieron a los suecos en la Guerra de los Treinta Años."
+  },
+  {
+    "id": "HIS-5-013",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Lützen, en la que murió Gustavo Adolfo de Suecia?",
+    "options": [
+      "1630",
+      "1631",
+      "1634",
+      "1632"
+    ],
+    "answer": 3,
+    "explanation": "Gustavo Adolfo murió en Lützen (1632), pese a la victoria sueca."
+  },
+  {
+    "id": "HIS-5-014",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Breitenfeld?",
+    "options": [
+      "1631",
+      "1630",
+      "1632",
+      "1634"
+    ],
+    "answer": 0,
+    "explanation": "En Breitenfeld (1631) Gustavo Adolfo de Suecia derrotó a la Liga Católica."
+  },
+  {
+    "id": "HIS-5-015",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Lens, última gran batalla de la Guerra de los Treinta Años?",
+    "options": [
+      "1643",
+      "1648",
+      "1646",
+      "1650"
+    ],
+    "answer": 1,
+    "explanation": "En Lens (1648) el Gran Condé derrotó a los españoles, poco antes de la Paz de Westfalia."
+  },
+  {
+    "id": "HIS-5-016",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Dunbar, victoria de Cromwell en Escocia?",
+    "options": [
+      "1649",
+      "1651",
+      "1650",
+      "1652"
+    ],
+    "answer": 2,
+    "explanation": "Cromwell derrotó a los escoceses en Dunbar el 3 de septiembre de 1650."
+  },
+  {
+    "id": "HIS-5-017",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Worcester, última de las guerras civiles inglesas?",
+    "options": [
+      "1650",
+      "1649",
+      "1652",
+      "1651"
+    ],
+    "answer": 3,
+    "explanation": "En Worcester (1651) Cromwell derrotó a Carlos II y terminó la guerra civil inglesa."
+  },
+  {
+    "id": "HIS-5-018",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Ramillies?",
+    "options": [
+      "1706",
+      "1704",
+      "1708",
+      "1709"
+    ],
+    "answer": 0,
+    "explanation": "En Ramillies (1706) Marlborough derrotó a los franceses en la Guerra de Sucesión española."
+  },
+  {
+    "id": "HIS-5-019",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Oudenarde?",
+    "options": [
+      "1706",
+      "1708",
+      "1709",
+      "1710"
+    ],
+    "answer": 1,
+    "explanation": "En Oudenarde (1708) Marlborough y el príncipe Eugenio vencieron a los franceses."
+  },
+  {
+    "id": "HIS-5-020",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Malplaquet?",
+    "options": [
+      "1708",
+      "1710",
+      "1709",
+      "1711"
+    ],
+    "answer": 2,
+    "explanation": "Malplaquet (1709) fue la batalla más sangrienta de la Guerra de Sucesión española."
+  },
+  {
+    "id": "HIS-5-021",
+    "category": "historia",
+    "level": 5,
+    "question": "¿Qué emperador bizantino fue capturado por los turcos en la batalla de Manzikert?",
+    "options": [
+      "Alejo I Comneno",
+      "Miguel VII",
+      "Constantino X",
+      "Romano IV Diógenes"
+    ],
+    "answer": 3,
+    "explanation": "Romano IV Diógenes fue capturado por los selyúcidas en Manzikert (1071)."
+  },
+  {
+    "id": "HIS-5-022",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Rossbach?",
+    "options": [
+      "1757",
+      "1756",
+      "1758",
+      "1759"
+    ],
+    "answer": 0,
+    "explanation": "En Rossbach (1757) Federico II de Prusia derrotó a franceses e imperiales."
+  },
+  {
+    "id": "HIS-5-023",
+    "category": "historia",
+    "level": 5,
+    "question": "¿Quién fue el último rey de la dinastía de los Austrias en España?",
+    "options": [
+      "Felipe IV",
+      "Carlos II",
+      "Felipe III",
+      "Carlos I"
+    ],
+    "answer": 1,
+    "explanation": "Carlos II, muerto en 1700 sin descendencia, fue el último Austria español."
+  },
+  {
+    "id": "HIS-5-024",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Tsushima, en la guerra ruso-japonesa?",
+    "options": [
+      "1904",
+      "1906",
+      "1905",
+      "1903"
+    ],
+    "answer": 2,
+    "explanation": "Japón destruyó la flota rusa en Tsushima en 1905."
+  },
+  {
+    "id": "HIS-5-025",
+    "category": "historia",
+    "level": 5,
+    "question": "¿Qué país ganó la batalla de Adua en 1896, derrotando a Italia?",
+    "options": [
+      "Somalia",
+      "Eritrea",
+      "Sudán",
+      "Etiopía"
+    ],
+    "answer": 3,
+    "explanation": "Etiopía derrotó a Italia en Adua (1896) y mantuvo su independencia."
+  },
+  {
+    "id": "HIS-5-026",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Bunker Hill?",
+    "options": [
+      "1775",
+      "1774",
+      "1776",
+      "1777"
+    ],
+    "answer": 0,
+    "explanation": "La batalla de Bunker Hill (1775) fue uno de los primeros combates de la Guerra de Independencia estadounidense."
+  },
+  {
+    "id": "HIS-5-027",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Jemappes?",
+    "options": [
+      "1793",
+      "1792",
+      "1794",
+      "1791"
+    ],
+    "answer": 1,
+    "explanation": "En Jemappes (1792) los franceses revolucionarios derrotaron a los austriacos."
+  },
+  {
+    "id": "HIS-5-028",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Fleurus?",
+    "options": [
+      "1792",
+      "1793",
+      "1794",
+      "1795"
+    ],
+    "answer": 2,
+    "explanation": "En Fleurus (1794) el ejército revolucionario francés venció a la coalición."
+  },
+  {
+    "id": "HIS-5-029",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Hohenlinden?",
+    "options": [
+      "1799",
+      "1802",
+      "1801",
+      "1800"
+    ],
+    "answer": 3,
+    "explanation": "En Hohenlinden (1800) los franceses de Moreau derrotaron a los austriacos."
+  },
+  {
+    "id": "HIS-5-030",
+    "category": "historia",
+    "level": 5,
+    "question": "¿En qué año se libró la batalla de Eylau?",
+    "options": [
+      "1807",
+      "1806",
+      "1808",
+      "1809"
+    ],
+    "answer": 0,
+    "explanation": "En Eylau (1807) Napoleón venció a los rusos en una batalla muy sangrienta."
+  }
+]
