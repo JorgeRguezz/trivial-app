@@ -114,7 +114,7 @@ export default function Home() {
         <section className="home">
           <h2>Elige dificultad y categoría</h2>
           <p className="subtitle">
-            Toca un color y te sale una pregunta. 150 preguntas en 6 categorías
+            Toca un color y te sale una pregunta. 900 preguntas en 6 categorías
             y 5 niveles.
           </p>
 
@@ -247,7 +247,7 @@ export default function Home() {
       )}
 
       <footer className="footer">
-        150 preguntas · 6 categorías · 5 niveles · Sin registro, sin anuncios
+        900 preguntas · 6 categorías · 5 niveles · Sin registro, sin anuncios
       </footer>
     </main>
   );
