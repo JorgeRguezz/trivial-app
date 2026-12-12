@@ -438,6 +438,65 @@ button {
   padding: 12px 24px;
 }
 
+/* ---------- Timer ---------- */
+
+.timer-label {
+  margin: 0 0 8px;
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.timer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.timer-clock {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.timer-track {
+  flex: 1;
+  height: 10px;
+  border-radius: 999px;
+  background: #e5e0d5;
+  overflow: hidden;
+}
+
+.timer-bar {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.1s linear;
+}
+
+.timer-text {
+  font-size: 18px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  min-width: 44px;
+  text-align: right;
+}
+
+.timer.urgent .timer-text {
+  color: var(--red);
+  animation: timer-pulse 0.5s ease-in-out infinite alternate;
+}
+
+@keyframes timer-pulse {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.15);
+  }
+}
+
 /* ---------- Footer ---------- */
 
 .footer {
