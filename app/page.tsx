@@ -34,6 +34,7 @@ export default function Home() {
   const [level, setLevel] = useState(1);
   const [timerSeconds, setTimerSeconds] = useState(0);
   const [timeLeft, setTimeLeft] = useState(0);
+  const [timerStarted, setTimerStarted] = useState(false);
   const [timedOut, setTimedOut] = useState(false);
   const [categoryId, setCategoryId] = useState<CategoryId | null>(null);
   const [question, setQuestion] = useState<Question | null>(null);
@@ -79,11 +80,19 @@ export default function Home() {
     setQuestion(pickRandom(remaining));
     setSelected(null);
     setTimedOut(false);
+    setTimerStarted(false);
     setTimeLeft(timerSeconds);
-    deadlineRef.current =
-      timerSeconds > 0 ? Date.now() + timerSeconds * 1000 : null;
+    deadlineRef.current = null;
     setCategoryId(cat);
     setScreen("question");
+  }
+
+  // El que lee la pregunta decide cuándo empieza la cuenta atrás
+  function startTimer() {
+    if (timerSeconds === 0 || timerStarted || isAnswered) return;
+    setTimeLeft(timerSeconds);
+    deadlineRef.current = Date.now() + timerSeconds * 1000;
+    setTimerStarted(true);
   }
 
   function registerAnswer(q: Question, cat: CategoryId) {
@@ -96,6 +105,7 @@ export default function Home() {
 
   function answer(i: number) {
     if (isAnswered || !question || !categoryId) return;
+    if (timerSeconds > 0 && !timerStarted) return;
     deadlineRef.current = null;
     setSelected(i);
     registerAnswer(question, categoryId);
@@ -111,9 +121,9 @@ export default function Home() {
     }
   }
 
-  // Cuenta atrás mientras la pregunta está sin responder
+  // Cuenta atrás una vez que el lector le da a empezar
   useEffect(() => {
-    if (screen !== "question" || isAnswered || timerSeconds === 0) return;
+    if (screen !== "question" || isAnswered || !timerStarted) return;
     const interval = setInterval(() => {
       if (deadlineRef.current === null) return;
       const remaining = (deadlineRef.current - Date.now()) / 1000;
@@ -131,7 +141,7 @@ export default function Home() {
     }, 100);
     return () => clearInterval(interval);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [screen, isAnswered, timerSeconds, question, categoryId]);
+  }, [screen, isAnswered, timerStarted, question, categoryId]);
 
   function nextQuestion() {
     if (categoryId) drawQuestion(categoryId, level);
@@ -143,6 +153,7 @@ export default function Home() {
     setQuestion(null);
     setSelected(null);
     setTimedOut(false);
+    setTimerStarted(false);
   }
 
   const remainingInPool =
@@ -153,7 +164,9 @@ export default function Home() {
 
   const timerFraction =
     timerSeconds > 0 ? Math.max(0, Math.min(1, timeLeft / timerSeconds)) : 0;
-  const timerUrgent = timerSeconds > 0 && !isAnswered && timeLeft <= 10;
+  const timerUrgent =
+    timerSeconds > 0 && timerStarted && !isAnswered && timeLeft <= 10;
+  const waitingToStart = timerSeconds > 0 && !timerStarted && !isAnswered;
 
   return (
     <main className="page">
@@ -286,6 +299,16 @@ export default function Home() {
               </div>
             )}
 
+            {waitingToStart && (
+              <button
+                className="btn-start-timer"
+                style={{ background: category.color }}
+                onClick={startTimer}
+              >
+                ▶ Empezar cuenta atrás
+              </button>
+            )}
+
             <h2 className="question-text">{question.question}</h2>
 
             <div className="options">
@@ -294,6 +317,7 @@ export default function Home() {
                 const isSelected = i === selected;
                 const cls = [
                   "option",
+                  waitingToStart ? "waiting" : "",
                   isAnswered && isCorrect ? "correct" : "",
                   isAnswered && isSelected && !isCorrect ? "wrong" : "",
                   isAnswered && !isCorrect && !isSelected ? "dimmed" : "",
@@ -305,7 +329,7 @@ export default function Home() {
                     key={i}
                     className={cls}
                     onClick={() => answer(i)}
-                    disabled={isAnswered}
+                    disabled={isAnswered || waitingToStart}
                   >
                     <span className="option-letter">{LETTERS[i]}</span>
                     <span className="option-text">{opt}</span>

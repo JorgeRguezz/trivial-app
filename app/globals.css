@@ -497,6 +497,28 @@ button {
   }
 }
 
+.btn-start-timer {
+  display: block;
+  width: 100%;
+  border: none;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 800;
+  padding: 14px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.2);
+}
+
+.btn-start-timer:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+.option.waiting {
+  opacity: 0.55;
+}
+
 /* ---------- Footer ---------- */
 
 .footer {
